@@ -1,6 +1,11 @@
 # 2006 List
 
 ---
+## CVE-2006-3464 ()
+> 
+- [vitural2904/libtiff-cve-2006-3464](https://github.com/vitural2904/libtiff-cve-2006-3464)	<img alt="forks" src="https://img.shields.io/github/forks/vitural2904/libtiff-cve-2006-3464">	<img alt="stars" src="https://img.shields.io/github/stars/vitural2904/libtiff-cve-2006-3464">
+
+---
 ## CVE-2006-3392 (2006-07-06T20:05:00)
 > Webmin before 1.290 and Usermin before 1.220 calls the simplify_path function before decoding HTML, which allows remote attackers to read arbitrary files, as demonstrated using "..%01" sequences, which bypass the removal of "../" sequences before bytes such as "%01" are removed from the filename.  NOTE: This is a different issue than CVE-2006-3274.
 - [kernel-cyber/CVE-2006-3392](https://github.com/kernel-cyber/CVE-2006-3392)	<img alt="forks" src="https://img.shields.io/github/forks/kernel-cyber/CVE-2006-3392">	<img alt="stars" src="https://img.shields.io/github/stars/kernel-cyber/CVE-2006-3392">

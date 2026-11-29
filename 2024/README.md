@@ -11569,6 +11569,7 @@ SecureCore™ for Intel Meteor Lake: from 4.5.1.1 before 4.5.1.15.
 - [kuzeyardabulut/CVE-2024-0582](https://github.com/kuzeyardabulut/CVE-2024-0582)	<img alt="forks" src="https://img.shields.io/github/forks/kuzeyardabulut/CVE-2024-0582">	<img alt="stars" src="https://img.shields.io/github/stars/kuzeyardabulut/CVE-2024-0582">
 - [nanabingies/CVE-2024-0582](https://github.com/nanabingies/CVE-2024-0582)	<img alt="forks" src="https://img.shields.io/github/forks/nanabingies/CVE-2024-0582">	<img alt="stars" src="https://img.shields.io/github/stars/nanabingies/CVE-2024-0582">
 - [pwnmonk/io_uring-n-day](https://github.com/pwnmonk/io_uring-n-day)	<img alt="forks" src="https://img.shields.io/github/forks/pwnmonk/io_uring-n-day">	<img alt="stars" src="https://img.shields.io/github/stars/pwnmonk/io_uring-n-day">
+- [river-kris/CVE-2024-0582](https://github.com/river-kris/CVE-2024-0582)	<img alt="forks" src="https://img.shields.io/github/forks/river-kris/CVE-2024-0582">	<img alt="stars" src="https://img.shields.io/github/stars/river-kris/CVE-2024-0582">
 
 ---
 ## CVE-2024-0566 (2024-02-12T16:15:00)
