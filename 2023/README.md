@@ -8767,6 +8767,7 @@ Insufficient validation in the IOCTL (Input Output Control) input buffer in AMD 
 - [abrahamsurf/CVE-2023-20198-Scanner](https://github.com/abrahamsurf/CVE-2023-20198-Scanner)	<img alt="forks" src="https://img.shields.io/github/forks/abrahamsurf/CVE-2023-20198-Scanner">	<img alt="stars" src="https://img.shields.io/github/stars/abrahamsurf/CVE-2023-20198-Scanner">
 - [telly251/forwardnetworksdemo](https://github.com/telly251/forwardnetworksdemo)	<img alt="forks" src="https://img.shields.io/github/forks/telly251/forwardnetworksdemo">	<img alt="stars" src="https://img.shields.io/github/stars/telly251/forwardnetworksdemo">
 - [waynec1eated-bot/CVE-2023-20198-Cisco-IOS-XE](https://github.com/waynec1eated-bot/CVE-2023-20198-Cisco-IOS-XE)	<img alt="forks" src="https://img.shields.io/github/forks/waynec1eated-bot/CVE-2023-20198-Cisco-IOS-XE">	<img alt="stars" src="https://img.shields.io/github/stars/waynec1eated-bot/CVE-2023-20198-Cisco-IOS-XE">
+- [sweetpotatohack/cisco-iosxe-cve-2023-20198-poc](https://github.com/sweetpotatohack/cisco-iosxe-cve-2023-20198-poc)	<img alt="forks" src="https://img.shields.io/github/forks/sweetpotatohack/cisco-iosxe-cve-2023-20198-poc">	<img alt="stars" src="https://img.shields.io/github/stars/sweetpotatohack/cisco-iosxe-cve-2023-20198-poc">
 
 ---
 ## CVE-2023-20178 (2023-06-28T15:15:00)
