@@ -10259,6 +10259,7 @@
 > 
 - [dajneem23/CVE-2025-23061](https://github.com/dajneem23/CVE-2025-23061)	<img alt="forks" src="https://img.shields.io/github/forks/dajneem23/CVE-2025-23061">	<img alt="stars" src="https://img.shields.io/github/stars/dajneem23/CVE-2025-23061">
 - [amikanev/CVE-2025-23061-LAB](https://github.com/amikanev/CVE-2025-23061-LAB)	<img alt="forks" src="https://img.shields.io/github/forks/amikanev/CVE-2025-23061-LAB">	<img alt="stars" src="https://img.shields.io/github/stars/amikanev/CVE-2025-23061-LAB">
+- [avgustavo/cve-2025-23061-usp](https://github.com/avgustavo/cve-2025-23061-usp)	<img alt="forks" src="https://img.shields.io/github/forks/avgustavo/cve-2025-23061-usp">	<img alt="stars" src="https://img.shields.io/github/stars/avgustavo/cve-2025-23061-usp">
 
 ---
 ## CVE-2025-23048 ()
@@ -10613,6 +10614,7 @@
 > 
 - [usjnx72726w/CVE-2025-21042](https://github.com/usjnx72726w/CVE-2025-21042)	<img alt="forks" src="https://img.shields.io/github/forks/usjnx72726w/CVE-2025-21042">	<img alt="stars" src="https://img.shields.io/github/stars/usjnx72726w/CVE-2025-21042">
 - [B1ack4sh/Blackash-CVE-2025-21042](https://github.com/B1ack4sh/Blackash-CVE-2025-21042)	<img alt="forks" src="https://img.shields.io/github/forks/B1ack4sh/Blackash-CVE-2025-21042">	<img alt="stars" src="https://img.shields.io/github/stars/B1ack4sh/Blackash-CVE-2025-21042">
+- [patricnilackshan/CVE-2025-21042-Analysis](https://github.com/patricnilackshan/CVE-2025-21042-Analysis)	<img alt="forks" src="https://img.shields.io/github/forks/patricnilackshan/CVE-2025-21042-Analysis">	<img alt="stars" src="https://img.shields.io/github/stars/patricnilackshan/CVE-2025-21042-Analysis">
 
 ---
 ## CVE-2025-2082 ()
