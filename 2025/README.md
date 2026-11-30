@@ -9911,6 +9911,8 @@
 - [toyplan/cve-2025-24813](https://github.com/toyplan/cve-2025-24813)	<img alt="forks" src="https://img.shields.io/github/forks/toyplan/cve-2025-24813">	<img alt="stars" src="https://img.shields.io/github/stars/toyplan/cve-2025-24813">
 - [Ghost-Bx1/TomcatPartialPUT-CVE-2025-24813](https://github.com/Ghost-Bx1/TomcatPartialPUT-CVE-2025-24813)	<img alt="forks" src="https://img.shields.io/github/forks/Ghost-Bx1/TomcatPartialPUT-CVE-2025-24813">	<img alt="stars" src="https://img.shields.io/github/stars/Ghost-Bx1/TomcatPartialPUT-CVE-2025-24813">
 - [alinaclark672377250/CVE-2025-24813](https://github.com/alinaclark672377250/CVE-2025-24813)	<img alt="forks" src="https://img.shields.io/github/forks/alinaclark672377250/CVE-2025-24813">	<img alt="stars" src="https://img.shields.io/github/stars/alinaclark672377250/CVE-2025-24813">
+- [johnyProDev/CVE-2025-24813-PoC](https://github.com/johnyProDev/CVE-2025-24813-PoC)	<img alt="forks" src="https://img.shields.io/github/forks/johnyProDev/CVE-2025-24813-PoC">	<img alt="stars" src="https://img.shields.io/github/stars/johnyProDev/CVE-2025-24813-PoC">
+- [AabyssZG/SpringBoot-Scan](https://github.com/AabyssZG/SpringBoot-Scan)	<img alt="forks" src="https://img.shields.io/github/forks/AabyssZG/SpringBoot-Scan">	<img alt="stars" src="https://img.shields.io/github/stars/AabyssZG/SpringBoot-Scan">
 
 ---
 ## CVE-2025-24801 ()
