@@ -2751,6 +2751,11 @@ use after free.
 - [RandomRobbieBF/CVE-2019-15896](https://github.com/RandomRobbieBF/CVE-2019-15896)	<img alt="forks" src="https://img.shields.io/github/forks/RandomRobbieBF/CVE-2019-15896">	<img alt="stars" src="https://img.shields.io/github/stars/RandomRobbieBF/CVE-2019-15896">
 
 ---
+## CVE-2019-1579 ()
+> 
+- [Elsfa7-110/CVE-2019-1579](https://github.com/Elsfa7-110/CVE-2019-1579)	<img alt="forks" src="https://img.shields.io/github/forks/Elsfa7-110/CVE-2019-1579">	<img alt="stars" src="https://img.shields.io/github/stars/Elsfa7-110/CVE-2019-1579">
+
+---
 ## CVE-2019-15715 ()
 > 
 - [mcornaglia/CVE-2019-15715](https://github.com/mcornaglia/CVE-2019-15715)	<img alt="forks" src="https://img.shields.io/github/forks/mcornaglia/CVE-2019-15715">	<img alt="stars" src="https://img.shields.io/github/stars/mcornaglia/CVE-2019-15715">
@@ -2982,7 +2987,7 @@ use after free.
 - [edsonjt81/CVE-2019-14287-](https://github.com/edsonjt81/CVE-2019-14287-)	<img alt="forks" src="https://img.shields.io/github/forks/edsonjt81/CVE-2019-14287-">	<img alt="stars" src="https://img.shields.io/github/stars/edsonjt81/CVE-2019-14287-">
 - [CashWilliams/CVE-2019-14287-demo](https://github.com/CashWilliams/CVE-2019-14287-demo)	<img alt="forks" src="https://img.shields.io/github/forks/CashWilliams/CVE-2019-14287-demo">	<img alt="stars" src="https://img.shields.io/github/stars/CashWilliams/CVE-2019-14287-demo">
 - [M108Falcon/Sudo-CVE-2019-14287](https://github.com/M108Falcon/Sudo-CVE-2019-14287)	<img alt="forks" src="https://img.shields.io/github/forks/M108Falcon/Sudo-CVE-2019-14287">	<img alt="stars" src="https://img.shields.io/github/stars/M108Falcon/Sudo-CVE-2019-14287">
-- [shallvhack/Sudo-Security-Bypass-CVE-2019-14287](https://github.com/shallvhack/Sudo-Security-Bypass-CVE-2019-14287)	<img alt="forks" src="https://img.shields.io/github/forks/shallvhack/Sudo-Security-Bypass-CVE-2019-14287">	<img alt="stars" src="https://img.shields.io/github/stars/shallvhack/Sudo-Security-Bypass-CVE-2019-14287">
+- [vyndatahq/Sudo-Security-Bypass-CVE-2019-14287](https://github.com/vyndatahq/Sudo-Security-Bypass-CVE-2019-14287)	<img alt="forks" src="https://img.shields.io/github/forks/vyndatahq/Sudo-Security-Bypass-CVE-2019-14287">	<img alt="stars" src="https://img.shields.io/github/stars/vyndatahq/Sudo-Security-Bypass-CVE-2019-14287">
 - [Tharana/vulnerability-exploitation](https://github.com/Tharana/vulnerability-exploitation)	<img alt="forks" src="https://img.shields.io/github/forks/Tharana/vulnerability-exploitation">	<img alt="stars" src="https://img.shields.io/github/stars/Tharana/vulnerability-exploitation">
 - [janod313/-CVE-2019-14287-SUDO-bypass-vulnerability](https://github.com/janod313/-CVE-2019-14287-SUDO-bypass-vulnerability)	<img alt="forks" src="https://img.shields.io/github/forks/janod313/-CVE-2019-14287-SUDO-bypass-vulnerability">	<img alt="stars" src="https://img.shields.io/github/stars/janod313/-CVE-2019-14287-SUDO-bypass-vulnerability">
 - [DewmiApsara/CVE-2019-14287](https://github.com/DewmiApsara/CVE-2019-14287)	<img alt="forks" src="https://img.shields.io/github/forks/DewmiApsara/CVE-2019-14287">	<img alt="stars" src="https://img.shields.io/github/stars/DewmiApsara/CVE-2019-14287">
