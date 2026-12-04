@@ -7365,6 +7365,7 @@ If a principal is compromised it means the attacker would be able to retrieve ti
 - [l0n3m4n/CVE-2024-30088](https://github.com/l0n3m4n/CVE-2024-30088)	<img alt="forks" src="https://img.shields.io/github/forks/l0n3m4n/CVE-2024-30088">	<img alt="stars" src="https://img.shields.io/github/stars/l0n3m4n/CVE-2024-30088">
 - [ramzihafiz/cve-2024-30088-binary](https://github.com/ramzihafiz/cve-2024-30088-binary)	<img alt="forks" src="https://img.shields.io/github/forks/ramzihafiz/cve-2024-30088-binary">	<img alt="stars" src="https://img.shields.io/github/stars/ramzihafiz/cve-2024-30088-binary">
 - [repo4Chu/CVE-2024-30088__Windows-TOCTOU-exploit](https://github.com/repo4Chu/CVE-2024-30088__Windows-TOCTOU-exploit)	<img alt="forks" src="https://img.shields.io/github/forks/repo4Chu/CVE-2024-30088__Windows-TOCTOU-exploit">	<img alt="stars" src="https://img.shields.io/github/stars/repo4Chu/CVE-2024-30088__Windows-TOCTOU-exploit">
+- [nyanfox87/CVE-2024-30088-IORING](https://github.com/nyanfox87/CVE-2024-30088-IORING)	<img alt="forks" src="https://img.shields.io/github/forks/nyanfox87/CVE-2024-30088-IORING">	<img alt="stars" src="https://img.shields.io/github/stars/nyanfox87/CVE-2024-30088-IORING">
 
 ---
 ## CVE-2024-30085 ()
