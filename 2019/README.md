@@ -3351,6 +3351,11 @@ use after free.
 - [fuzzlove/eLabFTW-1.8.5-EntityController-Arbitrary-File-Upload-RCE](https://github.com/fuzzlove/eLabFTW-1.8.5-EntityController-Arbitrary-File-Upload-RCE)	<img alt="forks" src="https://img.shields.io/github/forks/fuzzlove/eLabFTW-1.8.5-EntityController-Arbitrary-File-Upload-RCE">	<img alt="stars" src="https://img.shields.io/github/stars/fuzzlove/eLabFTW-1.8.5-EntityController-Arbitrary-File-Upload-RCE">
 
 ---
+## CVE-2019-12181 ()
+> 
+- [marinovharisan/CVE-2019-12181](https://github.com/marinovharisan/CVE-2019-12181)	<img alt="forks" src="https://img.shields.io/github/forks/marinovharisan/CVE-2019-12181">	<img alt="stars" src="https://img.shields.io/github/stars/marinovharisan/CVE-2019-12181">
+
+---
 ## CVE-2019-12086 ()
 > 
 - [andikahilmy/CVE-2019-12086-jackson-databind-vulnerable](https://github.com/andikahilmy/CVE-2019-12086-jackson-databind-vulnerable)	<img alt="forks" src="https://img.shields.io/github/forks/andikahilmy/CVE-2019-12086-jackson-databind-vulnerable">	<img alt="stars" src="https://img.shields.io/github/stars/andikahilmy/CVE-2019-12086-jackson-databind-vulnerable">

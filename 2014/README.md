@@ -24,6 +24,7 @@
 ## CVE-2014-8739 ()
 > 
 - [Pranjal6955/CVE-2014-8739-Test-Environment](https://github.com/Pranjal6955/CVE-2014-8739-Test-Environment)	<img alt="forks" src="https://img.shields.io/github/forks/Pranjal6955/CVE-2014-8739-Test-Environment">	<img alt="stars" src="https://img.shields.io/github/stars/Pranjal6955/CVE-2014-8739-Test-Environment">
+- [Jonathan1010/CVE-2014-8739](https://github.com/Jonathan1010/CVE-2014-8739)	<img alt="forks" src="https://img.shields.io/github/forks/Jonathan1010/CVE-2014-8739">	<img alt="stars" src="https://img.shields.io/github/stars/Jonathan1010/CVE-2014-8739">
 
 ---
 ## CVE-2014-8731 (2017-03-23T17:59:00)
@@ -370,6 +371,13 @@
 > dompdf.php in dompdf before 0.6.1, when DOMPDF_ENABLE_PHP is enabled, allows context-dependent attackers to bypass chroot protections and read arbitrary files via a PHP protocol and wrappers in the input_file parameter, as demonstrated by a php://filter/read=convert.base64-encode/resource in the input_file parameter.
 - [Relativ3Pa1n/CVE-2014-2383-Escalation-to-RCE](https://github.com/Relativ3Pa1n/CVE-2014-2383-Escalation-to-RCE)	<img alt="forks" src="https://img.shields.io/github/forks/Relativ3Pa1n/CVE-2014-2383-Escalation-to-RCE">	<img alt="stars" src="https://img.shields.io/github/stars/Relativ3Pa1n/CVE-2014-2383-Escalation-to-RCE">
 - [Relativ3Pa1n/CVE-2014-2383-LFI-to-RCE-Escalation](https://github.com/Relativ3Pa1n/CVE-2014-2383-LFI-to-RCE-Escalation)	<img alt="forks" src="https://img.shields.io/github/forks/Relativ3Pa1n/CVE-2014-2383-LFI-to-RCE-Escalation">	<img alt="stars" src="https://img.shields.io/github/stars/Relativ3Pa1n/CVE-2014-2383-LFI-to-RCE-Escalation">
+
+---
+## CVE-2014-2321 ()
+> 
+- [Jonathan1010/CVE-2014-2321](https://github.com/Jonathan1010/CVE-2014-2321)	<img alt="forks" src="https://img.shields.io/github/forks/Jonathan1010/CVE-2014-2321">	<img alt="stars" src="https://img.shields.io/github/stars/Jonathan1010/CVE-2014-2321">
+- [injectionmethod/Windows-ZTE-Loader](https://github.com/injectionmethod/Windows-ZTE-Loader)	<img alt="forks" src="https://img.shields.io/github/forks/injectionmethod/Windows-ZTE-Loader">	<img alt="stars" src="https://img.shields.io/github/stars/injectionmethod/Windows-ZTE-Loader">
+- [injectionmethod/ZTE-Vuln-4-Skids](https://github.com/injectionmethod/ZTE-Vuln-4-Skids)	<img alt="forks" src="https://img.shields.io/github/forks/injectionmethod/ZTE-Vuln-4-Skids">	<img alt="stars" src="https://img.shields.io/github/stars/injectionmethod/ZTE-Vuln-4-Skids">
 
 ---
 ## CVE-2014-2265 (2014-03-14T10:55:00)
