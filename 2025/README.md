@@ -9671,6 +9671,7 @@
 - [lytianahkone-boop/cve-2025-25257](https://github.com/lytianahkone-boop/cve-2025-25257)	<img alt="forks" src="https://img.shields.io/github/forks/lytianahkone-boop/cve-2025-25257">	<img alt="stars" src="https://img.shields.io/github/stars/lytianahkone-boop/cve-2025-25257">
 - [GarethMSheldon/Fortinet-FortiWeb-Fabric-Connector-CVE-2025-25257-Detection](https://github.com/GarethMSheldon/Fortinet-FortiWeb-Fabric-Connector-CVE-2025-25257-Detection)	<img alt="forks" src="https://img.shields.io/github/forks/GarethMSheldon/Fortinet-FortiWeb-Fabric-Connector-CVE-2025-25257-Detection">	<img alt="stars" src="https://img.shields.io/github/stars/GarethMSheldon/Fortinet-FortiWeb-Fabric-Connector-CVE-2025-25257-Detection">
 - [zaryouhashraf/CVE-2025-25257](https://github.com/zaryouhashraf/CVE-2025-25257)	<img alt="forks" src="https://img.shields.io/github/forks/zaryouhashraf/CVE-2025-25257">	<img alt="stars" src="https://img.shields.io/github/stars/zaryouhashraf/CVE-2025-25257">
+- [Jonathan1010/CVE-2025-25257](https://github.com/Jonathan1010/CVE-2025-25257)	<img alt="forks" src="https://img.shields.io/github/forks/Jonathan1010/CVE-2025-25257">	<img alt="stars" src="https://img.shields.io/github/stars/Jonathan1010/CVE-2025-25257">
 
 ---
 ## CVE-2025-25256 ()
@@ -9741,6 +9742,16 @@
 ## CVE-2025-25062 ()
 > 
 - [rhburt/CVE-2025-25062](https://github.com/rhburt/CVE-2025-25062)	<img alt="forks" src="https://img.shields.io/github/forks/rhburt/CVE-2025-25062">	<img alt="stars" src="https://img.shields.io/github/stars/rhburt/CVE-2025-25062">
+
+---
+## CVE-2025-2505 ()
+> 
+- [Jonathan1010/CVE-2025-2505](https://github.com/Jonathan1010/CVE-2025-2505)	<img alt="forks" src="https://img.shields.io/github/forks/Jonathan1010/CVE-2025-2505">	<img alt="stars" src="https://img.shields.io/github/stars/Jonathan1010/CVE-2025-2505">
+
+---
+## CVE-2025-25034 ()
+> 
+- [Jonathan1010/CVE-2025-25034](https://github.com/Jonathan1010/CVE-2025-25034)	<img alt="forks" src="https://img.shields.io/github/forks/Jonathan1010/CVE-2025-25034">	<img alt="stars" src="https://img.shields.io/github/stars/Jonathan1010/CVE-2025-25034">
 
 ---
 ## CVE-2025-2502 ()
@@ -9839,6 +9850,7 @@
 - [Fomovet/cve-2025-24893](https://github.com/Fomovet/cve-2025-24893)	<img alt="forks" src="https://img.shields.io/github/forks/Fomovet/cve-2025-24893">	<img alt="stars" src="https://img.shields.io/github/stars/Fomovet/cve-2025-24893">
 - [endusdksla/xwiki-cve-2025-24893](https://github.com/endusdksla/xwiki-cve-2025-24893)	<img alt="forks" src="https://img.shields.io/github/forks/endusdksla/xwiki-cve-2025-24893">	<img alt="stars" src="https://img.shields.io/github/stars/endusdksla/xwiki-cve-2025-24893">
 - [MattiaCervelli/CVE-2025-24893_Analysis](https://github.com/MattiaCervelli/CVE-2025-24893_Analysis)	<img alt="forks" src="https://img.shields.io/github/forks/MattiaCervelli/CVE-2025-24893_Analysis">	<img alt="stars" src="https://img.shields.io/github/stars/MattiaCervelli/CVE-2025-24893_Analysis">
+- [Jonathan1010/CVE-2025-24893](https://github.com/Jonathan1010/CVE-2025-24893)	<img alt="forks" src="https://img.shields.io/github/forks/Jonathan1010/CVE-2025-24893">	<img alt="stars" src="https://img.shields.io/github/stars/Jonathan1010/CVE-2025-24893">
 
 ---
 ## CVE-2025-24813 ()
@@ -10266,9 +10278,10 @@
 ---
 ## CVE-2025-23061 ()
 > 
-- [dajneem23/CVE-2025-23061](https://github.com/dajneem23/CVE-2025-23061)	<img alt="forks" src="https://img.shields.io/github/forks/dajneem23/CVE-2025-23061">	<img alt="stars" src="https://img.shields.io/github/stars/dajneem23/CVE-2025-23061">
+- [open-flaw/CVE-2025-23061](https://github.com/open-flaw/CVE-2025-23061)	<img alt="forks" src="https://img.shields.io/github/forks/open-flaw/CVE-2025-23061">	<img alt="stars" src="https://img.shields.io/github/stars/open-flaw/CVE-2025-23061">
 - [amikanev/CVE-2025-23061-LAB](https://github.com/amikanev/CVE-2025-23061-LAB)	<img alt="forks" src="https://img.shields.io/github/forks/amikanev/CVE-2025-23061-LAB">	<img alt="stars" src="https://img.shields.io/github/stars/amikanev/CVE-2025-23061-LAB">
 - [avgustavo/cve-2025-23061-usp](https://github.com/avgustavo/cve-2025-23061-usp)	<img alt="forks" src="https://img.shields.io/github/forks/avgustavo/cve-2025-23061-usp">	<img alt="stars" src="https://img.shields.io/github/stars/avgustavo/cve-2025-23061-usp">
+- [Jonathan1010/CVE-2025-23061](https://github.com/Jonathan1010/CVE-2025-23061)	<img alt="forks" src="https://img.shields.io/github/forks/Jonathan1010/CVE-2025-23061">	<img alt="stars" src="https://img.shields.io/github/stars/Jonathan1010/CVE-2025-23061">
 
 ---
 ## CVE-2025-23048 ()
