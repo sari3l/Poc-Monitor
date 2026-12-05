@@ -10907,6 +10907,11 @@
 - [George0Papasotiriou/LLM-Jailbreak-via-Chain-of-Logic-Injection-CVE-2026-3098](https://github.com/George0Papasotiriou/LLM-Jailbreak-via-Chain-of-Logic-Injection-CVE-2026-3098)	<img alt="forks" src="https://img.shields.io/github/forks/George0Papasotiriou/LLM-Jailbreak-via-Chain-of-Logic-Injection-CVE-2026-3098">	<img alt="stars" src="https://img.shields.io/github/stars/George0Papasotiriou/LLM-Jailbreak-via-Chain-of-Logic-Injection-CVE-2026-3098">
 
 ---
+## CVE-2026-30971 ()
+> 
+- [3ch02/CVE-2026-30971-zoneminder-poc](https://github.com/3ch02/CVE-2026-30971-zoneminder-poc)	<img alt="forks" src="https://img.shields.io/github/forks/3ch02/CVE-2026-30971-zoneminder-poc">	<img alt="stars" src="https://img.shields.io/github/stars/3ch02/CVE-2026-30971-zoneminder-poc">
+
+---
 ## CVE-2026-30956 ()
 > 
 - [Zwique/CVE-2026-30956](https://github.com/Zwique/CVE-2026-30956)	<img alt="forks" src="https://img.shields.io/github/forks/Zwique/CVE-2026-30956">	<img alt="stars" src="https://img.shields.io/github/stars/Zwique/CVE-2026-30956">
@@ -14775,6 +14780,11 @@
 - [D7EAD/CVE-2026-144437](https://github.com/D7EAD/CVE-2026-144437)	<img alt="forks" src="https://img.shields.io/github/forks/D7EAD/CVE-2026-144437">	<img alt="stars" src="https://img.shields.io/github/stars/D7EAD/CVE-2026-144437">
 
 ---
+## CVE-2026-144409 ()
+> 
+- [googlesky/CVE-2026-144409](https://github.com/googlesky/CVE-2026-144409)	<img alt="forks" src="https://img.shields.io/github/forks/googlesky/CVE-2026-144409">	<img alt="stars" src="https://img.shields.io/github/stars/googlesky/CVE-2026-144409">
+
+---
 ## CVE-2026-14440 ()
 > 
 - [Ghost-Bx1/Cloudflare-Exploits-CVE-2026-14440-CVE-2026-3125-CVE-2025-0651](https://github.com/Ghost-Bx1/Cloudflare-Exploits-CVE-2026-14440-CVE-2026-3125-CVE-2025-0651)	<img alt="forks" src="https://img.shields.io/github/forks/Ghost-Bx1/Cloudflare-Exploits-CVE-2026-14440-CVE-2026-3125-CVE-2025-0651">	<img alt="stars" src="https://img.shields.io/github/stars/Ghost-Bx1/Cloudflare-Exploits-CVE-2026-14440-CVE-2026-3125-CVE-2025-0651">
@@ -17641,6 +17651,9 @@
 - [jburgess-r7/java4shell-elasticsearch-poc](https://github.com/jburgess-r7/java4shell-elasticsearch-poc)	<img alt="forks" src="https://img.shields.io/github/forks/jburgess-r7/java4shell-elasticsearch-poc">	<img alt="stars" src="https://img.shields.io/github/stars/jburgess-r7/java4shell-elasticsearch-poc">
 - [devkirgantenk/patched_ptero](https://github.com/devkirgantenk/patched_ptero)	<img alt="forks" src="https://img.shields.io/github/forks/devkirgantenk/patched_ptero">	<img alt="stars" src="https://img.shields.io/github/stars/devkirgantenk/patched_ptero">
 - [cveForge/CVE-2026-114938](https://github.com/cveForge/CVE-2026-114938)	<img alt="forks" src="https://img.shields.io/github/forks/cveForge/CVE-2026-114938">	<img alt="stars" src="https://img.shields.io/github/stars/cveForge/CVE-2026-114938">
+- [al4n4n/achilles-heel](https://github.com/al4n4n/achilles-heel)	<img alt="forks" src="https://img.shields.io/github/forks/al4n4n/achilles-heel">	<img alt="stars" src="https://img.shields.io/github/stars/al4n4n/achilles-heel">
+- [grgnes/PoC-CVE-2026-114938](https://github.com/grgnes/PoC-CVE-2026-114938)	<img alt="forks" src="https://img.shields.io/github/forks/grgnes/PoC-CVE-2026-114938">	<img alt="stars" src="https://img.shields.io/github/stars/grgnes/PoC-CVE-2026-114938">
+- [Oviainc/java4shell-check-ovia-inc](https://github.com/Oviainc/java4shell-check-ovia-inc)	<img alt="forks" src="https://img.shields.io/github/forks/Oviainc/java4shell-check-ovia-inc">	<img alt="stars" src="https://img.shields.io/github/stars/Oviainc/java4shell-check-ovia-inc">
 
 ---
 ## CVE-2026-114820 ()
