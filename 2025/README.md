@@ -1146,6 +1146,7 @@
 ## CVE-2025-67494 ()
 > 
 - [Chocapikk/CVE-2025-67494](https://github.com/Chocapikk/CVE-2025-67494)	<img alt="forks" src="https://img.shields.io/github/forks/Chocapikk/CVE-2025-67494">	<img alt="stars" src="https://img.shields.io/github/stars/Chocapikk/CVE-2025-67494">
+- [Augmaster/POC-CVE-2025-67494](https://github.com/Augmaster/POC-CVE-2025-67494)	<img alt="forks" src="https://img.shields.io/github/forks/Augmaster/POC-CVE-2025-67494">	<img alt="stars" src="https://img.shields.io/github/stars/Augmaster/POC-CVE-2025-67494">
 
 ---
 ## CVE-2025-67445 ()
@@ -1898,6 +1899,7 @@
 - [DodgeNefoli/CVE-2025-64512](https://github.com/DodgeNefoli/CVE-2025-64512)	<img alt="forks" src="https://img.shields.io/github/forks/DodgeNefoli/CVE-2025-64512">	<img alt="stars" src="https://img.shields.io/github/stars/DodgeNefoli/CVE-2025-64512">
 - [oguzylmzx/CVE-2025-64512-pdfminer-PoC](https://github.com/oguzylmzx/CVE-2025-64512-pdfminer-PoC)	<img alt="forks" src="https://img.shields.io/github/forks/oguzylmzx/CVE-2025-64512-pdfminer-PoC">	<img alt="stars" src="https://img.shields.io/github/stars/oguzylmzx/CVE-2025-64512-pdfminer-PoC">
 - [Jinook-Kim/CVE-2025-64512_PoC](https://github.com/Jinook-Kim/CVE-2025-64512_PoC)	<img alt="forks" src="https://img.shields.io/github/forks/Jinook-Kim/CVE-2025-64512_PoC">	<img alt="stars" src="https://img.shields.io/github/stars/Jinook-Kim/CVE-2025-64512_PoC">
+- [frexyy8989/CVE-2025-64512-Exploit-PoC](https://github.com/frexyy8989/CVE-2025-64512-Exploit-PoC)	<img alt="forks" src="https://img.shields.io/github/forks/frexyy8989/CVE-2025-64512-Exploit-PoC">	<img alt="stars" src="https://img.shields.io/github/stars/frexyy8989/CVE-2025-64512-Exploit-PoC">
 
 ---
 ## CVE-2025-64500 ()
@@ -9603,6 +9605,11 @@
 - [secmuzz/CVE-2025-25612](https://github.com/secmuzz/CVE-2025-25612)	<img alt="forks" src="https://img.shields.io/github/forks/secmuzz/CVE-2025-25612">	<img alt="stars" src="https://img.shields.io/github/stars/secmuzz/CVE-2025-25612">
 
 ---
+## CVE-2025-25570 ()
+> 
+- [Jonathan1010/CVE-2025-25570](https://github.com/Jonathan1010/CVE-2025-25570)	<img alt="forks" src="https://img.shields.io/github/forks/Jonathan1010/CVE-2025-25570">	<img alt="stars" src="https://img.shields.io/github/stars/Jonathan1010/CVE-2025-25570">
+
+---
 ## CVE-2025-25500 ()
 > 
 - [H3T76/CVE-2025-25500](https://github.com/H3T76/CVE-2025-25500)	<img alt="forks" src="https://img.shields.io/github/forks/H3T76/CVE-2025-25500">	<img alt="stars" src="https://img.shields.io/github/stars/H3T76/CVE-2025-25500">
@@ -10959,6 +10966,7 @@
 ## CVE-2025-1562 ()
 > 
 - [maximo896/CVE-2025-1562](https://github.com/maximo896/CVE-2025-1562)	<img alt="forks" src="https://img.shields.io/github/forks/maximo896/CVE-2025-1562">	<img alt="stars" src="https://img.shields.io/github/stars/maximo896/CVE-2025-1562">
+- [Jonathan1010/CVE-2025-1562](https://github.com/Jonathan1010/CVE-2025-1562)	<img alt="forks" src="https://img.shields.io/github/forks/Jonathan1010/CVE-2025-1562">	<img alt="stars" src="https://img.shields.io/github/stars/Jonathan1010/CVE-2025-1562">
 
 ---
 ## CVE-2025-15602 ()

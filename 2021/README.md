@@ -9249,6 +9249,7 @@
 - [K3ysTr0K3R/CVE-2021-22205](https://github.com/K3ysTr0K3R/CVE-2021-22205)	<img alt="forks" src="https://img.shields.io/github/forks/K3ysTr0K3R/CVE-2021-22205">	<img alt="stars" src="https://img.shields.io/github/stars/K3ysTr0K3R/CVE-2021-22205">
 - [CyberCTF/vulhub-gitlab-cve-2021-22205](https://github.com/CyberCTF/vulhub-gitlab-cve-2021-22205)	<img alt="forks" src="https://img.shields.io/github/forks/CyberCTF/vulhub-gitlab-cve-2021-22205">	<img alt="stars" src="https://img.shields.io/github/stars/CyberCTF/vulhub-gitlab-cve-2021-22205">
 - [d4ytox/CVE-2021-22205](https://github.com/d4ytox/CVE-2021-22205)	<img alt="forks" src="https://img.shields.io/github/forks/d4ytox/CVE-2021-22205">	<img alt="stars" src="https://img.shields.io/github/stars/d4ytox/CVE-2021-22205">
+- [sedstef/CVE-2021-22205-GitLab-RCE](https://github.com/sedstef/CVE-2021-22205-GitLab-RCE)	<img alt="forks" src="https://img.shields.io/github/forks/sedstef/CVE-2021-22205-GitLab-RCE">	<img alt="stars" src="https://img.shields.io/github/stars/sedstef/CVE-2021-22205-GitLab-RCE">
 
 ---
 ## CVE-2021-22204 (2021-04-23T18:15:00)
