@@ -1867,6 +1867,11 @@ use after free.
 - [neohob/odinroot](https://github.com/neohob/odinroot)	<img alt="forks" src="https://img.shields.io/github/forks/neohob/odinroot">	<img alt="stars" src="https://img.shields.io/github/stars/neohob/odinroot">
 
 ---
+## CVE-2019-2181 ()
+> 
+- [R0rt1z2/CVE-2019-2181-FireOS](https://github.com/R0rt1z2/CVE-2019-2181-FireOS)	<img alt="forks" src="https://img.shields.io/github/forks/R0rt1z2/CVE-2019-2181-FireOS">	<img alt="stars" src="https://img.shields.io/github/stars/R0rt1z2/CVE-2019-2181-FireOS">
+
+---
 ## CVE-2019-2115 ()
 > 
 - [Fred12301/CVE-2019-2115-Pixel-2-2-XL](https://github.com/Fred12301/CVE-2019-2115-Pixel-2-2-XL)	<img alt="forks" src="https://img.shields.io/github/forks/Fred12301/CVE-2019-2115-Pixel-2-2-XL">	<img alt="stars" src="https://img.shields.io/github/stars/Fred12301/CVE-2019-2115-Pixel-2-2-XL">

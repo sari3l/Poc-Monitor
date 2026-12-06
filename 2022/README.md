@@ -32334,6 +32334,7 @@ The ping process runs in a capability mode sandbox on all affected versions of 
 ## CVE-2022-22706 ()
 > 
 - [byt3quester/CVE-2022-22706-poc](https://github.com/byt3quester/CVE-2022-22706-poc)	<img alt="forks" src="https://img.shields.io/github/forks/byt3quester/CVE-2022-22706-poc">	<img alt="stars" src="https://img.shields.io/github/stars/byt3quester/CVE-2022-22706-poc">
+- [color88/CVE-2022-22706-CVE-2026-43499-y70t-app](https://github.com/color88/CVE-2022-22706-CVE-2026-43499-y70t-app)	<img alt="forks" src="https://img.shields.io/github/forks/color88/CVE-2022-22706-CVE-2026-43499-y70t-app">	<img alt="stars" src="https://img.shields.io/github/stars/color88/CVE-2022-22706-CVE-2026-43499-y70t-app">
 
 ---
 ## CVE-2022-2268 (2022-07-04T13:15:00)
