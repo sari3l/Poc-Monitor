@@ -9939,6 +9939,7 @@
 - [alinaclark672377250/CVE-2025-24813](https://github.com/alinaclark672377250/CVE-2025-24813)	<img alt="forks" src="https://img.shields.io/github/forks/alinaclark672377250/CVE-2025-24813">	<img alt="stars" src="https://img.shields.io/github/stars/alinaclark672377250/CVE-2025-24813">
 - [johnyProDev/CVE-2025-24813-PoC](https://github.com/johnyProDev/CVE-2025-24813-PoC)	<img alt="forks" src="https://img.shields.io/github/forks/johnyProDev/CVE-2025-24813-PoC">	<img alt="stars" src="https://img.shields.io/github/stars/johnyProDev/CVE-2025-24813-PoC">
 - [AabyssZG/SpringBoot-Scan](https://github.com/AabyssZG/SpringBoot-Scan)	<img alt="forks" src="https://img.shields.io/github/forks/AabyssZG/SpringBoot-Scan">	<img alt="stars" src="https://img.shields.io/github/stars/AabyssZG/SpringBoot-Scan">
+- [wazuhuserwazuh-afk/CVE-2025-24813](https://github.com/wazuhuserwazuh-afk/CVE-2025-24813)	<img alt="forks" src="https://img.shields.io/github/forks/wazuhuserwazuh-afk/CVE-2025-24813">	<img alt="stars" src="https://img.shields.io/github/stars/wazuhuserwazuh-afk/CVE-2025-24813">
 
 ---
 ## CVE-2025-24801 ()
@@ -10967,6 +10968,7 @@
 > 
 - [maximo896/CVE-2025-1562](https://github.com/maximo896/CVE-2025-1562)	<img alt="forks" src="https://img.shields.io/github/forks/maximo896/CVE-2025-1562">	<img alt="stars" src="https://img.shields.io/github/stars/maximo896/CVE-2025-1562">
 - [Jonathan1010/CVE-2025-1562](https://github.com/Jonathan1010/CVE-2025-1562)	<img alt="forks" src="https://img.shields.io/github/forks/Jonathan1010/CVE-2025-1562">	<img alt="stars" src="https://img.shields.io/github/stars/Jonathan1010/CVE-2025-1562">
+- [gmh5225/CVE-2025-1562](https://github.com/gmh5225/CVE-2025-1562)	<img alt="forks" src="https://img.shields.io/github/forks/gmh5225/CVE-2025-1562">	<img alt="stars" src="https://img.shields.io/github/stars/gmh5225/CVE-2025-1562">
 
 ---
 ## CVE-2025-15602 ()
