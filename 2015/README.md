@@ -125,6 +125,12 @@
 - [cved-sources/cve-2015-8103](https://github.com/cved-sources/cve-2015-8103)	<img alt="forks" src="https://img.shields.io/github/forks/cved-sources/cve-2015-8103">	<img alt="stars" src="https://img.shields.io/github/stars/cved-sources/cve-2015-8103">
 
 ---
+## CVE-2015-7755 ()
+> 
+- [hdm/juniper-cve-2015-7755](https://github.com/hdm/juniper-cve-2015-7755)	<img alt="forks" src="https://img.shields.io/github/forks/hdm/juniper-cve-2015-7755">	<img alt="stars" src="https://img.shields.io/github/stars/hdm/juniper-cve-2015-7755">
+- [cinno/CVE-2015-7755-POC](https://github.com/cinno/CVE-2015-7755-POC)	<img alt="forks" src="https://img.shields.io/github/forks/cinno/CVE-2015-7755-POC">	<img alt="stars" src="https://img.shields.io/github/stars/cinno/CVE-2015-7755-POC">
+
+---
 ## CVE-2015-7547 (2016-02-18T21:59:00)
 > Multiple stack-based buffer overflows in the (1) send_dg and (2) send_vc functions in the libresolv library in the GNU C Library (aka glibc or libc6) before 2.23 allow remote attackers to cause a denial of service (crash) or possibly execute arbitrary code via a crafted DNS response that triggers a call to the getaddrinfo function with the AF_UNSPEC or AF_INET6 address family, related to performing "dual A/AAAA DNS queries" and the libnss_dns.so.2 NSS module.
 - [Stick-U235/CVE-2015-7547-Research](https://github.com/Stick-U235/CVE-2015-7547-Research)	<img alt="forks" src="https://img.shields.io/github/forks/Stick-U235/CVE-2015-7547-Research">	<img alt="stars" src="https://img.shields.io/github/stars/Stick-U235/CVE-2015-7547-Research">
