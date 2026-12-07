@@ -5154,6 +5154,11 @@
 - [Ez4rd1x1/CVE-2026-58138-Research](https://github.com/Ez4rd1x1/CVE-2026-58138-Research)	<img alt="forks" src="https://img.shields.io/github/forks/Ez4rd1x1/CVE-2026-58138-Research">	<img alt="stars" src="https://img.shields.io/github/stars/Ez4rd1x1/CVE-2026-58138-Research">
 
 ---
+## CVE-2026-58123 ()
+> 
+- [Jonathan1010/CVE-2026-58123](https://github.com/Jonathan1010/CVE-2026-58123)	<img alt="forks" src="https://img.shields.io/github/forks/Jonathan1010/CVE-2026-58123">	<img alt="stars" src="https://img.shields.io/github/stars/Jonathan1010/CVE-2026-58123">
+
+---
 ## CVE-2026-58116 ()
 > 
 - [Hunt-Benito/llama-factory-webui-rce-cve-2026-58116-trust-remote-code-model-path-injection](https://github.com/Hunt-Benito/llama-factory-webui-rce-cve-2026-58116-trust-remote-code-model-path-injection)	<img alt="forks" src="https://img.shields.io/github/forks/Hunt-Benito/llama-factory-webui-rce-cve-2026-58116-trust-remote-code-model-path-injection">	<img alt="stars" src="https://img.shields.io/github/stars/Hunt-Benito/llama-factory-webui-rce-cve-2026-58116-trust-remote-code-model-path-injection">
@@ -5269,6 +5274,7 @@
 - [Mohammad-008/rsfiles-CVE-2026-57827](https://github.com/Mohammad-008/rsfiles-CVE-2026-57827)	<img alt="forks" src="https://img.shields.io/github/forks/Mohammad-008/rsfiles-CVE-2026-57827">	<img alt="stars" src="https://img.shields.io/github/stars/Mohammad-008/rsfiles-CVE-2026-57827">
 - [jjkk123123/CVE-2026-57827](https://github.com/jjkk123123/CVE-2026-57827)	<img alt="forks" src="https://img.shields.io/github/forks/jjkk123123/CVE-2026-57827">	<img alt="stars" src="https://img.shields.io/github/stars/jjkk123123/CVE-2026-57827">
 - [g0d150ne/CVE_2026_57827](https://github.com/g0d150ne/CVE_2026_57827)	<img alt="forks" src="https://img.shields.io/github/forks/g0d150ne/CVE_2026_57827">	<img alt="stars" src="https://img.shields.io/github/stars/g0d150ne/CVE_2026_57827">
+- [Jonathan1010/CVE-2026-57827](https://github.com/Jonathan1010/CVE-2026-57827)	<img alt="forks" src="https://img.shields.io/github/forks/Jonathan1010/CVE-2026-57827">	<img alt="stars" src="https://img.shields.io/github/stars/Jonathan1010/CVE-2026-57827">
 
 ---
 ## CVE-2026-57821 ()
@@ -5394,6 +5400,7 @@
 - [rimbadirgantara/CVE-2026-56291.yaml](https://github.com/rimbadirgantara/CVE-2026-56291.yaml)	<img alt="forks" src="https://img.shields.io/github/forks/rimbadirgantara/CVE-2026-56291.yaml">	<img alt="stars" src="https://img.shields.io/github/stars/rimbadirgantara/CVE-2026-56291.yaml">
 - [0xdenis77/CVE-2026-56291](https://github.com/0xdenis77/CVE-2026-56291)	<img alt="forks" src="https://img.shields.io/github/forks/0xdenis77/CVE-2026-56291">	<img alt="stars" src="https://img.shields.io/github/stars/0xdenis77/CVE-2026-56291">
 - [ChiefYoru/CVE-2026-56291_PoC](https://github.com/ChiefYoru/CVE-2026-56291_PoC)	<img alt="forks" src="https://img.shields.io/github/forks/ChiefYoru/CVE-2026-56291_PoC">	<img alt="stars" src="https://img.shields.io/github/stars/ChiefYoru/CVE-2026-56291_PoC">
+- [Jonathan1010/CVE-2026-56291](https://github.com/Jonathan1010/CVE-2026-56291)	<img alt="forks" src="https://img.shields.io/github/forks/Jonathan1010/CVE-2026-56291">	<img alt="stars" src="https://img.shields.io/github/stars/Jonathan1010/CVE-2026-56291">
 
 ---
 ## CVE-2026-56290 ()
@@ -5404,6 +5411,12 @@
 - [ChiefYoru/CVE-2026-56290_PoC](https://github.com/ChiefYoru/CVE-2026-56290_PoC)	<img alt="forks" src="https://img.shields.io/github/forks/ChiefYoru/CVE-2026-56290_PoC">	<img alt="stars" src="https://img.shields.io/github/stars/ChiefYoru/CVE-2026-56290_PoC">
 - [katranSefa/CVE-2026-56290](https://github.com/katranSefa/CVE-2026-56290)	<img alt="forks" src="https://img.shields.io/github/forks/katranSefa/CVE-2026-56290">	<img alt="stars" src="https://img.shields.io/github/stars/katranSefa/CVE-2026-56290">
 - [Mushr00w/CVE-2026-56290](https://github.com/Mushr00w/CVE-2026-56290)	<img alt="forks" src="https://img.shields.io/github/forks/Mushr00w/CVE-2026-56290">	<img alt="stars" src="https://img.shields.io/github/stars/Mushr00w/CVE-2026-56290">
+- [Jonathan1010/CVE-2026-56290](https://github.com/Jonathan1010/CVE-2026-56290)	<img alt="forks" src="https://img.shields.io/github/forks/Jonathan1010/CVE-2026-56290">	<img alt="stars" src="https://img.shields.io/github/stars/Jonathan1010/CVE-2026-56290">
+
+---
+## CVE-2026-56265 ()
+> 
+- [Jonathan1010/CVE-2026-56265](https://github.com/Jonathan1010/CVE-2026-56265)	<img alt="forks" src="https://img.shields.io/github/forks/Jonathan1010/CVE-2026-56265">	<img alt="stars" src="https://img.shields.io/github/stars/Jonathan1010/CVE-2026-56265">
 
 ---
 ## CVE-2026-56190 ()
@@ -5420,6 +5433,7 @@
 - [sentinel-aidefense/CVE-2026-56164-EXP](https://github.com/sentinel-aidefense/CVE-2026-56164-EXP)	<img alt="forks" src="https://img.shields.io/github/forks/sentinel-aidefense/CVE-2026-56164-EXP">	<img alt="stars" src="https://img.shields.io/github/stars/sentinel-aidefense/CVE-2026-56164-EXP">
 - [sam00/POC-CVE-2026-56164-exploit](https://github.com/sam00/POC-CVE-2026-56164-exploit)	<img alt="forks" src="https://img.shields.io/github/forks/sam00/POC-CVE-2026-56164-exploit">	<img alt="stars" src="https://img.shields.io/github/stars/sam00/POC-CVE-2026-56164-exploit">
 - [WismanSec/sharepoint-2026-poc](https://github.com/WismanSec/sharepoint-2026-poc)	<img alt="forks" src="https://img.shields.io/github/forks/WismanSec/sharepoint-2026-poc">	<img alt="stars" src="https://img.shields.io/github/stars/WismanSec/sharepoint-2026-poc">
+- [Jonathan1010/CVE-2026-56164](https://github.com/Jonathan1010/CVE-2026-56164)	<img alt="forks" src="https://img.shields.io/github/forks/Jonathan1010/CVE-2026-56164">	<img alt="stars" src="https://img.shields.io/github/stars/Jonathan1010/CVE-2026-56164">
 
 ---
 ## CVE-2026-56158 ()
@@ -5452,6 +5466,16 @@
 ## CVE-2026-56096 ()
 > 
 - [yairHinkis/CVE-2026-56096](https://github.com/yairHinkis/CVE-2026-56096)	<img alt="forks" src="https://img.shields.io/github/forks/yairHinkis/CVE-2026-56096">	<img alt="stars" src="https://img.shields.io/github/stars/yairHinkis/CVE-2026-56096">
+
+---
+## CVE-2026-56070 ()
+> 
+- [Jonathan1010/CVE-2026-56070](https://github.com/Jonathan1010/CVE-2026-56070)	<img alt="forks" src="https://img.shields.io/github/forks/Jonathan1010/CVE-2026-56070">	<img alt="stars" src="https://img.shields.io/github/stars/Jonathan1010/CVE-2026-56070">
+
+---
+## CVE-2026-56062 ()
+> 
+- [Jonathan1010/CVE-2026-56062](https://github.com/Jonathan1010/CVE-2026-56062)	<img alt="forks" src="https://img.shields.io/github/forks/Jonathan1010/CVE-2026-56062">	<img alt="stars" src="https://img.shields.io/github/stars/Jonathan1010/CVE-2026-56062">
 
 ---
 ## CVE-2026-56011 ()
@@ -5578,6 +5602,7 @@
 - [sfewer-r7/CVE-2026-55040](https://github.com/sfewer-r7/CVE-2026-55040)	<img alt="forks" src="https://img.shields.io/github/forks/sfewer-r7/CVE-2026-55040">	<img alt="stars" src="https://img.shields.io/github/stars/sfewer-r7/CVE-2026-55040">
 - [l0ggg/CVE-2026-55040](https://github.com/l0ggg/CVE-2026-55040)	<img alt="forks" src="https://img.shields.io/github/forks/l0ggg/CVE-2026-55040">	<img alt="stars" src="https://img.shields.io/github/stars/l0ggg/CVE-2026-55040">
 - [maxprog-svg/CVE-2026-55040-Mass-Exploit](https://github.com/maxprog-svg/CVE-2026-55040-Mass-Exploit)	<img alt="forks" src="https://img.shields.io/github/forks/maxprog-svg/CVE-2026-55040-Mass-Exploit">	<img alt="stars" src="https://img.shields.io/github/stars/maxprog-svg/CVE-2026-55040-Mass-Exploit">
+- [Jonathan1010/CVE-2026-55040](https://github.com/Jonathan1010/CVE-2026-55040)	<img alt="forks" src="https://img.shields.io/github/forks/Jonathan1010/CVE-2026-55040">	<img alt="stars" src="https://img.shields.io/github/stars/Jonathan1010/CVE-2026-55040">
 
 ---
 ## CVE-2026-54998 ()
@@ -5605,6 +5630,11 @@
 - [HORKimhab/CVE-2026-54900](https://github.com/HORKimhab/CVE-2026-54900)	<img alt="forks" src="https://img.shields.io/github/forks/HORKimhab/CVE-2026-54900">	<img alt="stars" src="https://img.shields.io/github/stars/HORKimhab/CVE-2026-54900">
 
 ---
+## CVE-2026-54836 ()
+> 
+- [Jonathan1010/CVE-2026-54836](https://github.com/Jonathan1010/CVE-2026-54836)	<img alt="forks" src="https://img.shields.io/github/forks/Jonathan1010/CVE-2026-54836">	<img alt="stars" src="https://img.shields.io/github/stars/Jonathan1010/CVE-2026-54836">
+
+---
 ## CVE-2026-54807 ()
 > 
 - [izxci/CVE-2026-54807](https://github.com/izxci/CVE-2026-54807)	<img alt="forks" src="https://img.shields.io/github/forks/izxci/CVE-2026-54807">	<img alt="stars" src="https://img.shields.io/github/stars/izxci/CVE-2026-54807">
@@ -5629,6 +5659,11 @@
 ## CVE-2026-5465 ()
 > 
 - [kaleth4/CVE-2026-5465](https://github.com/kaleth4/CVE-2026-5465)	<img alt="forks" src="https://img.shields.io/github/forks/kaleth4/CVE-2026-5465">	<img alt="stars" src="https://img.shields.io/github/stars/kaleth4/CVE-2026-5465">
+
+---
+## CVE-2026-54617 ()
+> 
+- [Jonathan1010/CVE-2026-54617](https://github.com/Jonathan1010/CVE-2026-54617)	<img alt="forks" src="https://img.shields.io/github/forks/Jonathan1010/CVE-2026-54617">	<img alt="stars" src="https://img.shields.io/github/stars/Jonathan1010/CVE-2026-54617">
 
 ---
 ## CVE-2026-54597 ()
@@ -5679,6 +5714,11 @@
 - [Resellnom/litespeed-cpanel-cve-2026-54420-fix](https://github.com/Resellnom/litespeed-cpanel-cve-2026-54420-fix)	<img alt="forks" src="https://img.shields.io/github/forks/Resellnom/litespeed-cpanel-cve-2026-54420-fix">	<img alt="stars" src="https://img.shields.io/github/stars/Resellnom/litespeed-cpanel-cve-2026-54420-fix">
 - [fevar54/CVE-2026-54420-LiteSpeed-Symlink-Exploit](https://github.com/fevar54/CVE-2026-54420-LiteSpeed-Symlink-Exploit)	<img alt="forks" src="https://img.shields.io/github/forks/fevar54/CVE-2026-54420-LiteSpeed-Symlink-Exploit">	<img alt="stars" src="https://img.shields.io/github/stars/fevar54/CVE-2026-54420-LiteSpeed-Symlink-Exploit">
 - [HORKimhab/CVE-2026-54420](https://github.com/HORKimhab/CVE-2026-54420)	<img alt="forks" src="https://img.shields.io/github/forks/HORKimhab/CVE-2026-54420">	<img alt="stars" src="https://img.shields.io/github/stars/HORKimhab/CVE-2026-54420">
+
+---
+## CVE-2026-54419 ()
+> 
+- [Jonathan1010/CVE-2026-54419](https://github.com/Jonathan1010/CVE-2026-54419)	<img alt="forks" src="https://img.shields.io/github/forks/Jonathan1010/CVE-2026-54419">	<img alt="stars" src="https://img.shields.io/github/stars/Jonathan1010/CVE-2026-54419">
 
 ---
 ## CVE-2026-54415 ()
@@ -6514,6 +6554,11 @@
 ## CVE-2026-49097 ()
 > 
 - [oscerd/CVE-2026-49097](https://github.com/oscerd/CVE-2026-49097)	<img alt="forks" src="https://img.shields.io/github/forks/oscerd/CVE-2026-49097">	<img alt="stars" src="https://img.shields.io/github/stars/oscerd/CVE-2026-49097">
+
+---
+## CVE-2026-490949 ()
+> 
+- [SangSenimanWartefak/CVE-2026-490949](https://github.com/SangSenimanWartefak/CVE-2026-490949)	<img alt="forks" src="https://img.shields.io/github/forks/SangSenimanWartefak/CVE-2026-490949">	<img alt="stars" src="https://img.shields.io/github/stars/SangSenimanWartefak/CVE-2026-490949">
 
 ---
 ## CVE-2026-49086 ()
@@ -14844,6 +14889,7 @@
 ## CVE-2026-145693 ()
 > 
 - [AmesianX/CVE-2026-145693-poc](https://github.com/AmesianX/CVE-2026-145693-poc)	<img alt="forks" src="https://img.shields.io/github/forks/AmesianX/CVE-2026-145693-poc">	<img alt="stars" src="https://img.shields.io/github/stars/AmesianX/CVE-2026-145693-poc">
+- [ubitquity/cve-2026-145693-exchange-virtual-patch](https://github.com/ubitquity/cve-2026-145693-exchange-virtual-patch)	<img alt="forks" src="https://img.shields.io/github/forks/ubitquity/cve-2026-145693-exchange-virtual-patch">	<img alt="stars" src="https://img.shields.io/github/stars/ubitquity/cve-2026-145693-exchange-virtual-patch">
 
 ---
 ## CVE-2026-145366 ()
@@ -14885,6 +14931,11 @@
 ## CVE-2026-14459 ()
 > 
 - [dasokkk/CVE-2026-14459-14460-pardus-software](https://github.com/dasokkk/CVE-2026-14459-14460-pardus-software)	<img alt="forks" src="https://img.shields.io/github/forks/dasokkk/CVE-2026-14459-14460-pardus-software">	<img alt="stars" src="https://img.shields.io/github/stars/dasokkk/CVE-2026-14459-14460-pardus-software">
+
+---
+## CVE-2026-144503 ()
+> 
+- [pjdelgadov/CVE-2026-144503-Jirafeau](https://github.com/pjdelgadov/CVE-2026-144503-Jirafeau)	<img alt="forks" src="https://img.shields.io/github/forks/pjdelgadov/CVE-2026-144503-Jirafeau">	<img alt="stars" src="https://img.shields.io/github/stars/pjdelgadov/CVE-2026-144503-Jirafeau">
 
 ---
 ## CVE-2026-144438 ()
@@ -14948,6 +14999,11 @@
 - [0xmrma/CVE-2026-14361](https://github.com/0xmrma/CVE-2026-14361)	<img alt="forks" src="https://img.shields.io/github/forks/0xmrma/CVE-2026-14361">	<img alt="stars" src="https://img.shields.io/github/stars/0xmrma/CVE-2026-14361">
 
 ---
+## CVE-2026-143532 ()
+> 
+- [suominen/CVE-2026-143532](https://github.com/suominen/CVE-2026-143532)	<img alt="forks" src="https://img.shields.io/github/forks/suominen/CVE-2026-143532">	<img alt="stars" src="https://img.shields.io/github/stars/suominen/CVE-2026-143532">
+
+---
 ## CVE-2026-1434 ()
 > 
 - [lukasz-rybak/CVE-2026-1434](https://github.com/lukasz-rybak/CVE-2026-1434)	<img alt="forks" src="https://img.shields.io/github/forks/lukasz-rybak/CVE-2026-1434">	<img alt="stars" src="https://img.shields.io/github/stars/lukasz-rybak/CVE-2026-1434">
@@ -15005,6 +15061,16 @@
 ## CVE-2026-1424 ()
 > 
 - [rsecroot/CVE-2026-1424](https://github.com/rsecroot/CVE-2026-1424)	<img alt="forks" src="https://img.shields.io/github/forks/rsecroot/CVE-2026-1424">	<img alt="stars" src="https://img.shields.io/github/stars/rsecroot/CVE-2026-1424">
+
+---
+## CVE-2026-142119 ()
+> 
+- [himfatihoner/CVE-2026-142119](https://github.com/himfatihoner/CVE-2026-142119)	<img alt="forks" src="https://img.shields.io/github/forks/himfatihoner/CVE-2026-142119">	<img alt="stars" src="https://img.shields.io/github/stars/himfatihoner/CVE-2026-142119">
+
+---
+## CVE-2026-142118 ()
+> 
+- [himfatihoner/CVE-2026-142118](https://github.com/himfatihoner/CVE-2026-142118)	<img alt="forks" src="https://img.shields.io/github/forks/himfatihoner/CVE-2026-142118">	<img alt="stars" src="https://img.shields.io/github/stars/himfatihoner/CVE-2026-142118">
 
 ---
 ## CVE-2026-14191 ()
@@ -16544,6 +16610,11 @@
 ## CVE-2026-125742 ()
 > 
 - [ThomasAtlantis/CVE-2026-125742](https://github.com/ThomasAtlantis/CVE-2026-125742)	<img alt="forks" src="https://img.shields.io/github/forks/ThomasAtlantis/CVE-2026-125742">	<img alt="stars" src="https://img.shields.io/github/stars/ThomasAtlantis/CVE-2026-125742">
+
+---
+## CVE-2026-125690 ()
+> 
+- [CoreUpdate-com/CVE-2026-125690-selfassessment](https://github.com/CoreUpdate-com/CVE-2026-125690-selfassessment)	<img alt="forks" src="https://img.shields.io/github/forks/CoreUpdate-com/CVE-2026-125690-selfassessment">	<img alt="stars" src="https://img.shields.io/github/stars/CoreUpdate-com/CVE-2026-125690-selfassessment">
 
 ---
 ## CVE-2026-125683 ()
@@ -19282,7 +19353,7 @@
 - [aarsaputra/php2shell](https://github.com/aarsaputra/php2shell)	<img alt="forks" src="https://img.shields.io/github/forks/aarsaputra/php2shell">	<img alt="stars" src="https://img.shields.io/github/stars/aarsaputra/php2shell">
 - [codesource/cve-check](https://github.com/codesource/cve-check)	<img alt="forks" src="https://img.shields.io/github/forks/codesource/cve-check">	<img alt="stars" src="https://img.shields.io/github/stars/codesource/cve-check">
 - [luivc1/php-vuln-responder](https://github.com/luivc1/php-vuln-responder)	<img alt="forks" src="https://img.shields.io/github/forks/luivc1/php-vuln-responder">	<img alt="stars" src="https://img.shields.io/github/stars/luivc1/php-vuln-responder">
-- [KtebhTeam/php2shell](https://github.com/KtebhTeam/php2shell)	<img alt="forks" src="https://img.shields.io/github/forks/KtebhTeam/php2shell">	<img alt="stars" src="https://img.shields.io/github/stars/KtebhTeam/php2shell">
+- [S4udiHa4k3r/php2shell](https://github.com/S4udiHa4k3r/php2shell)	<img alt="forks" src="https://img.shields.io/github/forks/S4udiHa4k3r/php2shell">	<img alt="stars" src="https://img.shields.io/github/stars/S4udiHa4k3r/php2shell">
 - [kaaangumus/php2shell-nuclei](https://github.com/kaaangumus/php2shell-nuclei)	<img alt="forks" src="https://img.shields.io/github/forks/kaaangumus/php2shell-nuclei">	<img alt="stars" src="https://img.shields.io/github/stars/kaaangumus/php2shell-nuclei">
 - [imaginal/docker-php74-trixie](https://github.com/imaginal/docker-php74-trixie)	<img alt="forks" src="https://img.shields.io/github/forks/imaginal/docker-php74-trixie">	<img alt="stars" src="https://img.shields.io/github/stars/imaginal/docker-php74-trixie">
 - [CyberRick-AI/php2shell-check](https://github.com/CyberRick-AI/php2shell-check)	<img alt="forks" src="https://img.shields.io/github/forks/CyberRick-AI/php2shell-check">	<img alt="stars" src="https://img.shields.io/github/stars/CyberRick-AI/php2shell-check">
@@ -19525,6 +19596,9 @@
 - [RooQs/php74-alpine](https://github.com/RooQs/php74-alpine)	<img alt="forks" src="https://img.shields.io/github/forks/RooQs/php74-alpine">	<img alt="stars" src="https://img.shields.io/github/stars/RooQs/php74-alpine">
 - [NewbieMt/php2shell-header-amplification-poc](https://github.com/NewbieMt/php2shell-header-amplification-poc)	<img alt="forks" src="https://img.shields.io/github/forks/NewbieMt/php2shell-header-amplification-poc">	<img alt="stars" src="https://img.shields.io/github/stars/NewbieMt/php2shell-header-amplification-poc">
 - [Jonathan1010/CVE-2026-109618](https://github.com/Jonathan1010/CVE-2026-109618)	<img alt="forks" src="https://img.shields.io/github/forks/Jonathan1010/CVE-2026-109618">	<img alt="stars" src="https://img.shields.io/github/stars/Jonathan1010/CVE-2026-109618">
+- [debugactiveprocess/CVE-2026-109618](https://github.com/debugactiveprocess/CVE-2026-109618)	<img alt="forks" src="https://img.shields.io/github/forks/debugactiveprocess/CVE-2026-109618">	<img alt="stars" src="https://img.shields.io/github/stars/debugactiveprocess/CVE-2026-109618">
+- [KaulikMakwana/php2shell-lab](https://github.com/KaulikMakwana/php2shell-lab)	<img alt="forks" src="https://img.shields.io/github/forks/KaulikMakwana/php2shell-lab">	<img alt="stars" src="https://img.shields.io/github/stars/KaulikMakwana/php2shell-lab">
+- [Liam-G/php2shell-audit](https://github.com/Liam-G/php2shell-audit)	<img alt="forks" src="https://img.shields.io/github/forks/Liam-G/php2shell-audit">	<img alt="stars" src="https://img.shields.io/github/stars/Liam-G/php2shell-audit">
 
 ---
 ## CVE-2026-10961 ()
@@ -20239,6 +20313,11 @@
 ## CVE-2026-104099 ()
 > 
 - [abraxas/cve-2026-104099-fabio-path-acl-bypass](https://github.com/abraxas/cve-2026-104099-fabio-path-acl-bypass)	<img alt="forks" src="https://img.shields.io/github/forks/abraxas/cve-2026-104099-fabio-path-acl-bypass">	<img alt="stars" src="https://img.shields.io/github/stars/abraxas/cve-2026-104099-fabio-path-acl-bypass">
+
+---
+## CVE-2026-104088 ()
+> 
+- [googlesky/CVE-2026-104088](https://github.com/googlesky/CVE-2026-104088)	<img alt="forks" src="https://img.shields.io/github/forks/googlesky/CVE-2026-104088">	<img alt="stars" src="https://img.shields.io/github/stars/googlesky/CVE-2026-104088">
 
 ---
 ## CVE-2026-104051 ()
