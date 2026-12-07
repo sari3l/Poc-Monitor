@@ -3488,6 +3488,7 @@
 - [BoianEduard/CVE-2021-40346](https://github.com/BoianEduard/CVE-2021-40346)	<img alt="forks" src="https://img.shields.io/github/forks/BoianEduard/CVE-2021-40346">	<img alt="stars" src="https://img.shields.io/github/stars/BoianEduard/CVE-2021-40346">
 - [rizemon/CS5331](https://github.com/rizemon/CS5331)	<img alt="forks" src="https://img.shields.io/github/forks/rizemon/CS5331">	<img alt="stars" src="https://img.shields.io/github/stars/rizemon/CS5331">
 - [jmg0929/CVE-2021-40346](https://github.com/jmg0929/CVE-2021-40346)	<img alt="forks" src="https://img.shields.io/github/forks/jmg0929/CVE-2021-40346">	<img alt="stars" src="https://img.shields.io/github/stars/jmg0929/CVE-2021-40346">
+- [Lumyos/CVE-2021-40346](https://github.com/Lumyos/CVE-2021-40346)	<img alt="forks" src="https://img.shields.io/github/forks/Lumyos/CVE-2021-40346">	<img alt="stars" src="https://img.shields.io/github/stars/Lumyos/CVE-2021-40346">
 
 ---
 ## CVE-2021-40345 (2021-10-26T11:15:00)
@@ -10234,6 +10235,7 @@
 - [VelesSecurity/CVE-2021-1675-PrintNightmare-Analysis](https://github.com/VelesSecurity/CVE-2021-1675-PrintNightmare-Analysis)	<img alt="forks" src="https://img.shields.io/github/forks/VelesSecurity/CVE-2021-1675-PrintNightmare-Analysis">	<img alt="stars" src="https://img.shields.io/github/stars/VelesSecurity/CVE-2021-1675-PrintNightmare-Analysis">
 - [HKenzoKimura/CVE-2021-1675](https://github.com/HKenzoKimura/CVE-2021-1675)	<img alt="forks" src="https://img.shields.io/github/forks/HKenzoKimura/CVE-2021-1675">	<img alt="stars" src="https://img.shields.io/github/stars/HKenzoKimura/CVE-2021-1675">
 - [pentagon404uzb/CVE-2021-1675-Local-Privilege-Escalation-CVSS-7.8-](https://github.com/pentagon404uzb/CVE-2021-1675-Local-Privilege-Escalation-CVSS-7.8-)	<img alt="forks" src="https://img.shields.io/github/forks/pentagon404uzb/CVE-2021-1675-Local-Privilege-Escalation-CVSS-7.8-">	<img alt="stars" src="https://img.shields.io/github/stars/pentagon404uzb/CVE-2021-1675-Local-Privilege-Escalation-CVSS-7.8-">
+- [initconf/cve-2021-1675-printnightmare](https://github.com/initconf/cve-2021-1675-printnightmare)	<img alt="forks" src="https://img.shields.io/github/forks/initconf/cve-2021-1675-printnightmare">	<img alt="stars" src="https://img.shields.io/github/stars/initconf/cve-2021-1675-printnightmare">
 
 ---
 ## CVE-2021-1589 (2021-09-23T03:15:00)

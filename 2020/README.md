@@ -6155,6 +6155,12 @@
 - [Live-Hack-CVE/CVE-2020-0569](https://github.com/Live-Hack-CVE/CVE-2020-0569)	<img alt="forks" src="https://img.shields.io/github/forks/Live-Hack-CVE/CVE-2020-0569">	<img alt="stars" src="https://img.shields.io/github/stars/Live-Hack-CVE/CVE-2020-0569">
 
 ---
+## CVE-2020-0452 ()
+> 
+- [Saral-09/cve-2020-0452-libexif-analysis](https://github.com/Saral-09/cve-2020-0452-libexif-analysis)	<img alt="forks" src="https://img.shields.io/github/forks/Saral-09/cve-2020-0452-libexif-analysis">	<img alt="stars" src="https://img.shields.io/github/stars/Saral-09/cve-2020-0452-libexif-analysis">
+- [ShaikUsaf/external_libexif_AOSP10_CVE-2020-0452](https://github.com/ShaikUsaf/external_libexif_AOSP10_CVE-2020-0452)	<img alt="forks" src="https://img.shields.io/github/forks/ShaikUsaf/external_libexif_AOSP10_CVE-2020-0452">	<img alt="stars" src="https://img.shields.io/github/stars/ShaikUsaf/external_libexif_AOSP10_CVE-2020-0452">
+
+---
 ## CVE-2020-0427 (2020-09-17T19:15:00)
 > In create_pinctrl of core.c, there is a possible out of bounds read due to a use after free. This could lead to local information disclosure with no additional execution privileges needed. User interaction is not needed for exploitation.Product: AndroidVersions: Android kernelAndroid ID: A-140550171
 - [Live-Hack-CVE/CVE-2020-0427](https://github.com/Live-Hack-CVE/CVE-2020-0427)	<img alt="forks" src="https://img.shields.io/github/forks/Live-Hack-CVE/CVE-2020-0427">	<img alt="stars" src="https://img.shields.io/github/stars/Live-Hack-CVE/CVE-2020-0427">
