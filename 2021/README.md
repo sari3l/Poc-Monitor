@@ -8112,6 +8112,7 @@
 > A security issue was discovered in Kubernetes where a user may be able to create a container with subpath volume mounts to access files & directories outside of the volume, including on the host filesystem.
 - [cdxiaodong/CVE-2021-25741](https://github.com/cdxiaodong/CVE-2021-25741)	<img alt="forks" src="https://img.shields.io/github/forks/cdxiaodong/CVE-2021-25741">	<img alt="stars" src="https://img.shields.io/github/stars/cdxiaodong/CVE-2021-25741">
 - [Betep0k/CVE-2021-25741](https://github.com/Betep0k/CVE-2021-25741)	<img alt="forks" src="https://img.shields.io/github/forks/Betep0k/CVE-2021-25741">	<img alt="stars" src="https://img.shields.io/github/stars/Betep0k/CVE-2021-25741">
+- [aligirisen/CVE-2021-25741-volume-isolation](https://github.com/aligirisen/CVE-2021-25741-volume-isolation)	<img alt="forks" src="https://img.shields.io/github/forks/aligirisen/CVE-2021-25741-volume-isolation">	<img alt="stars" src="https://img.shields.io/github/stars/aligirisen/CVE-2021-25741-volume-isolation">
 
 ---
 ## CVE-2021-25738 (2021-10-11T19:15:00)
