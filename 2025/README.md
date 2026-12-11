@@ -9256,6 +9256,16 @@
 - [mrk336/CVE-2025-27480](https://github.com/mrk336/CVE-2025-27480)	<img alt="forks" src="https://img.shields.io/github/forks/mrk336/CVE-2025-27480">	<img alt="stars" src="https://img.shields.io/github/stars/mrk336/CVE-2025-27480">
 
 ---
+## CVE-2025-2747 ()
+> 
+- [Jonathan1010/CVE-2025-2747](https://github.com/Jonathan1010/CVE-2025-2747)	<img alt="forks" src="https://img.shields.io/github/forks/Jonathan1010/CVE-2025-2747">	<img alt="stars" src="https://img.shields.io/github/stars/Jonathan1010/CVE-2025-2747">
+
+---
+## CVE-2025-2746 ()
+> 
+- [Jonathan1010/CVE-2025-2746](https://github.com/Jonathan1010/CVE-2025-2746)	<img alt="forks" src="https://img.shields.io/github/forks/Jonathan1010/CVE-2025-2746">	<img alt="stars" src="https://img.shields.io/github/stars/Jonathan1010/CVE-2025-2746">
+
+---
 ## CVE-2025-27415 ()
 > 
 - [jiseoung/CVE-2025-27415-PoC](https://github.com/jiseoung/CVE-2025-27415-PoC)	<img alt="forks" src="https://img.shields.io/github/forks/jiseoung/CVE-2025-27415-PoC">	<img alt="stars" src="https://img.shields.io/github/stars/jiseoung/CVE-2025-27415-PoC">
@@ -9282,6 +9292,11 @@
 ## CVE-2025-27237 ()
 > 
 - [HackingLZ/CVE-2025-27237](https://github.com/HackingLZ/CVE-2025-27237)	<img alt="forks" src="https://img.shields.io/github/forks/HackingLZ/CVE-2025-27237">	<img alt="stars" src="https://img.shields.io/github/stars/HackingLZ/CVE-2025-27237">
+
+---
+## CVE-2025-27223 ()
+> 
+- [Jonathan1010/CVE-2025-27223](https://github.com/Jonathan1010/CVE-2025-27223)	<img alt="forks" src="https://img.shields.io/github/forks/Jonathan1010/CVE-2025-27223">	<img alt="stars" src="https://img.shields.io/github/stars/Jonathan1010/CVE-2025-27223">
 
 ---
 ## CVE-2025-27210 ()
