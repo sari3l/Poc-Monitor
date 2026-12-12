@@ -31933,6 +31933,7 @@ The ping process runs in a capability mode sandbox on all affected versions of 
 - [meng-security/spring4shell-local-verification-lab](https://github.com/meng-security/spring4shell-local-verification-lab)	<img alt="forks" src="https://img.shields.io/github/forks/meng-security/spring4shell-local-verification-lab">	<img alt="stars" src="https://img.shields.io/github/stars/meng-security/spring4shell-local-verification-lab">
 - [beulahhh-coder/-CVE-2022-22965-Spring4Shell](https://github.com/beulahhh-coder/-CVE-2022-22965-Spring4Shell)	<img alt="forks" src="https://img.shields.io/github/forks/beulahhh-coder/-CVE-2022-22965-Spring4Shell">	<img alt="stars" src="https://img.shields.io/github/stars/beulahhh-coder/-CVE-2022-22965-Spring4Shell">
 - [googlesky/CVE-2022-22965](https://github.com/googlesky/CVE-2022-22965)	<img alt="forks" src="https://img.shields.io/github/forks/googlesky/CVE-2022-22965">	<img alt="stars" src="https://img.shields.io/github/stars/googlesky/CVE-2022-22965">
+- [K3ysTr0K3R/CVE-2022-22965](https://github.com/K3ysTr0K3R/CVE-2022-22965)	<img alt="forks" src="https://img.shields.io/github/forks/K3ysTr0K3R/CVE-2022-22965">	<img alt="stars" src="https://img.shields.io/github/stars/K3ysTr0K3R/CVE-2022-22965">
 
 ---
 ## CVE-2022-22963 (2022-04-01T23:15:00)

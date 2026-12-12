@@ -3168,6 +3168,11 @@ use after free.
 - [5l1v3r1/fuzzenv-exiv2](https://github.com/5l1v3r1/fuzzenv-exiv2)	<img alt="forks" src="https://img.shields.io/github/forks/5l1v3r1/fuzzenv-exiv2">	<img alt="stars" src="https://img.shields.io/github/stars/5l1v3r1/fuzzenv-exiv2">
 
 ---
+## CVE-2019-13358 ()
+> 
+- [DevBlocks42/CVE-2019-13358](https://github.com/DevBlocks42/CVE-2019-13358)	<img alt="forks" src="https://img.shields.io/github/forks/DevBlocks42/CVE-2019-13358">	<img alt="stars" src="https://img.shields.io/github/stars/DevBlocks42/CVE-2019-13358">
+
+---
 ## CVE-2019-1332 (2019-12-10T22:15:00)
 > A cross-site scripting (XSS) vulnerability exists when Microsoft SQL Server Reporting Services (SSRS) does not properly sanitize a specially-crafted web request to an affected SSRS server, aka 'Microsoft SQL Server Reporting Services XSS Vulnerability'.
 - [mbadanoiu/CVE-2019-1332](https://github.com/mbadanoiu/CVE-2019-1332)	<img alt="forks" src="https://img.shields.io/github/forks/mbadanoiu/CVE-2019-1332">	<img alt="stars" src="https://img.shields.io/github/stars/mbadanoiu/CVE-2019-1332">
