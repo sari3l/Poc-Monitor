@@ -2070,6 +2070,11 @@
 - [andikahilmy/CVE-2018-11307-jackson-databind-vulnerable](https://github.com/andikahilmy/CVE-2018-11307-jackson-databind-vulnerable)	<img alt="forks" src="https://img.shields.io/github/forks/andikahilmy/CVE-2018-11307-jackson-databind-vulnerable">	<img alt="stars" src="https://img.shields.io/github/stars/andikahilmy/CVE-2018-11307-jackson-databind-vulnerable">
 
 ---
+## CVE-2018-11236 ()
+> 
+- [johnyProDev/CVE-2018-11236-PoC](https://github.com/johnyProDev/CVE-2018-11236-PoC)	<img alt="forks" src="https://img.shields.io/github/forks/johnyProDev/CVE-2018-11236-PoC">	<img alt="stars" src="https://img.shields.io/github/stars/johnyProDev/CVE-2018-11236-PoC">
+
+---
 ## CVE-2018-11235 (2018-05-30T04:29:00)
 > In Git before 2.13.7, 2.14.x before 2.14.4, 2.15.x before 2.15.2, 2.16.x before 2.16.4, and 2.17.x before 2.17.1, remote code execution can occur. With a crafted .gitmodules file, a malicious project can execute an arbitrary script on a machine that runs "git clone --recurse-submodules" because submodule "names" are obtained from this file, and then appended to $GIT_DIR/modules, leading to directory traversal with "../" in a name. Finally, post-checkout hooks from a submodule are executed, bypassing the intended design in which hooks are not obtained from a remote server.
 - [EmaVirgRep/CVE-2018-11235](https://github.com/EmaVirgRep/CVE-2018-11235)	<img alt="forks" src="https://img.shields.io/github/forks/EmaVirgRep/CVE-2018-11235">	<img alt="stars" src="https://img.shields.io/github/stars/EmaVirgRep/CVE-2018-11235">
