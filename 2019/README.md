@@ -2496,6 +2496,11 @@ use after free.
 - [K3ysTr0K3R/CVE-2019-17382-EXPLOIT](https://github.com/K3ysTr0K3R/CVE-2019-17382-EXPLOIT)	<img alt="forks" src="https://img.shields.io/github/forks/K3ysTr0K3R/CVE-2019-17382-EXPLOIT">	<img alt="stars" src="https://img.shields.io/github/stars/K3ysTr0K3R/CVE-2019-17382-EXPLOIT">
 
 ---
+## CVE-2019-1732 ()
+> 
+- [00xAuto/tagWND-CVE-2019-1732](https://github.com/00xAuto/tagWND-CVE-2019-1732)	<img alt="forks" src="https://img.shields.io/github/forks/00xAuto/tagWND-CVE-2019-1732">	<img alt="stars" src="https://img.shields.io/github/stars/00xAuto/tagWND-CVE-2019-1732">
+
+---
 ## CVE-2019-17240 (2019-10-06T19:15:00)
 > bl-kernel/security.class.php in Bludit 3.9.2 allows attackers to bypass a brute-force protection mechanism by using many different forged X-Forwarded-For or Client-IP HTTP headers.
 - [mind2hex/CVE-2019-17240](https://github.com/mind2hex/CVE-2019-17240)	<img alt="forks" src="https://img.shields.io/github/forks/mind2hex/CVE-2019-17240">	<img alt="stars" src="https://img.shields.io/github/stars/mind2hex/CVE-2019-17240">

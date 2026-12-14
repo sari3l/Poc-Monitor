@@ -1862,6 +1862,7 @@
 ## CVE-2025-64714 ()
 > 
 - [Medaz-Sploit/CVE-2025-64714-privatebin-2.0.2-PoC](https://github.com/Medaz-Sploit/CVE-2025-64714-privatebin-2.0.2-PoC)	<img alt="forks" src="https://img.shields.io/github/forks/Medaz-Sploit/CVE-2025-64714-privatebin-2.0.2-PoC">	<img alt="stars" src="https://img.shields.io/github/stars/Medaz-Sploit/CVE-2025-64714-privatebin-2.0.2-PoC">
+- [sudoanthony/cve-2025-64714-privatebin-lfi](https://github.com/sudoanthony/cve-2025-64714-privatebin-lfi)	<img alt="forks" src="https://img.shields.io/github/forks/sudoanthony/cve-2025-64714-privatebin-lfi">	<img alt="stars" src="https://img.shields.io/github/stars/sudoanthony/cve-2025-64714-privatebin-lfi">
 
 ---
 ## CVE-2025-64708 ()

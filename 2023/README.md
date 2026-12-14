@@ -4869,6 +4869,7 @@ Ivanti Endpoint Manager Mobile (EPMM), formerly MobileIron Core, through 11.10 a
 - [leoanggal1/CVE-2023-3452-PoC](https://github.com/leoanggal1/CVE-2023-3452-PoC)	<img alt="forks" src="https://img.shields.io/github/forks/leoanggal1/CVE-2023-3452-PoC">	<img alt="stars" src="https://img.shields.io/github/stars/leoanggal1/CVE-2023-3452-PoC">
 - [Alpastx/CVE-2023-3452---WordPress-Canto-Plugin-RCE](https://github.com/Alpastx/CVE-2023-3452---WordPress-Canto-Plugin-RCE)	<img alt="forks" src="https://img.shields.io/github/forks/Alpastx/CVE-2023-3452---WordPress-Canto-Plugin-RCE">	<img alt="stars" src="https://img.shields.io/github/stars/Alpastx/CVE-2023-3452---WordPress-Canto-Plugin-RCE">
 - [Hirusha-N/CVE-2021-34527-CVE-2023-38831-and-CVE-2023-32784](https://github.com/Hirusha-N/CVE-2021-34527-CVE-2023-38831-and-CVE-2023-32784)	<img alt="forks" src="https://img.shields.io/github/forks/Hirusha-N/CVE-2021-34527-CVE-2023-38831-and-CVE-2023-32784">	<img alt="stars" src="https://img.shields.io/github/stars/Hirusha-N/CVE-2021-34527-CVE-2023-38831-and-CVE-2023-32784">
+- [sudoanthony/cve-2023-3452-canto-poc](https://github.com/sudoanthony/cve-2023-3452-canto-poc)	<img alt="forks" src="https://img.shields.io/github/forks/sudoanthony/cve-2023-3452-canto-poc">	<img alt="stars" src="https://img.shields.io/github/stars/sudoanthony/cve-2023-3452-canto-poc">
 
 ---
 ## CVE-2023-3450 (2023-06-28T18:15:00)
