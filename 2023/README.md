@@ -5602,8 +5602,9 @@ Fixed in version 6.4.1.
 ---
 ## CVE-2023-31902 ()
 > 
-- [xl337x/CVE-2023-31902](https://github.com/xl337x/CVE-2023-31902)	<img alt="forks" src="https://img.shields.io/github/forks/xl337x/CVE-2023-31902">	<img alt="stars" src="https://img.shields.io/github/stars/xl337x/CVE-2023-31902">
+- [mahdiesta/CVE-2023-31902](https://github.com/mahdiesta/CVE-2023-31902)	<img alt="forks" src="https://img.shields.io/github/forks/mahdiesta/CVE-2023-31902">	<img alt="stars" src="https://img.shields.io/github/stars/mahdiesta/CVE-2023-31902">
 - [blue0x1/mobilemouse-exploit](https://github.com/blue0x1/mobilemouse-exploit)	<img alt="forks" src="https://img.shields.io/github/forks/blue0x1/mobilemouse-exploit">	<img alt="stars" src="https://img.shields.io/github/stars/blue0x1/mobilemouse-exploit">
+- [lypd0/mouseserver-exploit](https://github.com/lypd0/mouseserver-exploit)	<img alt="forks" src="https://img.shields.io/github/forks/lypd0/mouseserver-exploit">	<img alt="stars" src="https://img.shields.io/github/stars/lypd0/mouseserver-exploit">
 
 ---
 ## CVE-2023-31853 (2023-07-17T15:15:00)
