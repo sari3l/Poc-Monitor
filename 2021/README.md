@@ -2791,6 +2791,8 @@
 - [SyedHanzilaHatim/Apache_CVE-2021-41773](https://github.com/SyedHanzilaHatim/Apache_CVE-2021-41773)	<img alt="forks" src="https://img.shields.io/github/forks/SyedHanzilaHatim/Apache_CVE-2021-41773">	<img alt="stars" src="https://img.shields.io/github/stars/SyedHanzilaHatim/Apache_CVE-2021-41773">
 - [timerlut/-11](https://github.com/timerlut/-11)	<img alt="forks" src="https://img.shields.io/github/forks/timerlut/-11">	<img alt="stars" src="https://img.shields.io/github/stars/timerlut/-11">
 - [TheoCerveraLede/auditoria-ciberseguridad-ypf](https://github.com/TheoCerveraLede/auditoria-ciberseguridad-ypf)	<img alt="forks" src="https://img.shields.io/github/forks/TheoCerveraLede/auditoria-ciberseguridad-ypf">	<img alt="stars" src="https://img.shields.io/github/stars/TheoCerveraLede/auditoria-ciberseguridad-ypf">
+- [mkyUt321/cve-2021-41773-docker-demo](https://github.com/mkyUt321/cve-2021-41773-docker-demo)	<img alt="forks" src="https://img.shields.io/github/forks/mkyUt321/cve-2021-41773-docker-demo">	<img alt="stars" src="https://img.shields.io/github/stars/mkyUt321/cve-2021-41773-docker-demo">
+- [Bl00dr4yne/cve-2021-41773-lab](https://github.com/Bl00dr4yne/cve-2021-41773-lab)	<img alt="forks" src="https://img.shields.io/github/forks/Bl00dr4yne/cve-2021-41773-lab">	<img alt="stars" src="https://img.shields.io/github/stars/Bl00dr4yne/cve-2021-41773-lab">
 
 ---
 ## CVE-2021-41771 (2021-11-08T06:15:00)
