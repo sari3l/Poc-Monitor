@@ -4973,6 +4973,7 @@ Substitutions in server context that use a backreferences or variables as the f
 ## CVE-2024-38474 ()
 > 
 - [d13-l1t3/cve-2024-38474](https://github.com/d13-l1t3/cve-2024-38474)	<img alt="forks" src="https://img.shields.io/github/forks/d13-l1t3/cve-2024-38474">	<img alt="stars" src="https://img.shields.io/github/stars/d13-l1t3/cve-2024-38474">
+- [mrmtwoj/apache-vulnerability-testing](https://github.com/mrmtwoj/apache-vulnerability-testing)	<img alt="forks" src="https://img.shields.io/github/forks/mrmtwoj/apache-vulnerability-testing">	<img alt="stars" src="https://img.shields.io/github/stars/mrmtwoj/apache-vulnerability-testing">
 
 ---
 ## CVE-2024-38473 (2024-07-01T19:15:00)
@@ -10161,6 +10162,7 @@ This issue affects Juniper Networks Junos OS SRX Series and EX Series:
 ## CVE-2024-21412 (2024-02-13T18:15:00)
 > Internet Shortcut Files Security Feature Bypass Vulnerability
 - [wr00t/CVE-2024-21412_Water-Hydra](https://github.com/wr00t/CVE-2024-21412_Water-Hydra)	<img alt="forks" src="https://img.shields.io/github/forks/wr00t/CVE-2024-21412_Water-Hydra">	<img alt="stars" src="https://img.shields.io/github/stars/wr00t/CVE-2024-21412_Water-Hydra">
+- [403F2E/CVE-2024-21412_Water-Hydra](https://github.com/403F2E/CVE-2024-21412_Water-Hydra)	<img alt="forks" src="https://img.shields.io/github/forks/403F2E/CVE-2024-21412_Water-Hydra">	<img alt="stars" src="https://img.shields.io/github/stars/403F2E/CVE-2024-21412_Water-Hydra">
 
 ---
 ## CVE-2024-21411 (2024-03-12T17:15:00)

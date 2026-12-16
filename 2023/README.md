@@ -7401,6 +7401,8 @@ A vulnerability has been discovered in the customer-managed ShareFile storage zo
 - [jithinodattu/CVE-2023-24329-lab](https://github.com/jithinodattu/CVE-2023-24329-lab)	<img alt="forks" src="https://img.shields.io/github/forks/jithinodattu/CVE-2023-24329-lab">	<img alt="stars" src="https://img.shields.io/github/stars/jithinodattu/CVE-2023-24329-lab">
 - [PenTestMano/CVE-2023-24329-Exploit](https://github.com/PenTestMano/CVE-2023-24329-Exploit)	<img alt="forks" src="https://img.shields.io/github/forks/PenTestMano/CVE-2023-24329-Exploit">	<img alt="stars" src="https://img.shields.io/github/stars/PenTestMano/CVE-2023-24329-Exploit">
 - [UpWguyy/CVE-2023-24329-PoC](https://github.com/UpWguyy/CVE-2023-24329-PoC)	<img alt="forks" src="https://img.shields.io/github/forks/UpWguyy/CVE-2023-24329-PoC">	<img alt="stars" src="https://img.shields.io/github/stars/UpWguyy/CVE-2023-24329-PoC">
+- [aerbeleite/CVE-2023-24329-Project](https://github.com/aerbeleite/CVE-2023-24329-Project)	<img alt="forks" src="https://img.shields.io/github/forks/aerbeleite/CVE-2023-24329-Project">	<img alt="stars" src="https://img.shields.io/github/stars/aerbeleite/CVE-2023-24329-Project">
+- [GotUrBack-Public/CVE-2023-24329](https://github.com/GotUrBack-Public/CVE-2023-24329)	<img alt="forks" src="https://img.shields.io/github/forks/GotUrBack-Public/CVE-2023-24329">	<img alt="stars" src="https://img.shields.io/github/stars/GotUrBack-Public/CVE-2023-24329">
 
 ---
 ## CVE-2023-24317 (2023-02-23T20:15:00)
@@ -8502,6 +8504,7 @@ kernel memory, lateral privilege escalation, and container escape.
 - [Cyb3rCr0wCC/cve-2023-20938](https://github.com/Cyb3rCr0wCC/cve-2023-20938)	<img alt="forks" src="https://img.shields.io/github/forks/Cyb3rCr0wCC/cve-2023-20938">	<img alt="stars" src="https://img.shields.io/github/stars/Cyb3rCr0wCC/cve-2023-20938">
 - [byt3quester/CVE-2023-20938-poc](https://github.com/byt3quester/CVE-2023-20938-poc)	<img alt="forks" src="https://img.shields.io/github/forks/byt3quester/CVE-2023-20938-poc">	<img alt="stars" src="https://img.shields.io/github/stars/byt3quester/CVE-2023-20938-poc">
 - [matesz44/CVE-2023-20938](https://github.com/matesz44/CVE-2023-20938)	<img alt="forks" src="https://img.shields.io/github/forks/matesz44/CVE-2023-20938">	<img alt="stars" src="https://img.shields.io/github/stars/matesz44/CVE-2023-20938">
+- [Cyb3rCr0wCC/cve-2023-20938-cleaner](https://github.com/Cyb3rCr0wCC/cve-2023-20938-cleaner)	<img alt="forks" src="https://img.shields.io/github/forks/Cyb3rCr0wCC/cve-2023-20938-cleaner">	<img alt="stars" src="https://img.shields.io/github/stars/Cyb3rCr0wCC/cve-2023-20938-cleaner">
 
 ---
 ## CVE-2023-20933 (2023-02-28T17:15:00)
