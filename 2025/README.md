@@ -8850,6 +8850,7 @@
 - [Seif-Abdelhamid/nextjs-middleware-bypass-lab](https://github.com/Seif-Abdelhamid/nextjs-middleware-bypass-lab)	<img alt="forks" src="https://img.shields.io/github/forks/Seif-Abdelhamid/nextjs-middleware-bypass-lab">	<img alt="stars" src="https://img.shields.io/github/stars/Seif-Abdelhamid/nextjs-middleware-bypass-lab">
 - [gabrielchv/seguranca-informacao-cve-2025-29927](https://github.com/gabrielchv/seguranca-informacao-cve-2025-29927)	<img alt="forks" src="https://img.shields.io/github/forks/gabrielchv/seguranca-informacao-cve-2025-29927">	<img alt="stars" src="https://img.shields.io/github/stars/gabrielchv/seguranca-informacao-cve-2025-29927">
 - [dante2798/nextjs-cve-2025-29927-lab](https://github.com/dante2798/nextjs-cve-2025-29927-lab)	<img alt="forks" src="https://img.shields.io/github/forks/dante2798/nextjs-cve-2025-29927-lab">	<img alt="stars" src="https://img.shields.io/github/stars/dante2798/nextjs-cve-2025-29927-lab">
+- [elmatador27/cve-2025-29927-nextjs-check](https://github.com/elmatador27/cve-2025-29927-nextjs-check)	<img alt="forks" src="https://img.shields.io/github/forks/elmatador27/cve-2025-29927-nextjs-check">	<img alt="stars" src="https://img.shields.io/github/stars/elmatador27/cve-2025-29927-nextjs-check">
 
 ---
 ## CVE-2025-29891 ()
@@ -10902,6 +10903,7 @@
 - [zsxen/cve-2025-1974-lab](https://github.com/zsxen/cve-2025-1974-lab)	<img alt="forks" src="https://img.shields.io/github/forks/zsxen/cve-2025-1974-lab">	<img alt="stars" src="https://img.shields.io/github/stars/zsxen/cve-2025-1974-lab">
 - [Ghost-Bx1/cve-2025-1974-ingress-nginx-rce](https://github.com/Ghost-Bx1/cve-2025-1974-ingress-nginx-rce)	<img alt="forks" src="https://img.shields.io/github/forks/Ghost-Bx1/cve-2025-1974-ingress-nginx-rce">	<img alt="stars" src="https://img.shields.io/github/stars/Ghost-Bx1/cve-2025-1974-ingress-nginx-rce">
 - [Jonathan1010/CVE-2025-1974](https://github.com/Jonathan1010/CVE-2025-1974)	<img alt="forks" src="https://img.shields.io/github/forks/Jonathan1010/CVE-2025-1974">	<img alt="stars" src="https://img.shields.io/github/stars/Jonathan1010/CVE-2025-1974">
+- [y0gesh-verma/Blackash-CVE-2025-1974](https://github.com/y0gesh-verma/Blackash-CVE-2025-1974)	<img alt="forks" src="https://img.shields.io/github/forks/y0gesh-verma/Blackash-CVE-2025-1974">	<img alt="stars" src="https://img.shields.io/github/stars/y0gesh-verma/Blackash-CVE-2025-1974">
 
 ---
 ## CVE-2025-1913 ()
