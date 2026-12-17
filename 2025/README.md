@@ -3281,6 +3281,7 @@
 ## CVE-2025-57870 ()
 > 
 - [ByteHawkSec/CVE-2025-57870-POC](https://github.com/ByteHawkSec/CVE-2025-57870-POC)	<img alt="forks" src="https://img.shields.io/github/forks/ByteHawkSec/CVE-2025-57870-POC">	<img alt="stars" src="https://img.shields.io/github/stars/ByteHawkSec/CVE-2025-57870-POC">
+- [ek1l/CVE-2025-57870-PoC](https://github.com/ek1l/CVE-2025-57870-PoC)	<img alt="forks" src="https://img.shields.io/github/forks/ek1l/CVE-2025-57870-PoC">	<img alt="stars" src="https://img.shields.io/github/stars/ek1l/CVE-2025-57870-PoC">
 
 ---
 ## CVE-2025-57833 ()
