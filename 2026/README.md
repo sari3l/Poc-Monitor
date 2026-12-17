@@ -15678,6 +15678,7 @@
 - [bhideki/NemesIIS-CVE-2026-142748](https://github.com/bhideki/NemesIIS-CVE-2026-142748)	<img alt="forks" src="https://img.shields.io/github/forks/bhideki/NemesIIS-CVE-2026-142748">	<img alt="stars" src="https://img.shields.io/github/stars/bhideki/NemesIIS-CVE-2026-142748">
 - [aydinmesut1923/nemesiis-response-kit](https://github.com/aydinmesut1923/nemesiis-response-kit)	<img alt="forks" src="https://img.shields.io/github/forks/aydinmesut1923/nemesiis-response-kit">	<img alt="stars" src="https://img.shields.io/github/stars/aydinmesut1923/nemesiis-response-kit">
 - [K3ysTr0K3R/CVE-2026-142748](https://github.com/K3ysTr0K3R/CVE-2026-142748)	<img alt="forks" src="https://img.shields.io/github/forks/K3ysTr0K3R/CVE-2026-142748">	<img alt="stars" src="https://img.shields.io/github/stars/K3ysTr0K3R/CVE-2026-142748">
+- [marcusvinisantos/CVE-2026-142748-NemesIIS-Exploit](https://github.com/marcusvinisantos/CVE-2026-142748-NemesIIS-Exploit)	<img alt="forks" src="https://img.shields.io/github/forks/marcusvinisantos/CVE-2026-142748-NemesIIS-Exploit">	<img alt="stars" src="https://img.shields.io/github/stars/marcusvinisantos/CVE-2026-142748-NemesIIS-Exploit">
 
 ---
 ## CVE-2026-142700 ()
@@ -16816,6 +16817,7 @@
 ## CVE-2026-131524 ()
 > 
 - [Sable-Research/CVE-2026-131524-Private-Module](https://github.com/Sable-Research/CVE-2026-131524-Private-Module)	<img alt="forks" src="https://img.shields.io/github/forks/Sable-Research/CVE-2026-131524-Private-Module">	<img alt="stars" src="https://img.shields.io/github/stars/Sable-Research/CVE-2026-131524-Private-Module">
+- [pjcampbe11/asaftd-vpn-detection](https://github.com/pjcampbe11/asaftd-vpn-detection)	<img alt="forks" src="https://img.shields.io/github/forks/pjcampbe11/asaftd-vpn-detection">	<img alt="stars" src="https://img.shields.io/github/stars/pjcampbe11/asaftd-vpn-detection">
 
 ---
 ## CVE-2026-13152 ()
@@ -17643,6 +17645,7 @@
 - [cveForge/CVE-2026-123890](https://github.com/cveForge/CVE-2026-123890)	<img alt="forks" src="https://img.shields.io/github/forks/cveForge/CVE-2026-123890">	<img alt="stars" src="https://img.shields.io/github/stars/cveForge/CVE-2026-123890">
 - [dinosn/CVE-2026-123890](https://github.com/dinosn/CVE-2026-123890)	<img alt="forks" src="https://img.shields.io/github/forks/dinosn/CVE-2026-123890">	<img alt="stars" src="https://img.shields.io/github/stars/dinosn/CVE-2026-123890">
 - [foxcornlab/vmware-vcenter-scanner](https://github.com/foxcornlab/vmware-vcenter-scanner)	<img alt="forks" src="https://img.shields.io/github/forks/foxcornlab/vmware-vcenter-scanner">	<img alt="stars" src="https://img.shields.io/github/stars/foxcornlab/vmware-vcenter-scanner">
+- [boryslavdeputat/vcenter-auth-bypass-cve-2026-123890](https://github.com/boryslavdeputat/vcenter-auth-bypass-cve-2026-123890)	<img alt="forks" src="https://img.shields.io/github/forks/boryslavdeputat/vcenter-auth-bypass-cve-2026-123890">	<img alt="stars" src="https://img.shields.io/github/stars/boryslavdeputat/vcenter-auth-bypass-cve-2026-123890">
 
 ---
 ## CVE-2026-123807 ()
@@ -20393,7 +20396,7 @@
 - [dguerri/php2leak](https://github.com/dguerri/php2leak)	<img alt="forks" src="https://img.shields.io/github/forks/dguerri/php2leak">	<img alt="stars" src="https://img.shields.io/github/stars/dguerri/php2leak">
 - [rootone-it/nginx-php2shell-monitor](https://github.com/rootone-it/nginx-php2shell-monitor)	<img alt="forks" src="https://img.shields.io/github/forks/rootone-it/nginx-php2shell-monitor">	<img alt="stars" src="https://img.shields.io/github/stars/rootone-it/nginx-php2shell-monitor">
 - [lanz/php2shell-coverage-check](https://github.com/lanz/php2shell-coverage-check)	<img alt="forks" src="https://img.shields.io/github/forks/lanz/php2shell-coverage-check">	<img alt="stars" src="https://img.shields.io/github/stars/lanz/php2shell-coverage-check">
-- [ngenieer/php-eol-backports](https://github.com/ngenieer/php-eol-backports)	<img alt="forks" src="https://img.shields.io/github/forks/ngenieer/php-eol-backports">	<img alt="stars" src="https://img.shields.io/github/stars/ngenieer/php-eol-backports">
+- [sizlon/php-eol-backports](https://github.com/sizlon/php-eol-backports)	<img alt="forks" src="https://img.shields.io/github/forks/sizlon/php-eol-backports">	<img alt="stars" src="https://img.shields.io/github/stars/sizlon/php-eol-backports">
 - [inderpreetsinghips/php2shell-audit](https://github.com/inderpreetsinghips/php2shell-audit)	<img alt="forks" src="https://img.shields.io/github/forks/inderpreetsinghips/php2shell-audit">	<img alt="stars" src="https://img.shields.io/github/stars/inderpreetsinghips/php2shell-audit">
 - [foxcornlab/php-worker-pin](https://github.com/foxcornlab/php-worker-pin)	<img alt="forks" src="https://img.shields.io/github/forks/foxcornlab/php-worker-pin">	<img alt="stars" src="https://img.shields.io/github/stars/foxcornlab/php-worker-pin">
 - [RH1TE/php2shell-fixed-images](https://github.com/RH1TE/php2shell-fixed-images)	<img alt="forks" src="https://img.shields.io/github/forks/RH1TE/php2shell-fixed-images">	<img alt="stars" src="https://img.shields.io/github/stars/RH1TE/php2shell-fixed-images">
@@ -20526,6 +20529,13 @@
 - [debugactiveprocess/CVE-2026-109618](https://github.com/debugactiveprocess/CVE-2026-109618)	<img alt="forks" src="https://img.shields.io/github/forks/debugactiveprocess/CVE-2026-109618">	<img alt="stars" src="https://img.shields.io/github/stars/debugactiveprocess/CVE-2026-109618">
 - [KaulikMakwana/php2shell-lab](https://github.com/KaulikMakwana/php2shell-lab)	<img alt="forks" src="https://img.shields.io/github/forks/KaulikMakwana/php2shell-lab">	<img alt="stars" src="https://img.shields.io/github/stars/KaulikMakwana/php2shell-lab">
 - [Liam-G/php2shell-audit](https://github.com/Liam-G/php2shell-audit)	<img alt="forks" src="https://img.shields.io/github/forks/Liam-G/php2shell-audit">	<img alt="stars" src="https://img.shields.io/github/stars/Liam-G/php2shell-audit">
+- [marcusvinisantos/CVE-2026-109618-109619-php2shell-Exploit](https://github.com/marcusvinisantos/CVE-2026-109618-109619-php2shell-Exploit)	<img alt="forks" src="https://img.shields.io/github/forks/marcusvinisantos/CVE-2026-109618-109619-php2shell-Exploit">	<img alt="stars" src="https://img.shields.io/github/stars/marcusvinisantos/CVE-2026-109618-109619-php2shell-Exploit">
+- [AlbertoJAMA/albertojama.github.io](https://github.com/AlbertoJAMA/albertojama.github.io)	<img alt="forks" src="https://img.shields.io/github/forks/AlbertoJAMA/albertojama.github.io">	<img alt="stars" src="https://img.shields.io/github/stars/AlbertoJAMA/albertojama.github.io">
+- [AlbertoJAMA/php2shell-scanner](https://github.com/AlbertoJAMA/php2shell-scanner)	<img alt="forks" src="https://img.shields.io/github/forks/AlbertoJAMA/php2shell-scanner">	<img alt="stars" src="https://img.shields.io/github/stars/AlbertoJAMA/php2shell-scanner">
+- [Nancyk57/php2shell-ioc](https://github.com/Nancyk57/php2shell-ioc)	<img alt="forks" src="https://img.shields.io/github/forks/Nancyk57/php2shell-ioc">	<img alt="stars" src="https://img.shields.io/github/stars/Nancyk57/php2shell-ioc">
+- [Nancyk57/nancyk57.github.io](https://github.com/Nancyk57/nancyk57.github.io)	<img alt="forks" src="https://img.shields.io/github/forks/Nancyk57/nancyk57.github.io">	<img alt="stars" src="https://img.shields.io/github/stars/Nancyk57/nancyk57.github.io">
+- [fleajion/PHP2shell-Labs](https://github.com/fleajion/PHP2shell-Labs)	<img alt="forks" src="https://img.shields.io/github/forks/fleajion/PHP2shell-Labs">	<img alt="stars" src="https://img.shields.io/github/stars/fleajion/PHP2shell-Labs">
+- [idris0001/php2shell-ml-defense](https://github.com/idris0001/php2shell-ml-defense)	<img alt="forks" src="https://img.shields.io/github/forks/idris0001/php2shell-ml-defense">	<img alt="stars" src="https://img.shields.io/github/stars/idris0001/php2shell-ml-defense">
 
 ---
 ## CVE-2026-10961 ()
