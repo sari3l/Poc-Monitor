@@ -407,6 +407,11 @@
 - [skander1337/winrar-exploit](https://github.com/skander1337/winrar-exploit)	<img alt="forks" src="https://img.shields.io/github/forks/skander1337/winrar-exploit">	<img alt="stars" src="https://img.shields.io/github/stars/skander1337/winrar-exploit">
 
 ---
+## CVE-2025-8085 ()
+> 
+- [TranVanDinh10072005/CVE-2025-8085](https://github.com/TranVanDinh10072005/CVE-2025-8085)	<img alt="forks" src="https://img.shields.io/github/forks/TranVanDinh10072005/CVE-2025-8085">	<img alt="stars" src="https://img.shields.io/github/stars/TranVanDinh10072005/CVE-2025-8085">
+
+---
 ## CVE-2025-8081 ()
 > 
 - [LyesH4ck/CVE-2025-8081-Elementor](https://github.com/LyesH4ck/CVE-2025-8081-Elementor)	<img alt="forks" src="https://img.shields.io/github/forks/LyesH4ck/CVE-2025-8081-Elementor">	<img alt="stars" src="https://img.shields.io/github/stars/LyesH4ck/CVE-2025-8081-Elementor">
