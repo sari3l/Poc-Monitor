@@ -20528,6 +20528,7 @@ A privilege escalation vulnerability was reported in the Lenovo HardwareScanPlug
 ## CVE-2022-35918 (2022-08-01T22:15:00)
 > Streamlit is a data oriented application development framework for python. Users hosting Streamlit app(s) that use custom components are vulnerable to a directory traversal attack that could leak data from their web server file-system such as: server logs, world readable files, and potentially other sensitive information. An attacker can craft a malicious URL with file paths and the streamlit server would process that URL and return the contents of that file. This issue has been resolved in version 1.11.1. Users are advised to upgrade. There are no known workarounds for this issue.
 - [Live-Hack-CVE/CVE-2022-35918](https://github.com/Live-Hack-CVE/CVE-2022-35918)	<img alt="forks" src="https://img.shields.io/github/forks/Live-Hack-CVE/CVE-2022-35918">	<img alt="stars" src="https://img.shields.io/github/stars/Live-Hack-CVE/CVE-2022-35918">
+- [vmilekhin/streamlit-cve-2022-35918](https://github.com/vmilekhin/streamlit-cve-2022-35918)	<img alt="forks" src="https://img.shields.io/github/forks/vmilekhin/streamlit-cve-2022-35918">	<img alt="stars" src="https://img.shields.io/github/stars/vmilekhin/streamlit-cve-2022-35918">
 
 ---
 ## CVE-2022-35914 (2022-09-19T16:15:00)

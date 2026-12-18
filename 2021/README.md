@@ -7,6 +7,11 @@
 - [NagendraPittu/CVE-2021-521-Exploit](https://github.com/NagendraPittu/CVE-2021-521-Exploit)	<img alt="forks" src="https://img.shields.io/github/forks/NagendraPittu/CVE-2021-521-Exploit">	<img alt="stars" src="https://img.shields.io/github/stars/NagendraPittu/CVE-2021-521-Exploit">
 
 ---
+## CVE-2021-48030 ()
+> 
+- [0xVyper/CVE-2021-48030-PoC](https://github.com/0xVyper/CVE-2021-48030-PoC)	<img alt="forks" src="https://img.shields.io/github/forks/0xVyper/CVE-2021-48030-PoC">	<img alt="stars" src="https://img.shields.io/github/stars/0xVyper/CVE-2021-48030-PoC">
+
+---
 ## CVE-2021-47881 ()
 > 
 - [kagancapar/CVE-2021-47881](https://github.com/kagancapar/CVE-2021-47881)	<img alt="forks" src="https://img.shields.io/github/forks/kagancapar/CVE-2021-47881">	<img alt="stars" src="https://img.shields.io/github/stars/kagancapar/CVE-2021-47881">
