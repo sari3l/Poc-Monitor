@@ -171,6 +171,7 @@
 - [xiaohainb666/cve-2026-99235-vivo6.12](https://github.com/xiaohainb666/cve-2026-99235-vivo6.12)	<img alt="forks" src="https://img.shields.io/github/forks/xiaohainb666/cve-2026-99235-vivo6.12">	<img alt="stars" src="https://img.shields.io/github/stars/xiaohainb666/cve-2026-99235-vivo6.12">
 - [Type010/tracing-cve-2026-99235](https://github.com/Type010/tracing-cve-2026-99235)	<img alt="forks" src="https://img.shields.io/github/forks/Type010/tracing-cve-2026-99235">	<img alt="stars" src="https://img.shields.io/github/stars/Type010/tracing-cve-2026-99235">
 - [Yunnijian/CVE-2026-99235](https://github.com/Yunnijian/CVE-2026-99235)	<img alt="forks" src="https://img.shields.io/github/forks/Yunnijian/CVE-2026-99235">	<img alt="stars" src="https://img.shields.io/github/stars/Yunnijian/CVE-2026-99235">
+- [MaheshSharan/CVE-2026-99235-Vivo-T3_Ultra](https://github.com/MaheshSharan/CVE-2026-99235-Vivo-T3_Ultra)	<img alt="forks" src="https://img.shields.io/github/forks/MaheshSharan/CVE-2026-99235-Vivo-T3_Ultra">	<img alt="stars" src="https://img.shields.io/github/stars/MaheshSharan/CVE-2026-99235-Vivo-T3_Ultra">
 
 ---
 ## CVE-2026-99233 ()
@@ -11486,6 +11487,11 @@
 - [0xN4no/CVE-2026-30048](https://github.com/0xN4no/CVE-2026-30048)	<img alt="forks" src="https://img.shields.io/github/forks/0xN4no/CVE-2026-30048">	<img alt="stars" src="https://img.shields.io/github/stars/0xN4no/CVE-2026-30048">
 
 ---
+## CVE-2026-30007 ()
+> 
+- [lordjerry0x01/nconvert-cve-2026-30007-rce-poc](https://github.com/lordjerry0x01/nconvert-cve-2026-30007-rce-poc)	<img alt="forks" src="https://img.shields.io/github/forks/lordjerry0x01/nconvert-cve-2026-30007-rce-poc">	<img alt="stars" src="https://img.shields.io/github/stars/lordjerry0x01/nconvert-cve-2026-30007-rce-poc">
+
+---
 ## CVE-2026-29971 ()
 > 
 - [Tharooon/CVE-2026-29971](https://github.com/Tharooon/CVE-2026-29971)	<img alt="forks" src="https://img.shields.io/github/forks/Tharooon/CVE-2026-29971">	<img alt="stars" src="https://img.shields.io/github/stars/Tharooon/CVE-2026-29971">
@@ -15713,6 +15719,10 @@
 - [Type010/CVE-2026-143204-vivo](https://github.com/Type010/CVE-2026-143204-vivo)	<img alt="forks" src="https://img.shields.io/github/forks/Type010/CVE-2026-143204-vivo">	<img alt="stars" src="https://img.shields.io/github/stars/Type010/CVE-2026-143204-vivo">
 - [CrystalXYN/cve-2026-143204](https://github.com/CrystalXYN/cve-2026-143204)	<img alt="forks" src="https://img.shields.io/github/forks/CrystalXYN/cve-2026-143204">	<img alt="stars" src="https://img.shields.io/github/stars/CrystalXYN/cve-2026-143204">
 - [Mrqjj/uar-CVE-2026-143204](https://github.com/Mrqjj/uar-CVE-2026-143204)	<img alt="forks" src="https://img.shields.io/github/forks/Mrqjj/uar-CVE-2026-143204">	<img alt="stars" src="https://img.shields.io/github/stars/Mrqjj/uar-CVE-2026-143204">
+- [Ki123e/143204](https://github.com/Ki123e/143204)	<img alt="forks" src="https://img.shields.io/github/forks/Ki123e/143204">	<img alt="stars" src="https://img.shields.io/github/stars/Ki123e/143204">
+- [caodaxian007/uar-419](https://github.com/caodaxian007/uar-419)	<img alt="forks" src="https://img.shields.io/github/forks/caodaxian007/uar-419">	<img alt="stars" src="https://img.shields.io/github/stars/caodaxian007/uar-419">
+- [evnrowa/vivo-x500-lpe](https://github.com/evnrowa/vivo-x500-lpe)	<img alt="forks" src="https://img.shields.io/github/forks/evnrowa/vivo-x500-lpe">	<img alt="stars" src="https://img.shields.io/github/stars/evnrowa/vivo-x500-lpe">
+- [AwesomeHyper/CVE-2026-143204](https://github.com/AwesomeHyper/CVE-2026-143204)	<img alt="forks" src="https://img.shields.io/github/forks/AwesomeHyper/CVE-2026-143204">	<img alt="stars" src="https://img.shields.io/github/stars/AwesomeHyper/CVE-2026-143204">
 
 ---
 ## CVE-2026-143147 ()
