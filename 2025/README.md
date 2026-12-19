@@ -6125,6 +6125,11 @@
 - [helloguy1234/CVE-2025-48583-PoC](https://github.com/helloguy1234/CVE-2025-48583-PoC)	<img alt="forks" src="https://img.shields.io/github/forks/helloguy1234/CVE-2025-48583-PoC">	<img alt="stars" src="https://img.shields.io/github/stars/helloguy1234/CVE-2025-48583-PoC">
 
 ---
+## CVE-2025-48572 ()
+> 
+- [StevenCCCCC/CVE-2025-48572-vulnerability-exp](https://github.com/StevenCCCCC/CVE-2025-48572-vulnerability-exp)	<img alt="forks" src="https://img.shields.io/github/forks/StevenCCCCC/CVE-2025-48572-vulnerability-exp">	<img alt="stars" src="https://img.shields.io/github/stars/StevenCCCCC/CVE-2025-48572-vulnerability-exp">
+
+---
 ## CVE-2025-48561 ()
 > 
 - [Ife-cyb/CYB-401-Pixnapping-CVE-2025-48561](https://github.com/Ife-cyb/CYB-401-Pixnapping-CVE-2025-48561)	<img alt="forks" src="https://img.shields.io/github/forks/Ife-cyb/CYB-401-Pixnapping-CVE-2025-48561">	<img alt="stars" src="https://img.shields.io/github/stars/Ife-cyb/CYB-401-Pixnapping-CVE-2025-48561">
