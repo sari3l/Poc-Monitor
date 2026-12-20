@@ -15041,6 +15041,11 @@
 - [IamDremig/CVE-2026-15598](https://github.com/IamDremig/CVE-2026-15598)	<img alt="forks" src="https://img.shields.io/github/forks/IamDremig/CVE-2026-15598">	<img alt="stars" src="https://img.shields.io/github/stars/IamDremig/CVE-2026-15598">
 
 ---
+## CVE-2026-155970 ()
+> 
+- [miguelgonpam/CVE-2026-155970](https://github.com/miguelgonpam/CVE-2026-155970)	<img alt="forks" src="https://img.shields.io/github/forks/miguelgonpam/CVE-2026-155970">	<img alt="stars" src="https://img.shields.io/github/stars/miguelgonpam/CVE-2026-155970">
+
+---
 ## CVE-2026-155908 ()
 > 
 - [googlesky/CVE-2026-155908](https://github.com/googlesky/CVE-2026-155908)	<img alt="forks" src="https://img.shields.io/github/forks/googlesky/CVE-2026-155908">	<img alt="stars" src="https://img.shields.io/github/stars/googlesky/CVE-2026-155908">
@@ -15138,6 +15143,11 @@
 ## CVE-2026-152762 ()
 > 
 - [googlesky/CVE-2026-152762](https://github.com/googlesky/CVE-2026-152762)	<img alt="forks" src="https://img.shields.io/github/forks/googlesky/CVE-2026-152762">	<img alt="stars" src="https://img.shields.io/github/stars/googlesky/CVE-2026-152762">
+
+---
+## CVE-2026-152654 ()
+> 
+- [0x45dd/CVE-2026-152654](https://github.com/0x45dd/CVE-2026-152654)	<img alt="forks" src="https://img.shields.io/github/forks/0x45dd/CVE-2026-152654">	<img alt="stars" src="https://img.shields.io/github/stars/0x45dd/CVE-2026-152654">
 
 ---
 ## CVE-2026-152634 ()
@@ -19251,6 +19261,11 @@
 - [nextmend/laravel-type-juggling-auth-bypass](https://github.com/nextmend/laravel-type-juggling-auth-bypass)	<img alt="forks" src="https://img.shields.io/github/forks/nextmend/laravel-type-juggling-auth-bypass">	<img alt="stars" src="https://img.shields.io/github/stars/nextmend/laravel-type-juggling-auth-bypass">
 - [Nguemoue/project2026_20261030_tokengate](https://github.com/Nguemoue/project2026_20261030_tokengate)	<img alt="forks" src="https://img.shields.io/github/forks/Nguemoue/project2026_20261030_tokengate">	<img alt="stars" src="https://img.shields.io/github/stars/Nguemoue/project2026_20261030_tokengate">
 - [Jonathan1010/CVE-2026-114509](https://github.com/Jonathan1010/CVE-2026-114509)	<img alt="forks" src="https://img.shields.io/github/forks/Jonathan1010/CVE-2026-114509">	<img alt="stars" src="https://img.shields.io/github/stars/Jonathan1010/CVE-2026-114509">
+
+---
+## CVE-2026-114461 ()
+> 
+- [shinyColumn/CVE-2026-114461](https://github.com/shinyColumn/CVE-2026-114461)	<img alt="forks" src="https://img.shields.io/github/forks/shinyColumn/CVE-2026-114461">	<img alt="stars" src="https://img.shields.io/github/stars/shinyColumn/CVE-2026-114461">
 
 ---
 ## CVE-2026-114432 ()
