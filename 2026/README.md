@@ -98,6 +98,7 @@
 - [jonrazta89/1Root-S26](https://github.com/jonrazta89/1Root-S26)	<img alt="forks" src="https://img.shields.io/github/forks/jonrazta89/1Root-S26">	<img alt="stars" src="https://img.shields.io/github/stars/jonrazta89/1Root-S26">
 - [dimashkrutoi88-lab/KSU_installer](https://github.com/dimashkrutoi88-lab/KSU_installer)	<img alt="forks" src="https://img.shields.io/github/forks/dimashkrutoi88-lab/KSU_installer">	<img alt="stars" src="https://img.shields.io/github/stars/dimashkrutoi88-lab/KSU_installer">
 - [antisuck/KSU_installer](https://github.com/antisuck/KSU_installer)	<img alt="forks" src="https://img.shields.io/github/forks/antisuck/KSU_installer">	<img alt="stars" src="https://img.shields.io/github/stars/antisuck/KSU_installer">
+- [aeroheaven/cve-2026-99491-kernel-elevate](https://github.com/aeroheaven/cve-2026-99491-kernel-elevate)	<img alt="forks" src="https://img.shields.io/github/forks/aeroheaven/cve-2026-99491-kernel-elevate">	<img alt="stars" src="https://img.shields.io/github/stars/aeroheaven/cve-2026-99491-kernel-elevate">
 
 ---
 ## CVE-2026-99490 ()
@@ -274,7 +275,7 @@
 - [nnssh/CVE-2026-98432_poc](https://github.com/nnssh/CVE-2026-98432_poc)	<img alt="forks" src="https://img.shields.io/github/forks/nnssh/CVE-2026-98432_poc">	<img alt="stars" src="https://img.shields.io/github/stars/nnssh/CVE-2026-98432_poc">
 - [t0ge-kun/CVE-2026-98432-check](https://github.com/t0ge-kun/CVE-2026-98432-check)	<img alt="forks" src="https://img.shields.io/github/forks/t0ge-kun/CVE-2026-98432-check">	<img alt="stars" src="https://img.shields.io/github/stars/t0ge-kun/CVE-2026-98432-check">
 - [hdp1972be-svg/cve_2026_98432_guard](https://github.com/hdp1972be-svg/cve_2026_98432_guard)	<img alt="forks" src="https://img.shields.io/github/forks/hdp1972be-svg/cve_2026_98432_guard">	<img alt="stars" src="https://img.shields.io/github/stars/hdp1972be-svg/cve_2026_98432_guard">
-- [mrjoshuap/ansible-ezcve](https://github.com/mrjoshuap/ansible-ezcve)	<img alt="forks" src="https://img.shields.io/github/forks/mrjoshuap/ansible-ezcve">	<img alt="stars" src="https://img.shields.io/github/stars/mrjoshuap/ansible-ezcve">
+- [mrjoshuap-hq/ansible-ezcve](https://github.com/mrjoshuap-hq/ansible-ezcve)	<img alt="forks" src="https://img.shields.io/github/forks/mrjoshuap-hq/ansible-ezcve">	<img alt="stars" src="https://img.shields.io/github/stars/mrjoshuap-hq/ansible-ezcve">
 - [moatome/CVE-2026-98432-pen-test](https://github.com/moatome/CVE-2026-98432-pen-test)	<img alt="forks" src="https://img.shields.io/github/forks/moatome/CVE-2026-98432-pen-test">	<img alt="stars" src="https://img.shields.io/github/stars/moatome/CVE-2026-98432-pen-test">
 - [cybervenom01/Mitigation_CVE-2026-98432](https://github.com/cybervenom01/Mitigation_CVE-2026-98432)	<img alt="forks" src="https://img.shields.io/github/forks/cybervenom01/Mitigation_CVE-2026-98432">	<img alt="stars" src="https://img.shields.io/github/stars/cybervenom01/Mitigation_CVE-2026-98432">
 - [ScudraServicos/cve-2026-98432-mitigation](https://github.com/ScudraServicos/cve-2026-98432-mitigation)	<img alt="forks" src="https://img.shields.io/github/forks/ScudraServicos/cve-2026-98432-mitigation">	<img alt="stars" src="https://img.shields.io/github/stars/ScudraServicos/cve-2026-98432-mitigation">
@@ -17577,6 +17578,8 @@
 - [moldabekov/cve-2026-127227](https://github.com/moldabekov/cve-2026-127227)	<img alt="forks" src="https://img.shields.io/github/forks/moldabekov/cve-2026-127227">	<img alt="stars" src="https://img.shields.io/github/stars/moldabekov/cve-2026-127227">
 - [dinosn/CVE-2026-127227](https://github.com/dinosn/CVE-2026-127227)	<img alt="forks" src="https://img.shields.io/github/forks/dinosn/CVE-2026-127227">	<img alt="stars" src="https://img.shields.io/github/stars/dinosn/CVE-2026-127227">
 - [Dancan254/keycloak-cve-2026-127227](https://github.com/Dancan254/keycloak-cve-2026-127227)	<img alt="forks" src="https://img.shields.io/github/forks/Dancan254/keycloak-cve-2026-127227">	<img alt="stars" src="https://img.shields.io/github/stars/Dancan254/keycloak-cve-2026-127227">
+- [BlackHatExploitation/CVE-2026-127227](https://github.com/BlackHatExploitation/CVE-2026-127227)	<img alt="forks" src="https://img.shields.io/github/forks/BlackHatExploitation/CVE-2026-127227">	<img alt="stars" src="https://img.shields.io/github/stars/BlackHatExploitation/CVE-2026-127227">
+- [techdevfun/brokerreach](https://github.com/techdevfun/brokerreach)	<img alt="forks" src="https://img.shields.io/github/forks/techdevfun/brokerreach">	<img alt="stars" src="https://img.shields.io/github/stars/techdevfun/brokerreach">
 
 ---
 ## CVE-2026-127222 ()
