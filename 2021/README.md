@@ -2233,6 +2233,26 @@
 - [7BitsTeam/exch_CVE-2021-42321](https://github.com/7BitsTeam/exch_CVE-2021-42321)	<img alt="forks" src="https://img.shields.io/github/forks/7BitsTeam/exch_CVE-2021-42321">	<img alt="stars" src="https://img.shields.io/github/stars/7BitsTeam/exch_CVE-2021-42321">
 
 ---
+## CVE-2021-42278 ()
+> 
+- [araizcorp/CVE-2021-42278-CVE-2021-42287-FROSTPAC](https://github.com/araizcorp/CVE-2021-42278-CVE-2021-42287-FROSTPAC)	<img alt="forks" src="https://img.shields.io/github/forks/araizcorp/CVE-2021-42278-CVE-2021-42287-FROSTPAC">	<img alt="stars" src="https://img.shields.io/github/stars/araizcorp/CVE-2021-42278-CVE-2021-42287-FROSTPAC">
+- [xLTJ/noPac](https://github.com/xLTJ/noPac)	<img alt="forks" src="https://img.shields.io/github/forks/xLTJ/noPac">	<img alt="stars" src="https://img.shields.io/github/stars/xLTJ/noPac">
+- [Chrisync/CVE-Scanner](https://github.com/Chrisync/CVE-Scanner)	<img alt="forks" src="https://img.shields.io/github/forks/Chrisync/CVE-Scanner">	<img alt="stars" src="https://img.shields.io/github/stars/Chrisync/CVE-Scanner">
+- [DanielFEXKEX/CVE-Scanner](https://github.com/DanielFEXKEX/CVE-Scanner)	<img alt="forks" src="https://img.shields.io/github/forks/DanielFEXKEX/CVE-Scanner">	<img alt="stars" src="https://img.shields.io/github/stars/DanielFEXKEX/CVE-Scanner">
+- [ricardojba/Invoke-noPac](https://github.com/ricardojba/Invoke-noPac)	<img alt="forks" src="https://img.shields.io/github/forks/ricardojba/Invoke-noPac">	<img alt="stars" src="https://img.shields.io/github/stars/ricardojba/Invoke-noPac">
+- [Ascotbe/Kernelhub](https://github.com/Ascotbe/Kernelhub)	<img alt="forks" src="https://img.shields.io/github/forks/Ascotbe/Kernelhub">	<img alt="stars" src="https://img.shields.io/github/stars/Ascotbe/Kernelhub">
+- [Ridter/noPac](https://github.com/Ridter/noPac)	<img alt="forks" src="https://img.shields.io/github/forks/Ridter/noPac">	<img alt="stars" src="https://img.shields.io/github/stars/Ridter/noPac">
+- [TryA9ain/noPac](https://github.com/TryA9ain/noPac)	<img alt="forks" src="https://img.shields.io/github/forks/TryA9ain/noPac">	<img alt="stars" src="https://img.shields.io/github/stars/TryA9ain/noPac">
+- [IAMinZoho/sAMAccountName-Spoofing](https://github.com/IAMinZoho/sAMAccountName-Spoofing)	<img alt="forks" src="https://img.shields.io/github/forks/IAMinZoho/sAMAccountName-Spoofing">	<img alt="stars" src="https://img.shields.io/github/stars/IAMinZoho/sAMAccountName-Spoofing">
+- [safebuffer/sam-the-admin](https://github.com/safebuffer/sam-the-admin)	<img alt="forks" src="https://img.shields.io/github/forks/safebuffer/sam-the-admin">	<img alt="stars" src="https://img.shields.io/github/stars/safebuffer/sam-the-admin">
+- [XiaoliChan/Invoke-sAMSpoofing](https://github.com/XiaoliChan/Invoke-sAMSpoofing)	<img alt="forks" src="https://img.shields.io/github/forks/XiaoliChan/Invoke-sAMSpoofing">	<img alt="stars" src="https://img.shields.io/github/stars/XiaoliChan/Invoke-sAMSpoofing">
+- [knightswd/NoPacScan](https://github.com/knightswd/NoPacScan)	<img alt="forks" src="https://img.shields.io/github/forks/knightswd/NoPacScan">	<img alt="stars" src="https://img.shields.io/github/stars/knightswd/NoPacScan">
+- [ly4k/Pachine](https://github.com/ly4k/Pachine)	<img alt="forks" src="https://img.shields.io/github/forks/ly4k/Pachine">	<img alt="stars" src="https://img.shields.io/github/stars/ly4k/Pachine">
+- [cybersecurityworks553/noPac-detection](https://github.com/cybersecurityworks553/noPac-detection)	<img alt="forks" src="https://img.shields.io/github/forks/cybersecurityworks553/noPac-detection">	<img alt="stars" src="https://img.shields.io/github/stars/cybersecurityworks553/noPac-detection">
+- [cube0x0/noPac](https://github.com/cube0x0/noPac)	<img alt="forks" src="https://img.shields.io/github/forks/cube0x0/noPac">	<img alt="stars" src="https://img.shields.io/github/stars/cube0x0/noPac">
+- [waterrr/noPac](https://github.com/waterrr/noPac)	<img alt="forks" src="https://img.shields.io/github/forks/waterrr/noPac">	<img alt="stars" src="https://img.shields.io/github/stars/waterrr/noPac">
+
+---
 ## CVE-2021-42237 (2021-11-05T10:15:00)
 > Sitecore XP 7.5 Initial Release to Sitecore XP 8.2 Update-7 is vulnerable to an insecure deserialization attack where it is possible to achieve remote command execution on the machine. No authentication or special configuration is required to exploit this vulnerability.
 - [vesperp/CVE-2021-42237-SiteCore-XP](https://github.com/vesperp/CVE-2021-42237-SiteCore-XP)	<img alt="forks" src="https://img.shields.io/github/forks/vesperp/CVE-2021-42237-SiteCore-XP">	<img alt="stars" src="https://img.shields.io/github/stars/vesperp/CVE-2021-42237-SiteCore-XP">
