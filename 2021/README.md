@@ -3680,6 +3680,7 @@
 - [eshkoreee/CVE-2021-4034](https://github.com/eshkoreee/CVE-2021-4034)	<img alt="forks" src="https://img.shields.io/github/forks/eshkoreee/CVE-2021-4034">	<img alt="stars" src="https://img.shields.io/github/stars/eshkoreee/CVE-2021-4034">
 - [vukma25/CVE-2021-4034](https://github.com/vukma25/CVE-2021-4034)	<img alt="forks" src="https://img.shields.io/github/forks/vukma25/CVE-2021-4034">	<img alt="stars" src="https://img.shields.io/github/stars/vukma25/CVE-2021-4034">
 - [googlesky/CVE-2021-4034](https://github.com/googlesky/CVE-2021-4034)	<img alt="forks" src="https://img.shields.io/github/forks/googlesky/CVE-2021-4034">	<img alt="stars" src="https://img.shields.io/github/stars/googlesky/CVE-2021-4034">
+- [MarcelloMorettoni/CVE-2021-4034](https://github.com/MarcelloMorettoni/CVE-2021-4034)	<img alt="forks" src="https://img.shields.io/github/forks/MarcelloMorettoni/CVE-2021-4034">	<img alt="stars" src="https://img.shields.io/github/stars/MarcelloMorettoni/CVE-2021-4034">
 
 ---
 ## CVE-2021-40326 (2022-08-29T05:15:00)
