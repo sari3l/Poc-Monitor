@@ -479,6 +479,7 @@
 - [SanWRoot/USB2Shell-POC](https://github.com/SanWRoot/USB2Shell-POC)	<img alt="forks" src="https://img.shields.io/github/forks/SanWRoot/USB2Shell-POC">	<img alt="stars" src="https://img.shields.io/github/stars/SanWRoot/USB2Shell-POC">
 - [Quaerendir/cve-2026-98232-usb2shell-audit](https://github.com/Quaerendir/cve-2026-98232-usb2shell-audit)	<img alt="forks" src="https://img.shields.io/github/forks/Quaerendir/cve-2026-98232-usb2shell-audit">	<img alt="stars" src="https://img.shields.io/github/stars/Quaerendir/cve-2026-98232-usb2shell-audit">
 - [sweetpotatohack/CVE-2026-98232](https://github.com/sweetpotatohack/CVE-2026-98232)	<img alt="forks" src="https://img.shields.io/github/forks/sweetpotatohack/CVE-2026-98232">	<img alt="stars" src="https://img.shields.io/github/stars/sweetpotatohack/CVE-2026-98232">
+- [donxud/USB2Shell-CVE-2026-98232-Defensive-Playbook](https://github.com/donxud/USB2Shell-CVE-2026-98232-Defensive-Playbook)	<img alt="forks" src="https://img.shields.io/github/forks/donxud/USB2Shell-CVE-2026-98232-Defensive-Playbook">	<img alt="stars" src="https://img.shields.io/github/stars/donxud/USB2Shell-CVE-2026-98232-Defensive-Playbook">
 
 ---
 ## CVE-2026-98198 ()
@@ -2104,6 +2105,7 @@
 - [Apiratchai/CVE-2026-84411-reproduction](https://github.com/Apiratchai/CVE-2026-84411-reproduction)	<img alt="forks" src="https://img.shields.io/github/forks/Apiratchai/CVE-2026-84411-reproduction">	<img alt="stars" src="https://img.shields.io/github/stars/Apiratchai/CVE-2026-84411-reproduction">
 - [Apiratchai/CVE-2026-84411-reproduction](https://github.com/Apiratchai/CVE-2026-84411-reproduction)	<img alt="forks" src="https://img.shields.io/github/forks/Apiratchai/CVE-2026-84411-reproduction">	<img alt="stars" src="https://img.shields.io/github/stars/Apiratchai/CVE-2026-84411-reproduction">
 - [MikroTikDojo/CVE-2026-84411](https://github.com/MikroTikDojo/CVE-2026-84411)	<img alt="forks" src="https://img.shields.io/github/forks/MikroTikDojo/CVE-2026-84411">	<img alt="stars" src="https://img.shields.io/github/stars/MikroTikDojo/CVE-2026-84411">
+- [s-b-repo/cve_2026_84411_poc-](https://github.com/s-b-repo/cve_2026_84411_poc-)	<img alt="forks" src="https://img.shields.io/github/forks/s-b-repo/cve_2026_84411_poc-">	<img alt="stars" src="https://img.shields.io/github/stars/s-b-repo/cve_2026_84411_poc-">
 
 ---
 ## CVE-2026-84388 ()
@@ -15472,6 +15474,11 @@
 ## CVE-2026-146888 ()
 > 
 - [dinosn/CVE-2026-146888](https://github.com/dinosn/CVE-2026-146888)	<img alt="forks" src="https://img.shields.io/github/forks/dinosn/CVE-2026-146888">	<img alt="stars" src="https://img.shields.io/github/stars/dinosn/CVE-2026-146888">
+
+---
+## CVE-2026-146825 ()
+> 
+- [Try2Take/CVE-2026-146825](https://github.com/Try2Take/CVE-2026-146825)	<img alt="forks" src="https://img.shields.io/github/forks/Try2Take/CVE-2026-146825">	<img alt="stars" src="https://img.shields.io/github/stars/Try2Take/CVE-2026-146825">
 
 ---
 ## CVE-2026-14669 ()
