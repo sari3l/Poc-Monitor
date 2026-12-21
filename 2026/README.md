@@ -113,6 +113,7 @@
 - [Yunnijian/CVE-2026-99490](https://github.com/Yunnijian/CVE-2026-99490)	<img alt="forks" src="https://img.shields.io/github/forks/Yunnijian/CVE-2026-99490">	<img alt="stars" src="https://img.shields.io/github/stars/Yunnijian/CVE-2026-99490">
 - [fvhfn-ai/CVE-2026-99490-credload-route](https://github.com/fvhfn-ai/CVE-2026-99490-credload-route)	<img alt="forks" src="https://img.shields.io/github/forks/fvhfn-ai/CVE-2026-99490-credload-route">	<img alt="stars" src="https://img.shields.io/github/stars/fvhfn-ai/CVE-2026-99490-credload-route">
 - [mlc727/CVE-2026-99490](https://github.com/mlc727/CVE-2026-99490)	<img alt="forks" src="https://img.shields.io/github/forks/mlc727/CVE-2026-99490">	<img alt="stars" src="https://img.shields.io/github/stars/mlc727/CVE-2026-99490">
+- [lcx266/xiaojing-root](https://github.com/lcx266/xiaojing-root)	<img alt="forks" src="https://img.shields.io/github/forks/lcx266/xiaojing-root">	<img alt="stars" src="https://img.shields.io/github/stars/lcx266/xiaojing-root">
 
 ---
 ## CVE-2026-99489 ()
@@ -2462,6 +2463,7 @@
 ## CVE-2026-80775 ()
 > 
 - [ylh440104/InfinityCore-Android-CVE-2026-80775](https://github.com/ylh440104/InfinityCore-Android-CVE-2026-80775)	<img alt="forks" src="https://img.shields.io/github/forks/ylh440104/InfinityCore-Android-CVE-2026-80775">	<img alt="stars" src="https://img.shields.io/github/stars/ylh440104/InfinityCore-Android-CVE-2026-80775">
+- [AwesomeHyper/CVE-2026-80775](https://github.com/AwesomeHyper/CVE-2026-80775)	<img alt="forks" src="https://img.shields.io/github/forks/AwesomeHyper/CVE-2026-80775">	<img alt="stars" src="https://img.shields.io/github/stars/AwesomeHyper/CVE-2026-80775">
 
 ---
 ## CVE-2026-8069 ()
@@ -3780,7 +3782,7 @@
 - [HORKimhab/CVE-2026-68820](https://github.com/HORKimhab/CVE-2026-68820)	<img alt="forks" src="https://img.shields.io/github/forks/HORKimhab/CVE-2026-68820">	<img alt="stars" src="https://img.shields.io/github/stars/HORKimhab/CVE-2026-68820">
 - [fevar54/CVE-2026-68820-Mitigation-PoC-](https://github.com/fevar54/CVE-2026-68820-Mitigation-PoC-)	<img alt="forks" src="https://img.shields.io/github/forks/fevar54/CVE-2026-68820-Mitigation-PoC-">	<img alt="stars" src="https://img.shields.io/github/stars/fevar54/CVE-2026-68820-Mitigation-PoC-">
 - [ubitquity/Windows-WinSock-UAF-Mitigation](https://github.com/ubitquity/Windows-WinSock-UAF-Mitigation)	<img alt="forks" src="https://img.shields.io/github/forks/ubitquity/Windows-WinSock-UAF-Mitigation">	<img alt="stars" src="https://img.shields.io/github/stars/ubitquity/Windows-WinSock-UAF-Mitigation">
-- [maxprog-svg/CVE-2026-68820_Mass_Exploit](https://github.com/maxprog-svg/CVE-2026-68820_Mass_Exploit)	<img alt="forks" src="https://img.shields.io/github/forks/maxprog-svg/CVE-2026-68820_Mass_Exploit">	<img alt="stars" src="https://img.shields.io/github/stars/maxprog-svg/CVE-2026-68820_Mass_Exploit">
+- [maxprog-svg/CVE-2026-68820](https://github.com/maxprog-svg/CVE-2026-68820)	<img alt="forks" src="https://img.shields.io/github/forks/maxprog-svg/CVE-2026-68820">	<img alt="stars" src="https://img.shields.io/github/stars/maxprog-svg/CVE-2026-68820">
 
 ---
 ## CVE-2026-68791 ()
@@ -5790,7 +5792,7 @@
 - [zenzue/CVE-2026-55040](https://github.com/zenzue/CVE-2026-55040)	<img alt="forks" src="https://img.shields.io/github/forks/zenzue/CVE-2026-55040">	<img alt="stars" src="https://img.shields.io/github/stars/zenzue/CVE-2026-55040">
 - [sfewer-r7/CVE-2026-55040](https://github.com/sfewer-r7/CVE-2026-55040)	<img alt="forks" src="https://img.shields.io/github/forks/sfewer-r7/CVE-2026-55040">	<img alt="stars" src="https://img.shields.io/github/stars/sfewer-r7/CVE-2026-55040">
 - [l0ggg/CVE-2026-55040](https://github.com/l0ggg/CVE-2026-55040)	<img alt="forks" src="https://img.shields.io/github/forks/l0ggg/CVE-2026-55040">	<img alt="stars" src="https://img.shields.io/github/stars/l0ggg/CVE-2026-55040">
-- [maxprog-svg/CVE-2026-55040-Mass-Exploit](https://github.com/maxprog-svg/CVE-2026-55040-Mass-Exploit)	<img alt="forks" src="https://img.shields.io/github/forks/maxprog-svg/CVE-2026-55040-Mass-Exploit">	<img alt="stars" src="https://img.shields.io/github/stars/maxprog-svg/CVE-2026-55040-Mass-Exploit">
+- [maxprog-svg/CVE-2026-55040](https://github.com/maxprog-svg/CVE-2026-55040)	<img alt="forks" src="https://img.shields.io/github/forks/maxprog-svg/CVE-2026-55040">	<img alt="stars" src="https://img.shields.io/github/stars/maxprog-svg/CVE-2026-55040">
 - [Jonathan1010/CVE-2026-55040](https://github.com/Jonathan1010/CVE-2026-55040)	<img alt="forks" src="https://img.shields.io/github/forks/Jonathan1010/CVE-2026-55040">	<img alt="stars" src="https://img.shields.io/github/stars/Jonathan1010/CVE-2026-55040">
 - [virologi-info/mssharepoint-scanner](https://github.com/virologi-info/mssharepoint-scanner)	<img alt="forks" src="https://img.shields.io/github/forks/virologi-info/mssharepoint-scanner">	<img alt="stars" src="https://img.shields.io/github/stars/virologi-info/mssharepoint-scanner">
 
@@ -15321,6 +15323,11 @@
 - [jeanmmiguel/CVE-2026-149818-POC](https://github.com/jeanmmiguel/CVE-2026-149818-POC)	<img alt="forks" src="https://img.shields.io/github/forks/jeanmmiguel/CVE-2026-149818-POC">	<img alt="stars" src="https://img.shields.io/github/stars/jeanmmiguel/CVE-2026-149818-POC">
 
 ---
+## CVE-2026-149801 ()
+> 
+- [yuwkaaa/CVE-2026-149801](https://github.com/yuwkaaa/CVE-2026-149801)	<img alt="forks" src="https://img.shields.io/github/forks/yuwkaaa/CVE-2026-149801">	<img alt="stars" src="https://img.shields.io/github/stars/yuwkaaa/CVE-2026-149801">
+
+---
 ## CVE-2026-149771 ()
 > 
 - [msoneri/CVE-2026-149771](https://github.com/msoneri/CVE-2026-149771)	<img alt="forks" src="https://img.shields.io/github/forks/msoneri/CVE-2026-149771">	<img alt="stars" src="https://img.shields.io/github/stars/msoneri/CVE-2026-149771">
@@ -15489,6 +15496,11 @@
 ## CVE-2026-14662 ()
 > 
 - [Kihara-1/postgresql-cve-2026-14662](https://github.com/Kihara-1/postgresql-cve-2026-14662)	<img alt="forks" src="https://img.shields.io/github/forks/Kihara-1/postgresql-cve-2026-14662">	<img alt="stars" src="https://img.shields.io/github/stars/Kihara-1/postgresql-cve-2026-14662">
+
+---
+## CVE-2026-146477 ()
+> 
+- [sadshade/CheckPoint-Unauthenticated-Certificate-Issuance-CVE-2026-146477](https://github.com/sadshade/CheckPoint-Unauthenticated-Certificate-Issuance-CVE-2026-146477)	<img alt="forks" src="https://img.shields.io/github/forks/sadshade/CheckPoint-Unauthenticated-Certificate-Issuance-CVE-2026-146477">	<img alt="stars" src="https://img.shields.io/github/stars/sadshade/CheckPoint-Unauthenticated-Certificate-Issuance-CVE-2026-146477">
 
 ---
 ## CVE-2026-14628 ()
@@ -16289,6 +16301,11 @@
 ## CVE-2026-137328 ()
 > 
 - [rxsklife/CVE-2026-137328](https://github.com/rxsklife/CVE-2026-137328)	<img alt="forks" src="https://img.shields.io/github/forks/rxsklife/CVE-2026-137328">	<img alt="stars" src="https://img.shields.io/github/stars/rxsklife/CVE-2026-137328">
+
+---
+## CVE-2026-137307 ()
+> 
+- [yuwkaaa/CVE-2026-137307](https://github.com/yuwkaaa/CVE-2026-137307)	<img alt="forks" src="https://img.shields.io/github/forks/yuwkaaa/CVE-2026-137307">	<img alt="stars" src="https://img.shields.io/github/stars/yuwkaaa/CVE-2026-137307">
 
 ---
 ## CVE-2026-13714 ()
