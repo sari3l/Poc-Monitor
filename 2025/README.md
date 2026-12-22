@@ -1857,6 +1857,11 @@
 - [bohemian-miser/CVE-2025-65018_Exploit_Challenge](https://github.com/bohemian-miser/CVE-2025-65018_Exploit_Challenge)	<img alt="forks" src="https://img.shields.io/github/forks/bohemian-miser/CVE-2025-65018_Exploit_Challenge">	<img alt="stars" src="https://img.shields.io/github/stars/bohemian-miser/CVE-2025-65018_Exploit_Challenge">
 
 ---
+## CVE-2025-65015 ()
+> 
+- [mahdirakizadeh/CVE-2025-65015](https://github.com/mahdirakizadeh/CVE-2025-65015)	<img alt="forks" src="https://img.shields.io/github/forks/mahdirakizadeh/CVE-2025-65015">	<img alt="stars" src="https://img.shields.io/github/stars/mahdirakizadeh/CVE-2025-65015">
+
+---
 ## CVE-2025-64720 ()
 > 
 - [truediogo/CVE-2025-64720-PoC](https://github.com/truediogo/CVE-2025-64720-PoC)	<img alt="forks" src="https://img.shields.io/github/forks/truediogo/CVE-2025-64720-PoC">	<img alt="stars" src="https://img.shields.io/github/stars/truediogo/CVE-2025-64720-PoC">
@@ -8024,7 +8029,7 @@
 - [SpycioKon/CVE-2025-32463](https://github.com/SpycioKon/CVE-2025-32463)	<img alt="forks" src="https://img.shields.io/github/forks/SpycioKon/CVE-2025-32463">	<img alt="stars" src="https://img.shields.io/github/stars/SpycioKon/CVE-2025-32463">
 - [vpr-labs/CVE-2025-32463](https://github.com/vpr-labs/CVE-2025-32463)	<img alt="forks" src="https://img.shields.io/github/forks/vpr-labs/CVE-2025-32463">	<img alt="stars" src="https://img.shields.io/github/stars/vpr-labs/CVE-2025-32463">
 - [danilo1992-sys/CVE-2025-32463](https://github.com/danilo1992-sys/CVE-2025-32463)	<img alt="forks" src="https://img.shields.io/github/forks/danilo1992-sys/CVE-2025-32463">	<img alt="stars" src="https://img.shields.io/github/stars/danilo1992-sys/CVE-2025-32463">
-- [0xBlackash/CVE-2025-32463](https://github.com/0xBlackash/CVE-2025-32463)	<img alt="forks" src="https://img.shields.io/github/forks/0xBlackash/CVE-2025-32463">	<img alt="stars" src="https://img.shields.io/github/stars/0xBlackash/CVE-2025-32463">
+- [ashrafzaryouh/CVE-2025-32463](https://github.com/ashrafzaryouh/CVE-2025-32463)	<img alt="forks" src="https://img.shields.io/github/forks/ashrafzaryouh/CVE-2025-32463">	<img alt="stars" src="https://img.shields.io/github/stars/ashrafzaryouh/CVE-2025-32463">
 - [yonathanpy/CVE-2025-32462-CVE-2025-32463-PoC-Lab](https://github.com/yonathanpy/CVE-2025-32462-CVE-2025-32463-PoC-Lab)	<img alt="forks" src="https://img.shields.io/github/forks/yonathanpy/CVE-2025-32462-CVE-2025-32463-PoC-Lab">	<img alt="stars" src="https://img.shields.io/github/stars/yonathanpy/CVE-2025-32462-CVE-2025-32463-PoC-Lab">
 - [0xzap/CVE-2025-32463](https://github.com/0xzap/CVE-2025-32463)	<img alt="forks" src="https://img.shields.io/github/forks/0xzap/CVE-2025-32463">	<img alt="stars" src="https://img.shields.io/github/stars/0xzap/CVE-2025-32463">
 - [v3rycl0p3r/CVE-2025-32463](https://github.com/v3rycl0p3r/CVE-2025-32463)	<img alt="forks" src="https://img.shields.io/github/forks/v3rycl0p3r/CVE-2025-32463">	<img alt="stars" src="https://img.shields.io/github/stars/v3rycl0p3r/CVE-2025-32463">
@@ -8032,9 +8037,11 @@
 - [secvulnhub/CVE-2025-32463-EXPLOIT](https://github.com/secvulnhub/CVE-2025-32463-EXPLOIT)	<img alt="forks" src="https://img.shields.io/github/forks/secvulnhub/CVE-2025-32463-EXPLOIT">	<img alt="stars" src="https://img.shields.io/github/stars/secvulnhub/CVE-2025-32463-EXPLOIT">
 - [0xdak/CVE-2025-32463_exploit](https://github.com/0xdak/CVE-2025-32463_exploit)	<img alt="forks" src="https://img.shields.io/github/forks/0xdak/CVE-2025-32463_exploit">	<img alt="stars" src="https://img.shields.io/github/stars/0xdak/CVE-2025-32463_exploit">
 - [EthanEvans92/CVE-2025-32463](https://github.com/EthanEvans92/CVE-2025-32463)	<img alt="forks" src="https://img.shields.io/github/forks/EthanEvans92/CVE-2025-32463">	<img alt="stars" src="https://img.shields.io/github/stars/EthanEvans92/CVE-2025-32463">
-- [jigrit/CVE-2025-32463](https://github.com/jigrit/CVE-2025-32463)	<img alt="forks" src="https://img.shields.io/github/forks/jigrit/CVE-2025-32463">	<img alt="stars" src="https://img.shields.io/github/stars/jigrit/CVE-2025-32463">
+- [jigrit/CVE_Analysis](https://github.com/jigrit/CVE_Analysis)	<img alt="forks" src="https://img.shields.io/github/forks/jigrit/CVE_Analysis">	<img alt="stars" src="https://img.shields.io/github/stars/jigrit/CVE_Analysis">
 - [roock3t/CVE-2025-32463](https://github.com/roock3t/CVE-2025-32463)	<img alt="forks" src="https://img.shields.io/github/forks/roock3t/CVE-2025-32463">	<img alt="stars" src="https://img.shields.io/github/stars/roock3t/CVE-2025-32463">
 - [chenceyang/cve-2025-32463-presentation](https://github.com/chenceyang/cve-2025-32463-presentation)	<img alt="forks" src="https://img.shields.io/github/forks/chenceyang/cve-2025-32463-presentation">	<img alt="stars" src="https://img.shields.io/github/stars/chenceyang/cve-2025-32463-presentation">
+- [jonathan-k05/CVE-2025-32463](https://github.com/jonathan-k05/CVE-2025-32463)	<img alt="forks" src="https://img.shields.io/github/forks/jonathan-k05/CVE-2025-32463">	<img alt="stars" src="https://img.shields.io/github/stars/jonathan-k05/CVE-2025-32463">
+- [2gu2gu/CVE-2025-32463-Chwoot](https://github.com/2gu2gu/CVE-2025-32463-Chwoot)	<img alt="forks" src="https://img.shields.io/github/forks/2gu2gu/CVE-2025-32463-Chwoot">	<img alt="stars" src="https://img.shields.io/github/stars/2gu2gu/CVE-2025-32463-Chwoot">
 
 ---
 ## CVE-2025-32462 ()
@@ -8866,6 +8873,14 @@
 - [gabrielchv/seguranca-informacao-cve-2025-29927](https://github.com/gabrielchv/seguranca-informacao-cve-2025-29927)	<img alt="forks" src="https://img.shields.io/github/forks/gabrielchv/seguranca-informacao-cve-2025-29927">	<img alt="stars" src="https://img.shields.io/github/stars/gabrielchv/seguranca-informacao-cve-2025-29927">
 - [dante2798/nextjs-cve-2025-29927-lab](https://github.com/dante2798/nextjs-cve-2025-29927-lab)	<img alt="forks" src="https://img.shields.io/github/forks/dante2798/nextjs-cve-2025-29927-lab">	<img alt="stars" src="https://img.shields.io/github/stars/dante2798/nextjs-cve-2025-29927-lab">
 - [elmatador27/cve-2025-29927-nextjs-check](https://github.com/elmatador27/cve-2025-29927-nextjs-check)	<img alt="forks" src="https://img.shields.io/github/forks/elmatador27/cve-2025-29927-nextjs-check">	<img alt="stars" src="https://img.shields.io/github/stars/elmatador27/cve-2025-29927-nextjs-check">
+- [0x45dd/CVE-2025-29927](https://github.com/0x45dd/CVE-2025-29927)	<img alt="forks" src="https://img.shields.io/github/forks/0x45dd/CVE-2025-29927">	<img alt="stars" src="https://img.shields.io/github/stars/0x45dd/CVE-2025-29927">
+- [zColdWater/vibeshield-cli](https://github.com/zColdWater/vibeshield-cli)	<img alt="forks" src="https://img.shields.io/github/forks/zColdWater/vibeshield-cli">	<img alt="stars" src="https://img.shields.io/github/stars/zColdWater/vibeshield-cli">
+- [Renzo2812/ethical-hacking-grupo6](https://github.com/Renzo2812/ethical-hacking-grupo6)	<img alt="forks" src="https://img.shields.io/github/forks/Renzo2812/ethical-hacking-grupo6">	<img alt="stars" src="https://img.shields.io/github/stars/Renzo2812/ethical-hacking-grupo6">
+- [Afrika-Vuln-Lab/js-web-nextjs-cve-2025-29927](https://github.com/Afrika-Vuln-Lab/js-web-nextjs-cve-2025-29927)	<img alt="forks" src="https://img.shields.io/github/forks/Afrika-Vuln-Lab/js-web-nextjs-cve-2025-29927">	<img alt="stars" src="https://img.shields.io/github/stars/Afrika-Vuln-Lab/js-web-nextjs-cve-2025-29927">
+- [Tw0side/cve-2025-29927-lab](https://github.com/Tw0side/cve-2025-29927-lab)	<img alt="forks" src="https://img.shields.io/github/forks/Tw0side/cve-2025-29927-lab">	<img alt="stars" src="https://img.shields.io/github/stars/Tw0side/cve-2025-29927-lab">
+- [gabrielchv/trabalho-seguranca-cve-2025-29927](https://github.com/gabrielchv/trabalho-seguranca-cve-2025-29927)	<img alt="forks" src="https://img.shields.io/github/forks/gabrielchv/trabalho-seguranca-cve-2025-29927">	<img alt="stars" src="https://img.shields.io/github/stars/gabrielchv/trabalho-seguranca-cve-2025-29927">
+- [bruno-soares-meerkat/shield-canary](https://github.com/bruno-soares-meerkat/shield-canary)	<img alt="forks" src="https://img.shields.io/github/forks/bruno-soares-meerkat/shield-canary">	<img alt="stars" src="https://img.shields.io/github/stars/bruno-soares-meerkat/shield-canary">
+- [Hacck3y/CVE-2025-29927-POC](https://github.com/Hacck3y/CVE-2025-29927-POC)	<img alt="forks" src="https://img.shields.io/github/forks/Hacck3y/CVE-2025-29927-POC">	<img alt="stars" src="https://img.shields.io/github/stars/Hacck3y/CVE-2025-29927-POC">
 
 ---
 ## CVE-2025-29891 ()

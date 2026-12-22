@@ -24115,6 +24115,7 @@ A privilege escalation vulnerability was reported in the Lenovo HardwareScanPlug
 ## CVE-2022-32793 (2022-08-24T20:15:00)
 > Multiple out-of-bounds write issues were addressed with improved bounds checking. This issue is fixed in macOS Monterey 12.5, watchOS 8.7, tvOS 15.6, iOS 15.6 and iPadOS 15.6. An app may be able to disclose kernel memory.
 - [Live-Hack-CVE/CVE-2022-32793](https://github.com/Live-Hack-CVE/CVE-2022-32793)	<img alt="forks" src="https://img.shields.io/github/forks/Live-Hack-CVE/CVE-2022-32793">	<img alt="stars" src="https://img.shields.io/github/stars/Live-Hack-CVE/CVE-2022-32793">
+- [0x45dd/CVE-2022-32793](https://github.com/0x45dd/CVE-2022-32793)	<img alt="forks" src="https://img.shields.io/github/forks/0x45dd/CVE-2022-32793">	<img alt="stars" src="https://img.shields.io/github/stars/0x45dd/CVE-2022-32793">
 
 ---
 ## CVE-2022-32792 (2022-09-23T19:15:00)
