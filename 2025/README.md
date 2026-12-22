@@ -5056,6 +5056,8 @@
 - [mfarshad-abdullah-khan/cve-2025-53770-research](https://github.com/mfarshad-abdullah-khan/cve-2025-53770-research)	<img alt="forks" src="https://img.shields.io/github/forks/mfarshad-abdullah-khan/cve-2025-53770-research">	<img alt="stars" src="https://img.shields.io/github/stars/mfarshad-abdullah-khan/cve-2025-53770-research">
 - [alinaclark672377250/CVE-2025-53770](https://github.com/alinaclark672377250/CVE-2025-53770)	<img alt="forks" src="https://img.shields.io/github/forks/alinaclark672377250/CVE-2025-53770">	<img alt="stars" src="https://img.shields.io/github/stars/alinaclark672377250/CVE-2025-53770">
 - [thiconickid/sharepoint-zero-day-cs50-cybersecurity](https://github.com/thiconickid/sharepoint-zero-day-cs50-cybersecurity)	<img alt="forks" src="https://img.shields.io/github/forks/thiconickid/sharepoint-zero-day-cs50-cybersecurity">	<img alt="stars" src="https://img.shields.io/github/stars/thiconickid/sharepoint-zero-day-cs50-cybersecurity">
+- [Monroviacommonbean517/webframe](https://github.com/Monroviacommonbean517/webframe)	<img alt="forks" src="https://img.shields.io/github/forks/Monroviacommonbean517/webframe">	<img alt="stars" src="https://img.shields.io/github/stars/Monroviacommonbean517/webframe">
+- [amirmohammadtaji/CS50-Cybersecurity-Final-Project](https://github.com/amirmohammadtaji/CS50-Cybersecurity-Final-Project)	<img alt="forks" src="https://img.shields.io/github/forks/amirmohammadtaji/CS50-Cybersecurity-Final-Project">	<img alt="stars" src="https://img.shields.io/github/stars/amirmohammadtaji/CS50-Cybersecurity-Final-Project">
 
 ---
 ## CVE-2025-53744 ()

@@ -2731,6 +2731,11 @@ length to be included in the checksum calculation is fully consumed.
 - [Dudasantluiz/Triagem-de-Explora-o-CVE-2024-49138-detectada](https://github.com/Dudasantluiz/Triagem-de-Explora-o-CVE-2024-49138-detectada)	<img alt="forks" src="https://img.shields.io/github/forks/Dudasantluiz/Triagem-de-Explora-o-CVE-2024-49138-detectada">	<img alt="stars" src="https://img.shields.io/github/stars/Dudasantluiz/Triagem-de-Explora-o-CVE-2024-49138-detectada">
 
 ---
+## CVE-2024-49133 ()
+> 
+- [overgrowncarrot1/CVE-2024-49133_RoundCube_ReverseShell](https://github.com/overgrowncarrot1/CVE-2024-49133_RoundCube_ReverseShell)	<img alt="forks" src="https://img.shields.io/github/forks/overgrowncarrot1/CVE-2024-49133_RoundCube_ReverseShell">	<img alt="stars" src="https://img.shields.io/github/stars/overgrowncarrot1/CVE-2024-49133_RoundCube_ReverseShell">
+
+---
 ## CVE-2024-49113 ()
 > 
 - [SafeBreach-Labs/CVE-2024-49113](https://github.com/SafeBreach-Labs/CVE-2024-49113)	<img alt="forks" src="https://img.shields.io/github/forks/SafeBreach-Labs/CVE-2024-49113">	<img alt="stars" src="https://img.shields.io/github/stars/SafeBreach-Labs/CVE-2024-49113">

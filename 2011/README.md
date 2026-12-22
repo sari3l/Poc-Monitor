@@ -146,6 +146,7 @@
 - [rsakthikumar-cmd/metasploitable2-vsftpd-writeup](https://github.com/rsakthikumar-cmd/metasploitable2-vsftpd-writeup)	<img alt="forks" src="https://img.shields.io/github/forks/rsakthikumar-cmd/metasploitable2-vsftpd-writeup">	<img alt="stars" src="https://img.shields.io/github/stars/rsakthikumar-cmd/metasploitable2-vsftpd-writeup">
 - [aish19siddiqua-commits/mtechweek_04](https://github.com/aish19siddiqua-commits/mtechweek_04)	<img alt="forks" src="https://img.shields.io/github/forks/aish19siddiqua-commits/mtechweek_04">	<img alt="stars" src="https://img.shields.io/github/stars/aish19siddiqua-commits/mtechweek_04">
 - [valentina-hayajneh/CVE-2011-2523-vsftpd-2.3.4-Backdoor](https://github.com/valentina-hayajneh/CVE-2011-2523-vsftpd-2.3.4-Backdoor)	<img alt="forks" src="https://img.shields.io/github/forks/valentina-hayajneh/CVE-2011-2523-vsftpd-2.3.4-Backdoor">	<img alt="stars" src="https://img.shields.io/github/stars/valentina-hayajneh/CVE-2011-2523-vsftpd-2.3.4-Backdoor">
+- [Riden-alta/vsftpd-cve-2011-2523-pentest](https://github.com/Riden-alta/vsftpd-cve-2011-2523-pentest)	<img alt="forks" src="https://img.shields.io/github/forks/Riden-alta/vsftpd-cve-2011-2523-pentest">	<img alt="stars" src="https://img.shields.io/github/stars/Riden-alta/vsftpd-cve-2011-2523-pentest">
 
 ---
 ## CVE-2011-2522 (2011-07-29T20:55:00)
