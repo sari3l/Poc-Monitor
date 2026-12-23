@@ -7428,6 +7428,7 @@
 - [danilo1992-sys/CVE-2021-29447](https://github.com/danilo1992-sys/CVE-2021-29447)	<img alt="forks" src="https://img.shields.io/github/forks/danilo1992-sys/CVE-2021-29447">	<img alt="stars" src="https://img.shields.io/github/stars/danilo1992-sys/CVE-2021-29447">
 - [DAEMON-404/HTB-Lab-Writeups](https://github.com/DAEMON-404/HTB-Lab-Writeups)	<img alt="forks" src="https://img.shields.io/github/forks/DAEMON-404/HTB-Lab-Writeups">	<img alt="stars" src="https://img.shields.io/github/stars/DAEMON-404/HTB-Lab-Writeups">
 - [Kashyapghodasara/Public_Exploit-1--Wordpress-CVE-2021-29447](https://github.com/Kashyapghodasara/Public_Exploit-1--Wordpress-CVE-2021-29447)	<img alt="forks" src="https://img.shields.io/github/forks/Kashyapghodasara/Public_Exploit-1--Wordpress-CVE-2021-29447">	<img alt="stars" src="https://img.shields.io/github/stars/Kashyapghodasara/Public_Exploit-1--Wordpress-CVE-2021-29447">
+- [hvmin1/CVE-2021-29447-lab](https://github.com/hvmin1/CVE-2021-29447-lab)	<img alt="forks" src="https://img.shields.io/github/forks/hvmin1/CVE-2021-29447-lab">	<img alt="stars" src="https://img.shields.io/github/stars/hvmin1/CVE-2021-29447-lab">
 
 ---
 ## CVE-2021-29442 (2021-04-27T21:15:00)

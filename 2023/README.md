@@ -5848,6 +5848,7 @@ Fixed in version 6.4.1.
 ## CVE-2023-31059 ()
 > 
 - [mbanyamer/CVE-2023-31059-Repetier-Server-1.4.10-Unauthenticated-Path-Traversal](https://github.com/mbanyamer/CVE-2023-31059-Repetier-Server-1.4.10-Unauthenticated-Path-Traversal)	<img alt="forks" src="https://img.shields.io/github/forks/mbanyamer/CVE-2023-31059-Repetier-Server-1.4.10-Unauthenticated-Path-Traversal">	<img alt="stars" src="https://img.shields.io/github/stars/mbanyamer/CVE-2023-31059-Repetier-Server-1.4.10-Unauthenticated-Path-Traversal">
+- [thiagosmith/CVE-2023-31059](https://github.com/thiagosmith/CVE-2023-31059)	<img alt="forks" src="https://img.shields.io/github/forks/thiagosmith/CVE-2023-31059">	<img alt="stars" src="https://img.shields.io/github/stars/thiagosmith/CVE-2023-31059">
 
 ---
 ## CVE-2023-31014 ()
