@@ -28869,6 +28869,11 @@ the client's API server credentials to third parties.
 - [Ascotbe/Kernelhub](https://github.com/Ascotbe/Kernelhub)	<img alt="forks" src="https://img.shields.io/github/forks/Ascotbe/Kernelhub">	<img alt="stars" src="https://img.shields.io/github/stars/Ascotbe/Kernelhub">
 
 ---
+## CVE-2022-26927 ()
+> 
+- [CrackerCat/CVE-2022-26927](https://github.com/CrackerCat/CVE-2022-26927)	<img alt="forks" src="https://img.shields.io/github/forks/CrackerCat/CVE-2022-26927">	<img alt="stars" src="https://img.shields.io/github/stars/CrackerCat/CVE-2022-26927">
+
+---
 ## CVE-2022-26923 (2022-05-10T21:15:00)
 > Active Directory Domain Services Elevation of Privilege Vulnerability.
 - [lsecqt/CVE-2022-26923-Powershell-POC](https://github.com/lsecqt/CVE-2022-26923-Powershell-POC)	<img alt="forks" src="https://img.shields.io/github/forks/lsecqt/CVE-2022-26923-Powershell-POC">	<img alt="stars" src="https://img.shields.io/github/stars/lsecqt/CVE-2022-26923-Powershell-POC">

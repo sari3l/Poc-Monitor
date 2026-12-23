@@ -622,6 +622,7 @@
 > An issue was discovered in BS_RCIO64.sys in Biostar RACING GT Evo 2.1.1905.1700. A low-integrity process can open the driver's device object and issue IOCTLs to read or write to arbitrary physical memory locations (or call an arbitrary address), leading to execution of arbitrary code. This is associated with 0x226040, 0x226044, and 0x226000.
 - [Exploitables/CVE-2021-44852](https://github.com/Exploitables/CVE-2021-44852)	<img alt="forks" src="https://img.shields.io/github/forks/Exploitables/CVE-2021-44852">	<img alt="stars" src="https://img.shields.io/github/stars/Exploitables/CVE-2021-44852">
 - [Exploitables/CVE-2021-44852](https://github.com/Exploitables/CVE-2021-44852)	<img alt="forks" src="https://img.shields.io/github/forks/Exploitables/CVE-2021-44852">	<img alt="stars" src="https://img.shields.io/github/stars/Exploitables/CVE-2021-44852">
+- [CrackerCat/CVE-2021-44852](https://github.com/CrackerCat/CVE-2021-44852)	<img alt="forks" src="https://img.shields.io/github/forks/CrackerCat/CVE-2021-44852">	<img alt="stars" src="https://img.shields.io/github/stars/CrackerCat/CVE-2021-44852">
 
 ---
 ## CVE-2021-44790 (2021-12-20T12:15:00)
@@ -6037,6 +6038,7 @@
 > A potential buffer overflow in the software drivers for certain HP LaserJet products and Samsung product printers could lead to an escalation of privilege.
 - [Exploitables/CVE-2021-3438](https://github.com/Exploitables/CVE-2021-3438)	<img alt="forks" src="https://img.shields.io/github/forks/Exploitables/CVE-2021-3438">	<img alt="stars" src="https://img.shields.io/github/stars/Exploitables/CVE-2021-3438">
 - [TobiasS1402/CVE-2021-3438](https://github.com/TobiasS1402/CVE-2021-3438)	<img alt="forks" src="https://img.shields.io/github/forks/TobiasS1402/CVE-2021-3438">	<img alt="stars" src="https://img.shields.io/github/stars/TobiasS1402/CVE-2021-3438">
+- [CrackerCat/CVE-2021-3438](https://github.com/CrackerCat/CVE-2021-3438)	<img alt="forks" src="https://img.shields.io/github/forks/CrackerCat/CVE-2021-3438">	<img alt="stars" src="https://img.shields.io/github/stars/CrackerCat/CVE-2021-3438">
 
 ---
 ## CVE-2021-34371 ()
@@ -6783,6 +6785,11 @@
 ## CVE-2021-31583 (2021-04-23T21:15:00)
 > Sipwise C5 NGCP WWW Admin version 3.6.7 up to and including platform version NGCP CE 3.0 has multiple authenticated stored and reflected XSS vulnerabilities when input passed via several parameters to several scripts is not properly sanitized before being returned to the user: Stored XSS in callforward/time/set/save (POST tsetname); Reflected XSS in addressbook (GET filter); Stored XSS in addressbook/save (POST firstname, lastname, company); and Reflected XSS in statistics/versions (GET lang).
 - [Live-Hack-CVE/CVE-2021-31583](https://github.com/Live-Hack-CVE/CVE-2021-31583)	<img alt="forks" src="https://img.shields.io/github/forks/Live-Hack-CVE/CVE-2021-31583">	<img alt="stars" src="https://img.shields.io/github/stars/Live-Hack-CVE/CVE-2021-31583">
+
+---
+## CVE-2021-3157 ()
+> 
+- [CrackerCat/cve-2021-3157](https://github.com/CrackerCat/cve-2021-3157)	<img alt="forks" src="https://img.shields.io/github/forks/CrackerCat/cve-2021-3157">	<img alt="stars" src="https://img.shields.io/github/stars/CrackerCat/cve-2021-3157">
 
 ---
 ## CVE-2021-31566 (2022-08-23T16:15:00)
@@ -7978,6 +7985,11 @@
 - [Live-Hack-CVE/CVE-2021-26559](https://github.com/Live-Hack-CVE/CVE-2021-26559)	<img alt="forks" src="https://img.shields.io/github/forks/Live-Hack-CVE/CVE-2021-26559">	<img alt="stars" src="https://img.shields.io/github/stars/Live-Hack-CVE/CVE-2021-26559">
 
 ---
+## CVE-2021-26411 ()
+> 
+- [CrackerCat/CVE-2021-26411](https://github.com/CrackerCat/CVE-2021-26411)	<img alt="forks" src="https://img.shields.io/github/forks/CrackerCat/CVE-2021-26411">	<img alt="stars" src="https://img.shields.io/github/stars/CrackerCat/CVE-2021-26411">
+
+---
 ## CVE-2021-26403 (2023-01-11T08:15:00)
 > Insufficient checks in SEV may lead to a malicious hypervisor disclosing the launch secret potentially resulting in compromise of VM confidentiality.
 - [Live-Hack-CVE/CVE-2021-26403](https://github.com/Live-Hack-CVE/CVE-2021-26403)	<img alt="forks" src="https://img.shields.io/github/forks/Live-Hack-CVE/CVE-2021-26403">	<img alt="stars" src="https://img.shields.io/github/stars/Live-Hack-CVE/CVE-2021-26403">
@@ -8115,6 +8127,7 @@
 - [Marshall-Hallenbeck/CVE-2021-26084_Confluence_RCE](https://github.com/Marshall-Hallenbeck/CVE-2021-26084_Confluence_RCE)	<img alt="forks" src="https://img.shields.io/github/forks/Marshall-Hallenbeck/CVE-2021-26084_Confluence_RCE">	<img alt="stars" src="https://img.shields.io/github/stars/Marshall-Hallenbeck/CVE-2021-26084_Confluence_RCE">
 - [Jeromeyoung/CVE-2021-26086](https://github.com/Jeromeyoung/CVE-2021-26086)	<img alt="forks" src="https://img.shields.io/github/forks/Jeromeyoung/CVE-2021-26086">	<img alt="stars" src="https://img.shields.io/github/stars/Jeromeyoung/CVE-2021-26086">
 - [nahcusira/CVE-2021-26084](https://github.com/nahcusira/CVE-2021-26084)	<img alt="forks" src="https://img.shields.io/github/forks/nahcusira/CVE-2021-26084">	<img alt="stars" src="https://img.shields.io/github/stars/nahcusira/CVE-2021-26084">
+- [CrackerCat/CVE-2021-26084](https://github.com/CrackerCat/CVE-2021-26084)	<img alt="forks" src="https://img.shields.io/github/forks/CrackerCat/CVE-2021-26084">	<img alt="stars" src="https://img.shields.io/github/stars/CrackerCat/CVE-2021-26084">
 
 ---
 ## CVE-2021-25956 (2021-08-17T15:15:00)

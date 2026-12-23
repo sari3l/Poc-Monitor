@@ -3600,6 +3600,11 @@ use after free.
 - [CyberCTF/vulhub-php-cve-2019-11043](https://github.com/CyberCTF/vulhub-php-cve-2019-11043)	<img alt="forks" src="https://img.shields.io/github/forks/CyberCTF/vulhub-php-cve-2019-11043">	<img alt="stars" src="https://img.shields.io/github/stars/CyberCTF/vulhub-php-cve-2019-11043">
 
 ---
+## CVE-2019-1096 ()
+> 
+- [CrackerCat/cve-2019-1096-poc](https://github.com/CrackerCat/cve-2019-1096-poc)	<img alt="forks" src="https://img.shields.io/github/forks/CrackerCat/cve-2019-1096-poc">	<img alt="stars" src="https://img.shields.io/github/stars/CrackerCat/cve-2019-1096-poc">
+
+---
 ## CVE-2019-10945 (2019-04-10T19:29:00)
 > An issue was discovered in Joomla! before 3.9.5. The Media Manager component does not properly sanitize the folder parameter, allowing attackers to act outside the media manager root directory.
 - [dpgg101/CVE-2019-10945](https://github.com/dpgg101/CVE-2019-10945)	<img alt="forks" src="https://img.shields.io/github/forks/dpgg101/CVE-2019-10945">	<img alt="stars" src="https://img.shields.io/github/stars/dpgg101/CVE-2019-10945">

@@ -1341,10 +1341,12 @@ Users are recommended to upgrade to version 18.12.10
 - [alsaeroth/CVE-2023-4863-POC](https://github.com/alsaeroth/CVE-2023-4863-POC)	<img alt="forks" src="https://img.shields.io/github/forks/alsaeroth/CVE-2023-4863-POC">	<img alt="stars" src="https://img.shields.io/github/stars/alsaeroth/CVE-2023-4863-POC">
 - [CrackerCat/CVE-2023-4863-](https://github.com/CrackerCat/CVE-2023-4863-)	<img alt="forks" src="https://img.shields.io/github/forks/CrackerCat/CVE-2023-4863-">	<img alt="stars" src="https://img.shields.io/github/stars/CrackerCat/CVE-2023-4863-">
 - [huiwen-yayaya/CVE-2023-4863](https://github.com/huiwen-yayaya/CVE-2023-4863)	<img alt="forks" src="https://img.shields.io/github/forks/huiwen-yayaya/CVE-2023-4863">	<img alt="stars" src="https://img.shields.io/github/stars/huiwen-yayaya/CVE-2023-4863">
-- [jpselva/CVE-2023-4863](https://github.com/jpselva/CVE-2023-4863)	<img alt="forks" src="https://img.shields.io/github/forks/jpselva/CVE-2023-4863">	<img alt="stars" src="https://img.shields.io/github/stars/jpselva/CVE-2023-4863">
+- [jpsbern/CVE-2023-4863](https://github.com/jpsbern/CVE-2023-4863)	<img alt="forks" src="https://img.shields.io/github/forks/jpsbern/CVE-2023-4863">	<img alt="stars" src="https://img.shields.io/github/stars/jpsbern/CVE-2023-4863">
 - [pixelotes/lab-cve-2023-4863](https://github.com/pixelotes/lab-cve-2023-4863)	<img alt="forks" src="https://img.shields.io/github/forks/pixelotes/lab-cve-2023-4863">	<img alt="stars" src="https://img.shields.io/github/stars/pixelotes/lab-cve-2023-4863">
 - [577Industries/aegisgraph](https://github.com/577Industries/aegisgraph)	<img alt="forks" src="https://img.shields.io/github/forks/577Industries/aegisgraph">	<img alt="stars" src="https://img.shields.io/github/stars/577Industries/aegisgraph">
 - [Bthn-celik/cve-2023-4863-analysis](https://github.com/Bthn-celik/cve-2023-4863-analysis)	<img alt="forks" src="https://img.shields.io/github/forks/Bthn-celik/cve-2023-4863-analysis">	<img alt="stars" src="https://img.shields.io/github/stars/Bthn-celik/cve-2023-4863-analysis">
+- [joekrump/expo-image-libwebp-repro](https://github.com/joekrump/expo-image-libwebp-repro)	<img alt="forks" src="https://img.shields.io/github/forks/joekrump/expo-image-libwebp-repro">	<img alt="stars" src="https://img.shields.io/github/stars/joekrump/expo-image-libwebp-repro">
+- [federiconbaez/cortex9-libwebp-huffman-table-sizing-model](https://github.com/federiconbaez/cortex9-libwebp-huffman-table-sizing-model)	<img alt="forks" src="https://img.shields.io/github/forks/federiconbaez/cortex9-libwebp-huffman-table-sizing-model">	<img alt="stars" src="https://img.shields.io/github/stars/federiconbaez/cortex9-libwebp-huffman-table-sizing-model">
 
 ---
 ## CVE-2023-4861 ()

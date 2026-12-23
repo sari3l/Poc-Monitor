@@ -1723,6 +1723,7 @@ An attacker with a knowledge of the available commands is able to perform read/w
 > 
 - [deauther890/CVE-2024-54772](https://github.com/deauther890/CVE-2024-54772)	<img alt="forks" src="https://img.shields.io/github/forks/deauther890/CVE-2024-54772">	<img alt="stars" src="https://img.shields.io/github/stars/deauther890/CVE-2024-54772">
 - [Seven11Eleven/CVE-2024-54772](https://github.com/Seven11Eleven/CVE-2024-54772)	<img alt="forks" src="https://img.shields.io/github/forks/Seven11Eleven/CVE-2024-54772">	<img alt="stars" src="https://img.shields.io/github/stars/Seven11Eleven/CVE-2024-54772">
+- [VictorAzariah/MikroTik-RouterOS-CVE-2024-54772-Checker](https://github.com/VictorAzariah/MikroTik-RouterOS-CVE-2024-54772-Checker)	<img alt="forks" src="https://img.shields.io/github/forks/VictorAzariah/MikroTik-RouterOS-CVE-2024-54772-Checker">	<img alt="stars" src="https://img.shields.io/github/stars/VictorAzariah/MikroTik-RouterOS-CVE-2024-54772-Checker">
 
 ---
 ## CVE-2024-54767 ()
@@ -4499,6 +4500,7 @@ Users are recommended to upgrade to version 2.4.62, which fixes this issue.
 > 
 - [Aakashmom/frameworks_base_accounts_CVE-2024-40676](https://github.com/Aakashmom/frameworks_base_accounts_CVE-2024-40676)	<img alt="forks" src="https://img.shields.io/github/forks/Aakashmom/frameworks_base_accounts_CVE-2024-40676">	<img alt="stars" src="https://img.shields.io/github/stars/Aakashmom/frameworks_base_accounts_CVE-2024-40676">
 - [Aakashmom/accounts_CVE-2024-40676-](https://github.com/Aakashmom/accounts_CVE-2024-40676-)	<img alt="forks" src="https://img.shields.io/github/forks/Aakashmom/accounts_CVE-2024-40676-">	<img alt="stars" src="https://img.shields.io/github/stars/Aakashmom/accounts_CVE-2024-40676-">
+- [CrackerCat/accounts_CVE-2024-40676-](https://github.com/CrackerCat/accounts_CVE-2024-40676-)	<img alt="forks" src="https://img.shields.io/github/forks/CrackerCat/accounts_CVE-2024-40676-">	<img alt="stars" src="https://img.shields.io/github/stars/CrackerCat/accounts_CVE-2024-40676-">
 
 ---
 ## CVE-2024-40675 ()
@@ -6664,6 +6666,8 @@ Users are recommended to upgrade to version 18.12.13, which fixes the issue.
 - [DayDayDayDreaming/backup-exec-cve-32002](https://github.com/DayDayDayDreaming/backup-exec-cve-32002)	<img alt="forks" src="https://img.shields.io/github/forks/DayDayDayDreaming/backup-exec-cve-32002">	<img alt="stars" src="https://img.shields.io/github/stars/DayDayDayDreaming/backup-exec-cve-32002">
 - [BohemianHacks/CVE-2024-32002-poc](https://github.com/BohemianHacks/CVE-2024-32002-poc)	<img alt="forks" src="https://img.shields.io/github/forks/BohemianHacks/CVE-2024-32002-poc">	<img alt="stars" src="https://img.shields.io/github/stars/BohemianHacks/CVE-2024-32002-poc">
 - [ControlO8/CVE-2024-32002](https://github.com/ControlO8/CVE-2024-32002)	<img alt="forks" src="https://img.shields.io/github/forks/ControlO8/CVE-2024-32002">	<img alt="stars" src="https://img.shields.io/github/stars/ControlO8/CVE-2024-32002">
+- [origabriel/acb-giturl-cve2024-windows](https://github.com/origabriel/acb-giturl-cve2024-windows)	<img alt="forks" src="https://img.shields.io/github/forks/origabriel/acb-giturl-cve2024-windows">	<img alt="stars" src="https://img.shields.io/github/stars/origabriel/acb-giturl-cve2024-windows">
+- [happymimimix/Break-This-Repo-Even-Further](https://github.com/happymimimix/Break-This-Repo-Even-Further)	<img alt="forks" src="https://img.shields.io/github/forks/happymimimix/Break-This-Repo-Even-Further">	<img alt="stars" src="https://img.shields.io/github/stars/happymimimix/Break-This-Repo-Even-Further">
 
 ---
 ## CVE-2024-31989 (2024-05-21T19:15:00)
