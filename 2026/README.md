@@ -14841,6 +14841,11 @@
 - [HORKimhab/CVE-2026-18431](https://github.com/HORKimhab/CVE-2026-18431)	<img alt="forks" src="https://img.shields.io/github/forks/HORKimhab/CVE-2026-18431">	<img alt="stars" src="https://img.shields.io/github/stars/HORKimhab/CVE-2026-18431">
 
 ---
+## CVE-2026-18389 ()
+> 
+- [aastikgakhar/CVE-2026-18389](https://github.com/aastikgakhar/CVE-2026-18389)	<img alt="forks" src="https://img.shields.io/github/forks/aastikgakhar/CVE-2026-18389">	<img alt="stars" src="https://img.shields.io/github/stars/aastikgakhar/CVE-2026-18389">
+
+---
 ## CVE-2026-18366 ()
 > 
 - [Nxploited/CVE-2026-18366](https://github.com/Nxploited/CVE-2026-18366)	<img alt="forks" src="https://img.shields.io/github/forks/Nxploited/CVE-2026-18366">	<img alt="stars" src="https://img.shields.io/github/stars/Nxploited/CVE-2026-18366">
@@ -15234,6 +15239,11 @@
 - [googlesky/CVE-2026-155908](https://github.com/googlesky/CVE-2026-155908)	<img alt="forks" src="https://img.shields.io/github/forks/googlesky/CVE-2026-155908">	<img alt="stars" src="https://img.shields.io/github/stars/googlesky/CVE-2026-155908">
 
 ---
+## CVE-2026-155832 ()
+> 
+- [googlesky/CVE-2026-155832](https://github.com/googlesky/CVE-2026-155832)	<img alt="forks" src="https://img.shields.io/github/forks/googlesky/CVE-2026-155832">	<img alt="stars" src="https://img.shields.io/github/stars/googlesky/CVE-2026-155832">
+
+---
 ## CVE-2026-15583 ()
 > 
 - [codeb0ssx/CVE-2026-15583-PoC](https://github.com/codeb0ssx/CVE-2026-15583-PoC)	<img alt="forks" src="https://img.shields.io/github/forks/codeb0ssx/CVE-2026-15583-PoC">	<img alt="stars" src="https://img.shields.io/github/stars/codeb0ssx/CVE-2026-15583-PoC">
@@ -15261,6 +15271,11 @@
 ## CVE-2026-155121 ()
 > 
 - [dinosn/CVE-2026-155121](https://github.com/dinosn/CVE-2026-155121)	<img alt="forks" src="https://img.shields.io/github/forks/dinosn/CVE-2026-155121">	<img alt="stars" src="https://img.shields.io/github/stars/dinosn/CVE-2026-155121">
+
+---
+## CVE-2026-155101 ()
+> 
+- [Dannners/CVE-2026-155101_POC](https://github.com/Dannners/CVE-2026-155101_POC)	<img alt="forks" src="https://img.shields.io/github/forks/Dannners/CVE-2026-155101_POC">	<img alt="stars" src="https://img.shields.io/github/stars/Dannners/CVE-2026-155101_POC">
 
 ---
 ## CVE-2026-1550 ()
@@ -15842,6 +15857,7 @@
 > 
 - [acheong08/CVE-2026-145459](https://github.com/acheong08/CVE-2026-145459)	<img alt="forks" src="https://img.shields.io/github/forks/acheong08/CVE-2026-145459">	<img alt="stars" src="https://img.shields.io/github/stars/acheong08/CVE-2026-145459">
 - [iCrazeiOS/MobileBackupFix](https://github.com/iCrazeiOS/MobileBackupFix)	<img alt="forks" src="https://img.shields.io/github/forks/iCrazeiOS/MobileBackupFix">	<img alt="stars" src="https://img.shields.io/github/stars/iCrazeiOS/MobileBackupFix">
+- [tc4dy/CVE-2026-145459-MobileBackup-Toolkit](https://github.com/tc4dy/CVE-2026-145459-MobileBackup-Toolkit)	<img alt="forks" src="https://img.shields.io/github/forks/tc4dy/CVE-2026-145459-MobileBackup-Toolkit">	<img alt="stars" src="https://img.shields.io/github/stars/tc4dy/CVE-2026-145459-MobileBackup-Toolkit">
 
 ---
 ## CVE-2026-145441 ()
