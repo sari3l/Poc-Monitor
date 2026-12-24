@@ -3409,6 +3409,7 @@ use after free.
 - [tucommenceapousser/CVE-2019-11932](https://github.com/tucommenceapousser/CVE-2019-11932)	<img alt="forks" src="https://img.shields.io/github/forks/tucommenceapousser/CVE-2019-11932">	<img alt="stars" src="https://img.shields.io/github/stars/tucommenceapousser/CVE-2019-11932">
 - [k3vinlusec/WhatsApp-Double-Free-Vulnerability_CVE-2019-11932](https://github.com/k3vinlusec/WhatsApp-Double-Free-Vulnerability_CVE-2019-11932)	<img alt="forks" src="https://img.shields.io/github/forks/k3vinlusec/WhatsApp-Double-Free-Vulnerability_CVE-2019-11932">	<img alt="stars" src="https://img.shields.io/github/stars/k3vinlusec/WhatsApp-Double-Free-Vulnerability_CVE-2019-11932">
 - [tucommenceapousser/CVE-2019-11932deta](https://github.com/tucommenceapousser/CVE-2019-11932deta)	<img alt="forks" src="https://img.shields.io/github/forks/tucommenceapousser/CVE-2019-11932deta">	<img alt="stars" src="https://img.shields.io/github/stars/tucommenceapousser/CVE-2019-11932deta">
+- [Ahm1t/cve-2019-11932-lab](https://github.com/Ahm1t/cve-2019-11932-lab)	<img alt="forks" src="https://img.shields.io/github/forks/Ahm1t/cve-2019-11932-lab">	<img alt="stars" src="https://img.shields.io/github/stars/Ahm1t/cve-2019-11932-lab">
 
 ---
 ## CVE-2019-11869 (2019-05-09T23:29:00)

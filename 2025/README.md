@@ -8054,6 +8054,7 @@
 - [chenceyang/cve-2025-32463-presentation](https://github.com/chenceyang/cve-2025-32463-presentation)	<img alt="forks" src="https://img.shields.io/github/forks/chenceyang/cve-2025-32463-presentation">	<img alt="stars" src="https://img.shields.io/github/stars/chenceyang/cve-2025-32463-presentation">
 - [jonathan-k05/CVE-2025-32463](https://github.com/jonathan-k05/CVE-2025-32463)	<img alt="forks" src="https://img.shields.io/github/forks/jonathan-k05/CVE-2025-32463">	<img alt="stars" src="https://img.shields.io/github/stars/jonathan-k05/CVE-2025-32463">
 - [2gu2gu/CVE-2025-32463-Chwoot](https://github.com/2gu2gu/CVE-2025-32463-Chwoot)	<img alt="forks" src="https://img.shields.io/github/forks/2gu2gu/CVE-2025-32463-Chwoot">	<img alt="stars" src="https://img.shields.io/github/stars/2gu2gu/CVE-2025-32463-Chwoot">
+- [DeddCode31251/CVE-2025-32463-Sudo-Chroot-Privilege-Escalation.](https://github.com/DeddCode31251/CVE-2025-32463-Sudo-Chroot-Privilege-Escalation.)	<img alt="forks" src="https://img.shields.io/github/forks/DeddCode31251/CVE-2025-32463-Sudo-Chroot-Privilege-Escalation.">	<img alt="stars" src="https://img.shields.io/github/stars/DeddCode31251/CVE-2025-32463-Sudo-Chroot-Privilege-Escalation.">
 
 ---
 ## CVE-2025-32462 ()

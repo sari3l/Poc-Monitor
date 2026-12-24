@@ -449,6 +449,7 @@
 ## CVE-2021-45346 (2022-02-14T19:15:00)
 > ** DISPUTED ** A Memory Leak vulnerability exists in SQLite Project SQLite3 3.35.1 and 3.37.0 via maliciously crafted SQL Queries (made via editing the Database File), it is possible to query a record, and leak subsequent bytes of memory that extend beyond the record, which could let a malicious user obtain sensitive information. NOTE: The developer disputes this as a vulnerability stating that If you give SQLite a corrupted database file and submit a query against the database, it might read parts of the database that you did not intend or expect.
 - [Live-Hack-CVE/CVE-2021-45346](https://github.com/Live-Hack-CVE/CVE-2021-45346)	<img alt="forks" src="https://img.shields.io/github/forks/Live-Hack-CVE/CVE-2021-45346">	<img alt="stars" src="https://img.shields.io/github/stars/Live-Hack-CVE/CVE-2021-45346">
+- [SpiralBL0CK/CVE-2021-45346](https://github.com/SpiralBL0CK/CVE-2021-45346)	<img alt="forks" src="https://img.shields.io/github/forks/SpiralBL0CK/CVE-2021-45346">	<img alt="stars" src="https://img.shields.io/github/stars/SpiralBL0CK/CVE-2021-45346">
 
 ---
 ## CVE-2021-45341 (2022-01-25T12:15:00)
