@@ -1537,6 +1537,7 @@
 - [kh4sh3i/CVE-2019-3396](https://github.com/kh4sh3i/CVE-2019-3396)	<img alt="forks" src="https://img.shields.io/github/forks/kh4sh3i/CVE-2019-3396">	<img alt="stars" src="https://img.shields.io/github/stars/kh4sh3i/CVE-2019-3396">
 - [HK4zCzi/CVE-2019-3396-Velocity-Server-Side-Template-Injection](https://github.com/HK4zCzi/CVE-2019-3396-Velocity-Server-Side-Template-Injection)	<img alt="forks" src="https://img.shields.io/github/forks/HK4zCzi/CVE-2019-3396-Velocity-Server-Side-Template-Injection">	<img alt="stars" src="https://img.shields.io/github/stars/HK4zCzi/CVE-2019-3396-Velocity-Server-Side-Template-Injection">
 - [tno01/cve-2019-3396](https://github.com/tno01/cve-2019-3396)	<img alt="forks" src="https://img.shields.io/github/forks/tno01/cve-2019-3396">	<img alt="stars" src="https://img.shields.io/github/stars/tno01/cve-2019-3396">
+- [null1506/CVE-2019-3396-Debug](https://github.com/null1506/CVE-2019-3396-Debug)	<img alt="forks" src="https://img.shields.io/github/forks/null1506/CVE-2019-3396-Debug">	<img alt="stars" src="https://img.shields.io/github/stars/null1506/CVE-2019-3396-Debug">
 
 ---
 ## CVE-2019-2983 (2019-10-16T18:15:00)

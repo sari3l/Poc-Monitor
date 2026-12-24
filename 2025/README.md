@@ -6588,6 +6588,11 @@
 - [soliantconsulting/CVE-2025-46295-fix-fms](https://github.com/soliantconsulting/CVE-2025-46295-fix-fms)	<img alt="forks" src="https://img.shields.io/github/forks/soliantconsulting/CVE-2025-46295-fix-fms">	<img alt="stars" src="https://img.shields.io/github/stars/soliantconsulting/CVE-2025-46295-fix-fms">
 
 ---
+## CVE-2025-46279 ()
+> 
+- [SpiralBL0CK/CVE-2025-46279](https://github.com/SpiralBL0CK/CVE-2025-46279)	<img alt="forks" src="https://img.shields.io/github/forks/SpiralBL0CK/CVE-2025-46279">	<img alt="stars" src="https://img.shields.io/github/stars/SpiralBL0CK/CVE-2025-46279">
+
+---
 ## CVE-2025-46271 ()
 > 
 - [1Altruist/CVE-2025-46271-Reverse-Shell-PoC](https://github.com/1Altruist/CVE-2025-46271-Reverse-Shell-PoC)	<img alt="forks" src="https://img.shields.io/github/forks/1Altruist/CVE-2025-46271-Reverse-Shell-PoC">	<img alt="stars" src="https://img.shields.io/github/stars/1Altruist/CVE-2025-46271-Reverse-Shell-PoC">
