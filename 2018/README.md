@@ -974,6 +974,7 @@
 - [rasinfosec/CVE-2018-25031](https://github.com/rasinfosec/CVE-2018-25031)	<img alt="forks" src="https://img.shields.io/github/forks/rasinfosec/CVE-2018-25031">	<img alt="stars" src="https://img.shields.io/github/stars/rasinfosec/CVE-2018-25031">
 - [labeebSabbah/CVE-2018-25031](https://github.com/labeebSabbah/CVE-2018-25031)	<img alt="forks" src="https://img.shields.io/github/forks/labeebSabbah/CVE-2018-25031">	<img alt="stars" src="https://img.shields.io/github/stars/labeebSabbah/CVE-2018-25031">
 - [RelicHunt3r/swagger-ui](https://github.com/RelicHunt3r/swagger-ui)	<img alt="forks" src="https://img.shields.io/github/forks/RelicHunt3r/swagger-ui">	<img alt="stars" src="https://img.shields.io/github/stars/RelicHunt3r/swagger-ui">
+- [sp1r1tt/swagger-CVE-2018-25031](https://github.com/sp1r1tt/swagger-CVE-2018-25031)	<img alt="forks" src="https://img.shields.io/github/forks/sp1r1tt/swagger-CVE-2018-25031">	<img alt="stars" src="https://img.shields.io/github/stars/sp1r1tt/swagger-CVE-2018-25031">
 
 ---
 ## CVE-2018-21010 (2019-09-05T13:15:00)
@@ -2165,6 +2166,7 @@
 - [CyberCTF/vulhub-libssh-cve-2018-10933](https://github.com/CyberCTF/vulhub-libssh-cve-2018-10933)	<img alt="forks" src="https://img.shields.io/github/forks/CyberCTF/vulhub-libssh-cve-2018-10933">	<img alt="stars" src="https://img.shields.io/github/stars/CyberCTF/vulhub-libssh-cve-2018-10933">
 - [AVA-CEO/CVE-2018-10933-Assessment-](https://github.com/AVA-CEO/CVE-2018-10933-Assessment-)	<img alt="forks" src="https://img.shields.io/github/forks/AVA-CEO/CVE-2018-10933-Assessment-">	<img alt="stars" src="https://img.shields.io/github/stars/AVA-CEO/CVE-2018-10933-Assessment-">
 - [nullbyter19/CVE-2018-10933](https://github.com/nullbyter19/CVE-2018-10933)	<img alt="forks" src="https://img.shields.io/github/forks/nullbyter19/CVE-2018-10933">	<img alt="stars" src="https://img.shields.io/github/stars/nullbyter19/CVE-2018-10933">
+- [jabue2/Cyber_Security_Project](https://github.com/jabue2/Cyber_Security_Project)	<img alt="forks" src="https://img.shields.io/github/forks/jabue2/Cyber_Security_Project">	<img alt="stars" src="https://img.shields.io/github/stars/jabue2/Cyber_Security_Project">
 
 ---
 ## CVE-2018-10583 (2018-05-01T16:29:00)
