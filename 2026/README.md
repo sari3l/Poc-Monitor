@@ -186,6 +186,8 @@
 - [Type010/tracing-cve-2026-99235](https://github.com/Type010/tracing-cve-2026-99235)	<img alt="forks" src="https://img.shields.io/github/forks/Type010/tracing-cve-2026-99235">	<img alt="stars" src="https://img.shields.io/github/stars/Type010/tracing-cve-2026-99235">
 - [Yunnijian/CVE-2026-99235](https://github.com/Yunnijian/CVE-2026-99235)	<img alt="forks" src="https://img.shields.io/github/forks/Yunnijian/CVE-2026-99235">	<img alt="stars" src="https://img.shields.io/github/stars/Yunnijian/CVE-2026-99235">
 - [MaheshSharan/CVE-2026-99235-Vivo-T3_Ultra](https://github.com/MaheshSharan/CVE-2026-99235-Vivo-T3_Ultra)	<img alt="forks" src="https://img.shields.io/github/forks/MaheshSharan/CVE-2026-99235-Vivo-T3_Ultra">	<img alt="stars" src="https://img.shields.io/github/stars/MaheshSharan/CVE-2026-99235-Vivo-T3_Ultra">
+- [xiaohainb666/railgun-app](https://github.com/xiaohainb666/railgun-app)	<img alt="forks" src="https://img.shields.io/github/forks/xiaohainb666/railgun-app">	<img alt="stars" src="https://img.shields.io/github/stars/xiaohainb666/railgun-app">
+- [Yukaneko520/RootMyZ9Turbo](https://github.com/Yukaneko520/RootMyZ9Turbo)	<img alt="forks" src="https://img.shields.io/github/forks/Yukaneko520/RootMyZ9Turbo">	<img alt="stars" src="https://img.shields.io/github/stars/Yukaneko520/RootMyZ9Turbo">
 
 ---
 ## CVE-2026-99233 ()
@@ -3530,7 +3532,7 @@
 ---
 ## CVE-2026-72585 ()
 > 
-- [Nel-droid/CVE-2026-72585-PoC](https://github.com/Nel-droid/CVE-2026-72585-PoC)	<img alt="forks" src="https://img.shields.io/github/forks/Nel-droid/CVE-2026-72585-PoC">	<img alt="stars" src="https://img.shields.io/github/stars/Nel-droid/CVE-2026-72585-PoC">
+- [cipheryx/CVE-2026-72585-PoC](https://github.com/cipheryx/CVE-2026-72585-PoC)	<img alt="forks" src="https://img.shields.io/github/forks/cipheryx/CVE-2026-72585-PoC">	<img alt="stars" src="https://img.shields.io/github/stars/cipheryx/CVE-2026-72585-PoC">
 
 ---
 ## CVE-2026-72550 ()
@@ -8280,6 +8282,16 @@
 - [saberafk/CarRoot-IMX8QM](https://github.com/saberafk/CarRoot-IMX8QM)	<img alt="forks" src="https://img.shields.io/github/forks/saberafk/CarRoot-IMX8QM">	<img alt="stars" src="https://img.shields.io/github/stars/saberafk/CarRoot-IMX8QM">
 - [threegod3/ALN-AL00-43499](https://github.com/threegod3/ALN-AL00-43499)	<img alt="forks" src="https://img.shields.io/github/forks/threegod3/ALN-AL00-43499">	<img alt="stars" src="https://img.shields.io/github/stars/threegod3/ALN-AL00-43499">
 - [caodaxian007/zybaibangos-ghostlock](https://github.com/caodaxian007/zybaibangos-ghostlock)	<img alt="forks" src="https://img.shields.io/github/forks/caodaxian007/zybaibangos-ghostlock">	<img alt="stars" src="https://img.shields.io/github/stars/caodaxian007/zybaibangos-ghostlock">
+- [zz1231me/ghostlock-a54x-CVE-2026-43499](https://github.com/zz1231me/ghostlock-a54x-CVE-2026-43499)	<img alt="forks" src="https://img.shields.io/github/forks/zz1231me/ghostlock-a54x-CVE-2026-43499">	<img alt="stars" src="https://img.shields.io/github/stars/zz1231me/ghostlock-a54x-CVE-2026-43499">
+- [cat-huahua/honor30pro-dehuawei](https://github.com/cat-huahua/honor30pro-dehuawei)	<img alt="forks" src="https://img.shields.io/github/forks/cat-huahua/honor30pro-dehuawei">	<img alt="stars" src="https://img.shields.io/github/stars/cat-huahua/honor30pro-dehuawei">
+- [ssaasec-eng/GhostLock-PD1950](https://github.com/ssaasec-eng/GhostLock-PD1950)	<img alt="forks" src="https://img.shields.io/github/forks/ssaasec-eng/GhostLock-PD1950">	<img alt="stars" src="https://img.shields.io/github/stars/ssaasec-eng/GhostLock-PD1950">
+- [ddrfj5696/mi10-jailbreak-umi](https://github.com/ddrfj5696/mi10-jailbreak-umi)	<img alt="forks" src="https://img.shields.io/github/forks/ddrfj5696/mi10-jailbreak-umi">	<img alt="stars" src="https://img.shields.io/github/stars/ddrfj5696/mi10-jailbreak-umi">
+- [466pdx/JEF-Nova7-Exploit](https://github.com/466pdx/JEF-Nova7-Exploit)	<img alt="forks" src="https://img.shields.io/github/forks/466pdx/JEF-Nova7-Exploit">	<img alt="stars" src="https://img.shields.io/github/stars/466pdx/JEF-Nova7-Exploit">
+- [Jamlee/oppo_r17pro_su](https://github.com/Jamlee/oppo_r17pro_su)	<img alt="forks" src="https://img.shields.io/github/forks/Jamlee/oppo_r17pro_su">	<img alt="stars" src="https://img.shields.io/github/stars/Jamlee/oppo_r17pro_su">
+- [KippCodes/s10-ghostlock](https://github.com/KippCodes/s10-ghostlock)	<img alt="forks" src="https://img.shields.io/github/forks/KippCodes/s10-ghostlock">	<img alt="stars" src="https://img.shields.io/github/stars/KippCodes/s10-ghostlock">
+- [Hakuin123/GhostLock-XYAO](https://github.com/Hakuin123/GhostLock-XYAO)	<img alt="forks" src="https://img.shields.io/github/forks/Hakuin123/GhostLock-XYAO">	<img alt="stars" src="https://img.shields.io/github/stars/Hakuin123/GhostLock-XYAO">
+- [viperulez/tcl-32s5k-root](https://github.com/viperulez/tcl-32s5k-root)	<img alt="forks" src="https://img.shields.io/github/forks/viperulez/tcl-32s5k-root">	<img alt="stars" src="https://img.shields.io/github/stars/viperulez/tcl-32s5k-root">
+- [wudi-try/rne-al00-ghostlock-root](https://github.com/wudi-try/rne-al00-ghostlock-root)	<img alt="forks" src="https://img.shields.io/github/forks/wudi-try/rne-al00-ghostlock-root">	<img alt="stars" src="https://img.shields.io/github/stars/wudi-try/rne-al00-ghostlock-root">
 
 ---
 ## CVE-2026-43494 ()
@@ -15133,6 +15145,11 @@
 ## CVE-2026-15964 ()
 > 
 - [Instructor-Admin/CVE-2026-15964-PoC](https://github.com/Instructor-Admin/CVE-2026-15964-PoC)	<img alt="forks" src="https://img.shields.io/github/forks/Instructor-Admin/CVE-2026-15964-PoC">	<img alt="stars" src="https://img.shields.io/github/stars/Instructor-Admin/CVE-2026-15964-PoC">
+
+---
+## CVE-2026-159580 ()
+> 
+- [googlesky/CVE-2026-159580](https://github.com/googlesky/CVE-2026-159580)	<img alt="forks" src="https://img.shields.io/github/forks/googlesky/CVE-2026-159580">	<img alt="stars" src="https://img.shields.io/github/stars/googlesky/CVE-2026-159580">
 
 ---
 ## CVE-2026-159417 ()
