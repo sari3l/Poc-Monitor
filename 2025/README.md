@@ -8899,6 +8899,7 @@
 ## CVE-2025-29891 ()
 > 
 - [Crystallen1/CVE-2025-29891-demo](https://github.com/Crystallen1/CVE-2025-29891-demo)	<img alt="forks" src="https://img.shields.io/github/forks/Crystallen1/CVE-2025-29891-demo">	<img alt="stars" src="https://img.shields.io/github/stars/Crystallen1/CVE-2025-29891-demo">
+- [DilshanAberathna/offsec-CVE-2025-29891](https://github.com/DilshanAberathna/offsec-CVE-2025-29891)	<img alt="forks" src="https://img.shields.io/github/forks/DilshanAberathna/offsec-CVE-2025-29891">	<img alt="stars" src="https://img.shields.io/github/stars/DilshanAberathna/offsec-CVE-2025-29891">
 
 ---
 ## CVE-2025-29824 ()
