@@ -8540,6 +8540,7 @@ An SQL injection vulnerability exists in the BIG-IP Next Central Manager API (UR
 - [K52-ai/CVE-2024-25600](https://github.com/K52-ai/CVE-2024-25600)	<img alt="forks" src="https://img.shields.io/github/forks/K52-ai/CVE-2024-25600">	<img alt="stars" src="https://img.shields.io/github/stars/K52-ai/CVE-2024-25600">
 - [eunbyulaakash/CVE-2024-25600-FOR-PYTHON-3.8-AND-ABOVE](https://github.com/eunbyulaakash/CVE-2024-25600-FOR-PYTHON-3.8-AND-ABOVE)	<img alt="forks" src="https://img.shields.io/github/forks/eunbyulaakash/CVE-2024-25600-FOR-PYTHON-3.8-AND-ABOVE">	<img alt="stars" src="https://img.shields.io/github/stars/eunbyulaakash/CVE-2024-25600-FOR-PYTHON-3.8-AND-ABOVE">
 - [zxc2009/TryHack3M-Bricks-Heist](https://github.com/zxc2009/TryHack3M-Bricks-Heist)	<img alt="forks" src="https://img.shields.io/github/forks/zxc2009/TryHack3M-Bricks-Heist">	<img alt="stars" src="https://img.shields.io/github/stars/zxc2009/TryHack3M-Bricks-Heist">
+- [hunt0x110/php2SFScan](https://github.com/hunt0x110/php2SFScan)	<img alt="forks" src="https://img.shields.io/github/forks/hunt0x110/php2SFScan">	<img alt="stars" src="https://img.shields.io/github/stars/hunt0x110/php2SFScan">
 
 ---
 ## CVE-2024-25503 (2024-04-04T08:15:00)
