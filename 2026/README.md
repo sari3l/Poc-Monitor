@@ -1128,6 +1128,11 @@
 - [ChPratik/NGINX_2026_CVE_Bundle_CTI_Report](https://github.com/ChPratik/NGINX_2026_CVE_Bundle_CTI_Report)	<img alt="forks" src="https://img.shields.io/github/forks/ChPratik/NGINX_2026_CVE_Bundle_CTI_Report">	<img alt="stars" src="https://img.shields.io/github/stars/ChPratik/NGINX_2026_CVE_Bundle_CTI_Report">
 
 ---
+## CVE-2026-92543 ()
+> 
+- [joomo-enterprises/docker-engine-cve-2026-92543](https://github.com/joomo-enterprises/docker-engine-cve-2026-92543)	<img alt="forks" src="https://img.shields.io/github/forks/joomo-enterprises/docker-engine-cve-2026-92543">	<img alt="stars" src="https://img.shields.io/github/stars/joomo-enterprises/docker-engine-cve-2026-92543">
+
+---
 ## CVE-2026-9254 ()
 > 
 - [Slagzz/CVE-2026-9254](https://github.com/Slagzz/CVE-2026-9254)	<img alt="forks" src="https://img.shields.io/github/forks/Slagzz/CVE-2026-9254">	<img alt="stars" src="https://img.shields.io/github/stars/Slagzz/CVE-2026-9254">
@@ -15182,6 +15187,7 @@
 - [nhh/anacron-backdoor-research](https://github.com/nhh/anacron-backdoor-research)	<img alt="forks" src="https://img.shields.io/github/forks/nhh/anacron-backdoor-research">	<img alt="stars" src="https://img.shields.io/github/stars/nhh/anacron-backdoor-research">
 - [williamdocarmo/lab-porta-na-mensagem](https://github.com/williamdocarmo/lab-porta-na-mensagem)	<img alt="forks" src="https://img.shields.io/github/forks/williamdocarmo/lab-porta-na-mensagem">	<img alt="stars" src="https://img.shields.io/github/stars/williamdocarmo/lab-porta-na-mensagem">
 - [ul0gic/anacron-check](https://github.com/ul0gic/anacron-check)	<img alt="forks" src="https://img.shields.io/github/forks/ul0gic/anacron-check">	<img alt="stars" src="https://img.shields.io/github/stars/ul0gic/anacron-check">
+- [joomo-enterprises/anacron-cve-2026-159651](https://github.com/joomo-enterprises/anacron-cve-2026-159651)	<img alt="forks" src="https://img.shields.io/github/forks/joomo-enterprises/anacron-cve-2026-159651">	<img alt="stars" src="https://img.shields.io/github/stars/joomo-enterprises/anacron-cve-2026-159651">
 
 ---
 ## CVE-2026-159640 ()
@@ -16025,6 +16031,7 @@
 - [acheong08/CVE-2026-145459](https://github.com/acheong08/CVE-2026-145459)	<img alt="forks" src="https://img.shields.io/github/forks/acheong08/CVE-2026-145459">	<img alt="stars" src="https://img.shields.io/github/stars/acheong08/CVE-2026-145459">
 - [iCrazeiOS/MobileBackupFix](https://github.com/iCrazeiOS/MobileBackupFix)	<img alt="forks" src="https://img.shields.io/github/forks/iCrazeiOS/MobileBackupFix">	<img alt="stars" src="https://img.shields.io/github/stars/iCrazeiOS/MobileBackupFix">
 - [tc4dy/CVE-2026-145459-MobileBackup-Toolkit](https://github.com/tc4dy/CVE-2026-145459-MobileBackup-Toolkit)	<img alt="forks" src="https://img.shields.io/github/forks/tc4dy/CVE-2026-145459-MobileBackup-Toolkit">	<img alt="stars" src="https://img.shields.io/github/stars/tc4dy/CVE-2026-145459-MobileBackup-Toolkit">
+- [joomo-enterprises/ios-cve-2026-145459](https://github.com/joomo-enterprises/ios-cve-2026-145459)	<img alt="forks" src="https://img.shields.io/github/forks/joomo-enterprises/ios-cve-2026-145459">	<img alt="stars" src="https://img.shields.io/github/stars/joomo-enterprises/ios-cve-2026-145459">
 
 ---
 ## CVE-2026-145441 ()
@@ -16463,6 +16470,7 @@
 - [owencherry/NemesIIS-Shield](https://github.com/owencherry/NemesIIS-Shield)	<img alt="forks" src="https://img.shields.io/github/forks/owencherry/NemesIIS-Shield">	<img alt="stars" src="https://img.shields.io/github/stars/owencherry/NemesIIS-Shield">
 - [MythicCaretakerTally/xkxmgu](https://github.com/MythicCaretakerTally/xkxmgu)	<img alt="forks" src="https://img.shields.io/github/forks/MythicCaretakerTally/xkxmgu">	<img alt="stars" src="https://img.shields.io/github/stars/MythicCaretakerTally/xkxmgu">
 - [offseq/nemesiis-check](https://github.com/offseq/nemesiis-check)	<img alt="forks" src="https://img.shields.io/github/forks/offseq/nemesiis-check">	<img alt="stars" src="https://img.shields.io/github/stars/offseq/nemesiis-check">
+- [Keller-EC/CVE-2026-142748](https://github.com/Keller-EC/CVE-2026-142748)	<img alt="forks" src="https://img.shields.io/github/forks/Keller-EC/CVE-2026-142748">	<img alt="stars" src="https://img.shields.io/github/stars/Keller-EC/CVE-2026-142748">
 
 ---
 ## CVE-2026-142700 ()
