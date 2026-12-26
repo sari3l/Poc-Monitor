@@ -11,6 +11,11 @@
 - [Vbedtt54e5/interesting-release-of-CVE-2022-63432](https://github.com/Vbedtt54e5/interesting-release-of-CVE-2022-63432)	<img alt="forks" src="https://img.shields.io/github/forks/Vbedtt54e5/interesting-release-of-CVE-2022-63432">	<img alt="stars" src="https://img.shields.io/github/stars/Vbedtt54e5/interesting-release-of-CVE-2022-63432">
 
 ---
+## CVE-2022-51037 ()
+> 
+- [zebbernCVE/CVE-2022-51037](https://github.com/zebbernCVE/CVE-2022-51037)	<img alt="forks" src="https://img.shields.io/github/forks/zebbernCVE/CVE-2022-51037">	<img alt="stars" src="https://img.shields.io/github/stars/zebbernCVE/CVE-2022-51037">
+
+---
 ## CVE-2022-50691 ()
 > 
 - [b1gchoi/CVE-2022-50691](https://github.com/b1gchoi/CVE-2022-50691)	<img alt="forks" src="https://img.shields.io/github/forks/b1gchoi/CVE-2022-50691">	<img alt="stars" src="https://img.shields.io/github/stars/b1gchoi/CVE-2022-50691">

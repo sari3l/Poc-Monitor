@@ -400,6 +400,11 @@ to load arbitrary JavaScript code.
 - [NHPT/CVE-2023-54436](https://github.com/NHPT/CVE-2023-54436)	<img alt="forks" src="https://img.shields.io/github/forks/NHPT/CVE-2023-54436">	<img alt="stars" src="https://img.shields.io/github/stars/NHPT/CVE-2023-54436">
 
 ---
+## CVE-2023-54429 ()
+> 
+- [zebbernCVE/CVE-2023-54429](https://github.com/zebbernCVE/CVE-2023-54429)	<img alt="forks" src="https://img.shields.io/github/forks/zebbernCVE/CVE-2023-54429">	<img alt="stars" src="https://img.shields.io/github/stars/zebbernCVE/CVE-2023-54429">
+
+---
 ## CVE-2023-54391 ()
 > 
 - [alexandrov666/CVE-2023-54391-RCE](https://github.com/alexandrov666/CVE-2023-54391-RCE)	<img alt="forks" src="https://img.shields.io/github/forks/alexandrov666/CVE-2023-54391-RCE">	<img alt="stars" src="https://img.shields.io/github/stars/alexandrov666/CVE-2023-54391-RCE">
