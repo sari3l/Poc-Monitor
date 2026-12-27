@@ -5409,6 +5409,7 @@
 - [ossf-cve-benchmark/CVE-2020-11022](https://github.com/ossf-cve-benchmark/CVE-2020-11022)	<img alt="forks" src="https://img.shields.io/github/forks/ossf-cve-benchmark/CVE-2020-11022">	<img alt="stars" src="https://img.shields.io/github/stars/ossf-cve-benchmark/CVE-2020-11022">
 - [ibnurusdianto/CVE-2020-11022](https://github.com/ibnurusdianto/CVE-2020-11022)	<img alt="forks" src="https://img.shields.io/github/forks/ibnurusdianto/CVE-2020-11022">	<img alt="stars" src="https://img.shields.io/github/stars/ibnurusdianto/CVE-2020-11022">
 - [okni2k/HW-Pyton-10](https://github.com/okni2k/HW-Pyton-10)	<img alt="forks" src="https://img.shields.io/github/forks/okni2k/HW-Pyton-10">	<img alt="stars" src="https://img.shields.io/github/stars/okni2k/HW-Pyton-10">
+- [DilaraIleri/jquery-xss-cve-2020-11022](https://github.com/DilaraIleri/jquery-xss-cve-2020-11022)	<img alt="forks" src="https://img.shields.io/github/forks/DilaraIleri/jquery-xss-cve-2020-11022">	<img alt="stars" src="https://img.shields.io/github/stars/DilaraIleri/jquery-xss-cve-2020-11022">
 
 ---
 ## CVE-2020-11021 ()
