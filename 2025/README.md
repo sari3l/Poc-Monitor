@@ -4671,6 +4671,7 @@
 - [cloud-on-demand/React2Shell](https://github.com/cloud-on-demand/React2Shell)	<img alt="forks" src="https://img.shields.io/github/forks/cloud-on-demand/React2Shell">	<img alt="stars" src="https://img.shields.io/github/stars/cloud-on-demand/React2Shell">
 - [sg-evals/react--v19.2.1](https://github.com/sg-evals/react--v19.2.1)	<img alt="forks" src="https://img.shields.io/github/forks/sg-evals/react--v19.2.1">	<img alt="stars" src="https://img.shields.io/github/stars/sg-evals/react--v19.2.1">
 - [mhdnihan/THM-REACT2SHELL-CVE-2025-55182](https://github.com/mhdnihan/THM-REACT2SHELL-CVE-2025-55182)	<img alt="forks" src="https://img.shields.io/github/forks/mhdnihan/THM-REACT2SHELL-CVE-2025-55182">	<img alt="stars" src="https://img.shields.io/github/stars/mhdnihan/THM-REACT2SHELL-CVE-2025-55182">
+- [chadzaid/CVE-2025-55182-PoC](https://github.com/chadzaid/CVE-2025-55182-PoC)	<img alt="forks" src="https://img.shields.io/github/forks/chadzaid/CVE-2025-55182-PoC">	<img alt="stars" src="https://img.shields.io/github/stars/chadzaid/CVE-2025-55182-PoC">
 
 ---
 ## CVE-2025-55130 ()
