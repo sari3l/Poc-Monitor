@@ -15163,6 +15163,11 @@
 - [HELLBOY3110/cve-2026-16219-croogo-lab](https://github.com/HELLBOY3110/cve-2026-16219-croogo-lab)	<img alt="forks" src="https://img.shields.io/github/forks/HELLBOY3110/cve-2026-16219-croogo-lab">	<img alt="stars" src="https://img.shields.io/github/stars/HELLBOY3110/cve-2026-16219-croogo-lab">
 
 ---
+## CVE-2026-160415 ()
+> 
+- [googlesky/CVE-2026-160415](https://github.com/googlesky/CVE-2026-160415)	<img alt="forks" src="https://img.shields.io/github/forks/googlesky/CVE-2026-160415">	<img alt="stars" src="https://img.shields.io/github/stars/googlesky/CVE-2026-160415">
+
+---
 ## CVE-2026-160212 ()
 > 
 - [superslop/CVE-2026-160212](https://github.com/superslop/CVE-2026-160212)	<img alt="forks" src="https://img.shields.io/github/forks/superslop/CVE-2026-160212">	<img alt="stars" src="https://img.shields.io/github/stars/superslop/CVE-2026-160212">
@@ -17603,6 +17608,11 @@
 - [SHAHID-XT/CVE-2026-132745-Vtiger-CRM-Blind-SQLi](https://github.com/SHAHID-XT/CVE-2026-132745-Vtiger-CRM-Blind-SQLi)	<img alt="forks" src="https://img.shields.io/github/forks/SHAHID-XT/CVE-2026-132745-Vtiger-CRM-Blind-SQLi">	<img alt="stars" src="https://img.shields.io/github/stars/SHAHID-XT/CVE-2026-132745-Vtiger-CRM-Blind-SQLi">
 
 ---
+## CVE-2026-132566 ()
+> 
+- [Dannners/CVE-2026-132566_POC](https://github.com/Dannners/CVE-2026-132566_POC)	<img alt="forks" src="https://img.shields.io/github/forks/Dannners/CVE-2026-132566_POC">	<img alt="stars" src="https://img.shields.io/github/stars/Dannners/CVE-2026-132566_POC">
+
+---
 ## CVE-2026-13249 ()
 > 
 - [murrez/CVE-2026-13249](https://github.com/murrez/CVE-2026-13249)	<img alt="forks" src="https://img.shields.io/github/forks/murrez/CVE-2026-13249">	<img alt="stars" src="https://img.shields.io/github/stars/murrez/CVE-2026-13249">
@@ -18547,6 +18557,11 @@
 ## CVE-2026-12432 ()
 > 
 - [Polosss/By-Poloss..-..CVE-2026-12432-PoC](https://github.com/Polosss/By-Poloss..-..CVE-2026-12432-PoC)	<img alt="forks" src="https://img.shields.io/github/forks/Polosss/By-Poloss..-..CVE-2026-12432-PoC">	<img alt="stars" src="https://img.shields.io/github/stars/Polosss/By-Poloss..-..CVE-2026-12432-PoC">
+
+---
+## CVE-2026-124237 ()
+> 
+- [Dannners/CVE-2026-124237_POC](https://github.com/Dannners/CVE-2026-124237_POC)	<img alt="forks" src="https://img.shields.io/github/forks/Dannners/CVE-2026-124237_POC">	<img alt="stars" src="https://img.shields.io/github/stars/Dannners/CVE-2026-124237_POC">
 
 ---
 ## CVE-2026-124194 ()

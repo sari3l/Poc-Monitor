@@ -94,6 +94,9 @@
 - [K0n9-log/CVE-2023-6931](https://github.com/K0n9-log/CVE-2023-6931)	<img alt="forks" src="https://img.shields.io/github/forks/K0n9-log/CVE-2023-6931">	<img alt="stars" src="https://img.shields.io/github/stars/K0n9-log/CVE-2023-6931">
 - [Yutori-Natsu/cve-2023-6931-pipa](https://github.com/Yutori-Natsu/cve-2023-6931-pipa)	<img alt="forks" src="https://img.shields.io/github/forks/Yutori-Natsu/cve-2023-6931-pipa">	<img alt="stars" src="https://img.shields.io/github/stars/Yutori-Natsu/cve-2023-6931-pipa">
 - [koast18/cve-2023-6931-hitv205n](https://github.com/koast18/cve-2023-6931-hitv205n)	<img alt="forks" src="https://img.shields.io/github/forks/koast18/cve-2023-6931-hitv205n">	<img alt="stars" src="https://img.shields.io/github/stars/koast18/cve-2023-6931-hitv205n">
+- [R0rt1z2/CVE-2023-6931](https://github.com/R0rt1z2/CVE-2023-6931)	<img alt="forks" src="https://img.shields.io/github/forks/R0rt1z2/CVE-2023-6931">	<img alt="stars" src="https://img.shields.io/github/stars/R0rt1z2/CVE-2023-6931">
+- [salvere002/sony-tv-root](https://github.com/salvere002/sony-tv-root)	<img alt="forks" src="https://img.shields.io/github/forks/salvere002/sony-tv-root">	<img alt="stars" src="https://img.shields.io/github/stars/salvere002/sony-tv-root">
+- [loki5512344ss/unlock_docs](https://github.com/loki5512344ss/unlock_docs)	<img alt="forks" src="https://img.shields.io/github/forks/loki5512344ss/unlock_docs">	<img alt="stars" src="https://img.shields.io/github/stars/loki5512344ss/unlock_docs">
 
 ---
 ## CVE-2023-6895 (2023-12-17T08:15:00)
