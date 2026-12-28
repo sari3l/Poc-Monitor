@@ -9309,6 +9309,7 @@
 - [0xv01d/CVE-2026-39987](https://github.com/0xv01d/CVE-2026-39987)	<img alt="forks" src="https://img.shields.io/github/forks/0xv01d/CVE-2026-39987">	<img alt="stars" src="https://img.shields.io/github/stars/0xv01d/CVE-2026-39987">
 - [Arnau029/CVE-2026-39987-PoC](https://github.com/Arnau029/CVE-2026-39987-PoC)	<img alt="forks" src="https://img.shields.io/github/forks/Arnau029/CVE-2026-39987-PoC">	<img alt="stars" src="https://img.shields.io/github/stars/Arnau029/CVE-2026-39987-PoC">
 - [TheAslanDev/CVE-2026-39987-marimo-Pre-Auth-RCE](https://github.com/TheAslanDev/CVE-2026-39987-marimo-Pre-Auth-RCE)	<img alt="forks" src="https://img.shields.io/github/forks/TheAslanDev/CVE-2026-39987-marimo-Pre-Auth-RCE">	<img alt="stars" src="https://img.shields.io/github/stars/TheAslanDev/CVE-2026-39987-marimo-Pre-Auth-RCE">
+- [RockKingdom/Marimo-CVE-2026-39987](https://github.com/RockKingdom/Marimo-CVE-2026-39987)	<img alt="forks" src="https://img.shields.io/github/forks/RockKingdom/Marimo-CVE-2026-39987">	<img alt="stars" src="https://img.shields.io/github/stars/RockKingdom/Marimo-CVE-2026-39987">
 
 ---
 ## CVE-2026-39983 ()
@@ -15162,6 +15163,11 @@
 ## CVE-2026-16219 ()
 > 
 - [HELLBOY3110/cve-2026-16219-croogo-lab](https://github.com/HELLBOY3110/cve-2026-16219-croogo-lab)	<img alt="forks" src="https://img.shields.io/github/forks/HELLBOY3110/cve-2026-16219-croogo-lab">	<img alt="stars" src="https://img.shields.io/github/stars/HELLBOY3110/cve-2026-16219-croogo-lab">
+
+---
+## CVE-2026-160591 ()
+> 
+- [superslop/CVE-2026-160591](https://github.com/superslop/CVE-2026-160591)	<img alt="forks" src="https://img.shields.io/github/forks/superslop/CVE-2026-160591">	<img alt="stars" src="https://img.shields.io/github/stars/superslop/CVE-2026-160591">
 
 ---
 ## CVE-2026-160584 ()

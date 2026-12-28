@@ -5384,6 +5384,12 @@ To prevent these attacks, users are recommended to upgrade to version 5.1.1 or a
 - [Xorriath/lg-velvet-eu-bootloader-unlock](https://github.com/Xorriath/lg-velvet-eu-bootloader-unlock)	<img alt="forks" src="https://img.shields.io/github/forks/Xorriath/lg-velvet-eu-bootloader-unlock">	<img alt="stars" src="https://img.shields.io/github/stars/Xorriath/lg-velvet-eu-bootloader-unlock">
 - [justwezzz/CVE-2023-33107-908SH](https://github.com/justwezzz/CVE-2023-33107-908SH)	<img alt="forks" src="https://img.shields.io/github/forks/justwezzz/CVE-2023-33107-908SH">	<img alt="stars" src="https://img.shields.io/github/stars/justwezzz/CVE-2023-33107-908SH">
 - [MocaRanOfficial/cve-2023-33107-4.19-research-preview](https://github.com/MocaRanOfficial/cve-2023-33107-4.19-research-preview)	<img alt="forks" src="https://img.shields.io/github/forks/MocaRanOfficial/cve-2023-33107-4.19-research-preview">	<img alt="stars" src="https://img.shields.io/github/stars/MocaRanOfficial/cve-2023-33107-4.19-research-preview">
+- [Angelkawaii2/byd-dilink3-root](https://github.com/Angelkawaii2/byd-dilink3-root)	<img alt="forks" src="https://img.shields.io/github/forks/Angelkawaii2/byd-dilink3-root">	<img alt="stars" src="https://img.shields.io/github/stars/Angelkawaii2/byd-dilink3-root">
+- [Lenoired/RootMyA52S](https://github.com/Lenoired/RootMyA52S)	<img alt="forks" src="https://img.shields.io/github/forks/Lenoired/RootMyA52S">	<img alt="stars" src="https://img.shields.io/github/stars/Lenoired/RootMyA52S">
+- [lokey0905/nokia34-cve-2023-33107](https://github.com/lokey0905/nokia34-cve-2023-33107)	<img alt="forks" src="https://img.shields.io/github/forks/lokey0905/nokia34-cve-2023-33107">	<img alt="stars" src="https://img.shields.io/github/stars/lokey0905/nokia34-cve-2023-33107">
+- [Ray9426/sog02-temp-root](https://github.com/Ray9426/sog02-temp-root)	<img alt="forks" src="https://img.shields.io/github/forks/Ray9426/sog02-temp-root">	<img alt="stars" src="https://img.shields.io/github/stars/Ray9426/sog02-temp-root">
+- [TaTrap/Pixel4XL_GPU_TempRoot](https://github.com/TaTrap/Pixel4XL_GPU_TempRoot)	<img alt="forks" src="https://img.shields.io/github/forks/TaTrap/Pixel4XL_GPU_TempRoot">	<img alt="stars" src="https://img.shields.io/github/stars/TaTrap/Pixel4XL_GPU_TempRoot">
+- [miyoubi/Fracture](https://github.com/miyoubi/Fracture)	<img alt="forks" src="https://img.shields.io/github/forks/miyoubi/Fracture">	<img alt="stars" src="https://img.shields.io/github/stars/miyoubi/Fracture">
 
 ---
 ## CVE-2023-33105 (2024-03-04T11:15:00)
