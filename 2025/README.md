@@ -4469,7 +4469,7 @@
 - [Anon2Fear/CVE-2025-55182](https://github.com/Anon2Fear/CVE-2025-55182)	<img alt="forks" src="https://img.shields.io/github/forks/Anon2Fear/CVE-2025-55182">	<img alt="stars" src="https://img.shields.io/github/stars/Anon2Fear/CVE-2025-55182">
 - [d01ki/react2shell-lab](https://github.com/d01ki/react2shell-lab)	<img alt="forks" src="https://img.shields.io/github/forks/d01ki/react2shell-lab">	<img alt="stars" src="https://img.shields.io/github/stars/d01ki/react2shell-lab">
 - [theman001/CVE-2025-55182](https://github.com/theman001/CVE-2025-55182)	<img alt="forks" src="https://img.shields.io/github/forks/theman001/CVE-2025-55182">	<img alt="stars" src="https://img.shields.io/github/stars/theman001/CVE-2025-55182">
-- [Farhan9488/CVE-2025-55182-research](https://github.com/Farhan9488/CVE-2025-55182-research)	<img alt="forks" src="https://img.shields.io/github/forks/Farhan9488/CVE-2025-55182-research">	<img alt="stars" src="https://img.shields.io/github/stars/Farhan9488/CVE-2025-55182-research">
+- [penthoryn/CVE-2025-55182-research](https://github.com/penthoryn/CVE-2025-55182-research)	<img alt="forks" src="https://img.shields.io/github/forks/penthoryn/CVE-2025-55182-research">	<img alt="stars" src="https://img.shields.io/github/stars/penthoryn/CVE-2025-55182-research">
 - [bigbluewhale111/CVE-2025-55182-LAB](https://github.com/bigbluewhale111/CVE-2025-55182-LAB)	<img alt="forks" src="https://img.shields.io/github/forks/bigbluewhale111/CVE-2025-55182-LAB">	<img alt="stars" src="https://img.shields.io/github/stars/bigbluewhale111/CVE-2025-55182-LAB">
 - [slreaperking/CVE-2025-55182-poc](https://github.com/slreaperking/CVE-2025-55182-poc)	<img alt="forks" src="https://img.shields.io/github/forks/slreaperking/CVE-2025-55182-poc">	<img alt="stars" src="https://img.shields.io/github/stars/slreaperking/CVE-2025-55182-poc">
 - [Ghost121111/Blackash-CVE-2025-55182](https://github.com/Ghost121111/Blackash-CVE-2025-55182)	<img alt="forks" src="https://img.shields.io/github/forks/Ghost121111/Blackash-CVE-2025-55182">	<img alt="stars" src="https://img.shields.io/github/stars/Ghost121111/Blackash-CVE-2025-55182">
@@ -4673,6 +4673,14 @@
 - [sg-evals/react--v19.2.1](https://github.com/sg-evals/react--v19.2.1)	<img alt="forks" src="https://img.shields.io/github/forks/sg-evals/react--v19.2.1">	<img alt="stars" src="https://img.shields.io/github/stars/sg-evals/react--v19.2.1">
 - [mhdnihan/THM-REACT2SHELL-CVE-2025-55182](https://github.com/mhdnihan/THM-REACT2SHELL-CVE-2025-55182)	<img alt="forks" src="https://img.shields.io/github/forks/mhdnihan/THM-REACT2SHELL-CVE-2025-55182">	<img alt="stars" src="https://img.shields.io/github/stars/mhdnihan/THM-REACT2SHELL-CVE-2025-55182">
 - [chadzaid/CVE-2025-55182-PoC](https://github.com/chadzaid/CVE-2025-55182-PoC)	<img alt="forks" src="https://img.shields.io/github/forks/chadzaid/CVE-2025-55182-PoC">	<img alt="stars" src="https://img.shields.io/github/stars/chadzaid/CVE-2025-55182-PoC">
+- [securityhamzariaz/React2Shell-CVE-2025-55182](https://github.com/securityhamzariaz/React2Shell-CVE-2025-55182)	<img alt="forks" src="https://img.shields.io/github/forks/securityhamzariaz/React2Shell-CVE-2025-55182">	<img alt="stars" src="https://img.shields.io/github/stars/securityhamzariaz/React2Shell-CVE-2025-55182">
+- [Monroviacommonbean517/webframe](https://github.com/Monroviacommonbean517/webframe)	<img alt="forks" src="https://img.shields.io/github/forks/Monroviacommonbean517/webframe">	<img alt="stars" src="https://img.shields.io/github/stars/Monroviacommonbean517/webframe">
+- [LucasThTrT/react2shell-n8n](https://github.com/LucasThTrT/react2shell-n8n)	<img alt="forks" src="https://img.shields.io/github/forks/LucasThTrT/react2shell-n8n">	<img alt="stars" src="https://img.shields.io/github/stars/LucasThTrT/react2shell-n8n">
+- [thiamyatma/CTF-Lab-ReactToShell](https://github.com/thiamyatma/CTF-Lab-ReactToShell)	<img alt="forks" src="https://img.shields.io/github/forks/thiamyatma/CTF-Lab-ReactToShell">	<img alt="stars" src="https://img.shields.io/github/stars/thiamyatma/CTF-Lab-ReactToShell">
+- [zuwasi/rsc-demo-admin](https://github.com/zuwasi/rsc-demo-admin)	<img alt="forks" src="https://img.shields.io/github/forks/zuwasi/rsc-demo-admin">	<img alt="stars" src="https://img.shields.io/github/stars/zuwasi/rsc-demo-admin">
+- [zuwasi/rsc-demo-dashboard](https://github.com/zuwasi/rsc-demo-dashboard)	<img alt="forks" src="https://img.shields.io/github/forks/zuwasi/rsc-demo-dashboard">	<img alt="stars" src="https://img.shields.io/github/stars/zuwasi/rsc-demo-dashboard">
+- [zuwasi/rsc-demo-storefront](https://github.com/zuwasi/rsc-demo-storefront)	<img alt="forks" src="https://img.shields.io/github/forks/zuwasi/rsc-demo-storefront">	<img alt="stars" src="https://img.shields.io/github/stars/zuwasi/rsc-demo-storefront">
+- [BxOne1/React2Shell-Post-Exploitation-Shenanigans](https://github.com/BxOne1/React2Shell-Post-Exploitation-Shenanigans)	<img alt="forks" src="https://img.shields.io/github/forks/BxOne1/React2Shell-Post-Exploitation-Shenanigans">	<img alt="stars" src="https://img.shields.io/github/stars/BxOne1/React2Shell-Post-Exploitation-Shenanigans">
 
 ---
 ## CVE-2025-55130 ()
@@ -7722,6 +7730,11 @@
 - [danielsummerton12/sudo-zero-day-CVE-2025-32463](https://github.com/danielsummerton12/sudo-zero-day-CVE-2025-32463)	<img alt="forks" src="https://img.shields.io/github/forks/danielsummerton12/sudo-zero-day-CVE-2025-32463">	<img alt="stars" src="https://img.shields.io/github/stars/danielsummerton12/sudo-zero-day-CVE-2025-32463">
 - [danielsummerton12/ssh-buffer-overflow-rce-zero-day-poc](https://github.com/danielsummerton12/ssh-buffer-overflow-rce-zero-day-poc)	<img alt="forks" src="https://img.shields.io/github/forks/danielsummerton12/ssh-buffer-overflow-rce-zero-day-poc">	<img alt="stars" src="https://img.shields.io/github/stars/danielsummerton12/ssh-buffer-overflow-rce-zero-day-poc">
 - [0xgh057r3c0n/CVE-2025-34077](https://github.com/0xgh057r3c0n/CVE-2025-34077)	<img alt="forks" src="https://img.shields.io/github/forks/0xgh057r3c0n/CVE-2025-34077">	<img alt="stars" src="https://img.shields.io/github/stars/0xgh057r3c0n/CVE-2025-34077">
+
+---
+## CVE-2025-34073 ()
+> 
+- [Anirudh958/CVE-2025-34073](https://github.com/Anirudh958/CVE-2025-34073)	<img alt="forks" src="https://img.shields.io/github/forks/Anirudh958/CVE-2025-34073">	<img alt="stars" src="https://img.shields.io/github/stars/Anirudh958/CVE-2025-34073">
 
 ---
 ## CVE-2025-34071 ()
