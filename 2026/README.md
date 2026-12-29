@@ -15210,6 +15210,26 @@
 - [googlesky/CVE-2026-161211](https://github.com/googlesky/CVE-2026-161211)	<img alt="forks" src="https://img.shields.io/github/forks/googlesky/CVE-2026-161211">	<img alt="stars" src="https://img.shields.io/github/stars/googlesky/CVE-2026-161211">
 
 ---
+## CVE-2026-160846 ()
+> 
+- [jennofrie/CVE-2026-160846](https://github.com/jennofrie/CVE-2026-160846)	<img alt="forks" src="https://img.shields.io/github/forks/jennofrie/CVE-2026-160846">	<img alt="stars" src="https://img.shields.io/github/stars/jennofrie/CVE-2026-160846">
+
+---
+## CVE-2026-160845 ()
+> 
+- [jennofrie/CVE-2026-160845](https://github.com/jennofrie/CVE-2026-160845)	<img alt="forks" src="https://img.shields.io/github/forks/jennofrie/CVE-2026-160845">	<img alt="stars" src="https://img.shields.io/github/stars/jennofrie/CVE-2026-160845">
+
+---
+## CVE-2026-160839 ()
+> 
+- [jennofrie/CVE-2026-160839](https://github.com/jennofrie/CVE-2026-160839)	<img alt="forks" src="https://img.shields.io/github/forks/jennofrie/CVE-2026-160839">	<img alt="stars" src="https://img.shields.io/github/stars/jennofrie/CVE-2026-160839">
+
+---
+## CVE-2026-160838 ()
+> 
+- [jennofrie/CVE-2026-160838](https://github.com/jennofrie/CVE-2026-160838)	<img alt="forks" src="https://img.shields.io/github/forks/jennofrie/CVE-2026-160838">	<img alt="stars" src="https://img.shields.io/github/stars/jennofrie/CVE-2026-160838">
+
+---
 ## CVE-2026-160695 ()
 > 
 - [superslop/CVE-2026-160695](https://github.com/superslop/CVE-2026-160695)	<img alt="forks" src="https://img.shields.io/github/forks/superslop/CVE-2026-160695">	<img alt="stars" src="https://img.shields.io/github/stars/superslop/CVE-2026-160695">
@@ -15269,6 +15289,71 @@
 - [googlesky/CVE-2026-160567](https://github.com/googlesky/CVE-2026-160567)	<img alt="forks" src="https://img.shields.io/github/forks/googlesky/CVE-2026-160567">	<img alt="stars" src="https://img.shields.io/github/stars/googlesky/CVE-2026-160567">
 
 ---
+## CVE-2026-160561 ()
+> 
+- [jennofrie/CVE-2026-160561](https://github.com/jennofrie/CVE-2026-160561)	<img alt="forks" src="https://img.shields.io/github/forks/jennofrie/CVE-2026-160561">	<img alt="stars" src="https://img.shields.io/github/stars/jennofrie/CVE-2026-160561">
+
+---
+## CVE-2026-160560 ()
+> 
+- [jennofrie/CVE-2026-160560](https://github.com/jennofrie/CVE-2026-160560)	<img alt="forks" src="https://img.shields.io/github/forks/jennofrie/CVE-2026-160560">	<img alt="stars" src="https://img.shields.io/github/stars/jennofrie/CVE-2026-160560">
+
+---
+## CVE-2026-160559 ()
+> 
+- [jennofrie/CVE-2026-160559](https://github.com/jennofrie/CVE-2026-160559)	<img alt="forks" src="https://img.shields.io/github/forks/jennofrie/CVE-2026-160559">	<img alt="stars" src="https://img.shields.io/github/stars/jennofrie/CVE-2026-160559">
+
+---
+## CVE-2026-160558 ()
+> 
+- [jennofrie/CVE-2026-160558](https://github.com/jennofrie/CVE-2026-160558)	<img alt="forks" src="https://img.shields.io/github/forks/jennofrie/CVE-2026-160558">	<img alt="stars" src="https://img.shields.io/github/stars/jennofrie/CVE-2026-160558">
+
+---
+## CVE-2026-160557 ()
+> 
+- [jennofrie/CVE-2026-160557](https://github.com/jennofrie/CVE-2026-160557)	<img alt="forks" src="https://img.shields.io/github/forks/jennofrie/CVE-2026-160557">	<img alt="stars" src="https://img.shields.io/github/stars/jennofrie/CVE-2026-160557">
+
+---
+## CVE-2026-160556 ()
+> 
+- [jennofrie/CVE-2026-160556](https://github.com/jennofrie/CVE-2026-160556)	<img alt="forks" src="https://img.shields.io/github/forks/jennofrie/CVE-2026-160556">	<img alt="stars" src="https://img.shields.io/github/stars/jennofrie/CVE-2026-160556">
+
+---
+## CVE-2026-160555 ()
+> 
+- [jennofrie/CVE-2026-160555](https://github.com/jennofrie/CVE-2026-160555)	<img alt="forks" src="https://img.shields.io/github/forks/jennofrie/CVE-2026-160555">	<img alt="stars" src="https://img.shields.io/github/stars/jennofrie/CVE-2026-160555">
+
+---
+## CVE-2026-160554 ()
+> 
+- [jennofrie/CVE-2026-160554](https://github.com/jennofrie/CVE-2026-160554)	<img alt="forks" src="https://img.shields.io/github/forks/jennofrie/CVE-2026-160554">	<img alt="stars" src="https://img.shields.io/github/stars/jennofrie/CVE-2026-160554">
+
+---
+## CVE-2026-160553 ()
+> 
+- [jennofrie/CVE-2026-160553](https://github.com/jennofrie/CVE-2026-160553)	<img alt="forks" src="https://img.shields.io/github/forks/jennofrie/CVE-2026-160553">	<img alt="stars" src="https://img.shields.io/github/stars/jennofrie/CVE-2026-160553">
+
+---
+## CVE-2026-160552 ()
+> 
+- [jennofrie/CVE-2026-160552](https://github.com/jennofrie/CVE-2026-160552)	<img alt="forks" src="https://img.shields.io/github/forks/jennofrie/CVE-2026-160552">	<img alt="stars" src="https://img.shields.io/github/stars/jennofrie/CVE-2026-160552">
+
+---
+## CVE-2026-160551 ()
+> 
+- [jennofrie/CVE-2026-160551](https://github.com/jennofrie/CVE-2026-160551)	<img alt="forks" src="https://img.shields.io/github/forks/jennofrie/CVE-2026-160551">	<img alt="stars" src="https://img.shields.io/github/stars/jennofrie/CVE-2026-160551">
+
+---
+## CVE-2026-160446 ()
+> 
+- [jennofrie/CVE-2026-160446](https://github.com/jennofrie/CVE-2026-160446)	<img alt="forks" src="https://img.shields.io/github/forks/jennofrie/CVE-2026-160446">	<img alt="stars" src="https://img.shields.io/github/stars/jennofrie/CVE-2026-160446">
+
+---
+## CVE-2026-160445 ()
+> 
+- [jennofrie/CVE-2026-160445](https://github.com/jennofrie/CVE-2026-160445)	<img alt="forks" src="https://img.shields.io/github/forks/jennofrie/CVE-2026-160445">	<img alt="stars" src="https://img.shields.io/github/stars/jennofrie/CVE-2026-160445">
+
+---
 ## CVE-2026-160417 ()
 > 
 - [googlesky/CVE-2026-160417](https://github.com/googlesky/CVE-2026-160417)	<img alt="forks" src="https://img.shields.io/github/forks/googlesky/CVE-2026-160417">	<img alt="stars" src="https://img.shields.io/github/stars/googlesky/CVE-2026-160417">
@@ -15277,6 +15362,16 @@
 ## CVE-2026-160415 ()
 > 
 - [googlesky/CVE-2026-160415](https://github.com/googlesky/CVE-2026-160415)	<img alt="forks" src="https://img.shields.io/github/forks/googlesky/CVE-2026-160415">	<img alt="stars" src="https://img.shields.io/github/stars/googlesky/CVE-2026-160415">
+
+---
+## CVE-2026-160237 ()
+> 
+- [jennofrie/CVE-2026-160237](https://github.com/jennofrie/CVE-2026-160237)	<img alt="forks" src="https://img.shields.io/github/forks/jennofrie/CVE-2026-160237">	<img alt="stars" src="https://img.shields.io/github/stars/jennofrie/CVE-2026-160237">
+
+---
+## CVE-2026-160219 ()
+> 
+- [jennofrie/CVE-2026-160219](https://github.com/jennofrie/CVE-2026-160219)	<img alt="forks" src="https://img.shields.io/github/forks/jennofrie/CVE-2026-160219">	<img alt="stars" src="https://img.shields.io/github/stars/jennofrie/CVE-2026-160219">
 
 ---
 ## CVE-2026-160212 ()
