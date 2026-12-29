@@ -305,6 +305,7 @@
 ## CVE-2019-8601 ()
 > 
 - [ziad626/My_Exploit_CVE-2019-8601](https://github.com/ziad626/My_Exploit_CVE-2019-8601)	<img alt="forks" src="https://img.shields.io/github/forks/ziad626/My_Exploit_CVE-2019-8601">	<img alt="stars" src="https://img.shields.io/github/stars/ziad626/My_Exploit_CVE-2019-8601">
+- [BadAccess11/CVE-2019-8601](https://github.com/BadAccess11/CVE-2019-8601)	<img alt="forks" src="https://img.shields.io/github/forks/BadAccess11/CVE-2019-8601">	<img alt="stars" src="https://img.shields.io/github/stars/BadAccess11/CVE-2019-8601">
 
 ---
 ## CVE-2019-8550 (2019-12-18T18:15:00)
