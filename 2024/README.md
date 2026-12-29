@@ -6179,6 +6179,7 @@ Cloud NGFW, Panorama appliances, and Prisma Access are not impacted by this vuln
 - [P4rC3L/Global-Protect_VPN_Vuln](https://github.com/P4rC3L/Global-Protect_VPN_Vuln)	<img alt="forks" src="https://img.shields.io/github/forks/P4rC3L/Global-Protect_VPN_Vuln">	<img alt="stars" src="https://img.shields.io/github/stars/P4rC3L/Global-Protect_VPN_Vuln">
 - [razureink/cve-2024-3400-panos_rce_reproduction](https://github.com/razureink/cve-2024-3400-panos_rce_reproduction)	<img alt="forks" src="https://img.shields.io/github/forks/razureink/cve-2024-3400-panos_rce_reproduction">	<img alt="stars" src="https://img.shields.io/github/stars/razureink/cve-2024-3400-panos_rce_reproduction">
 - [Onosetalease/CVE-2024-3400-Vulnerability-Analysis](https://github.com/Onosetalease/CVE-2024-3400-Vulnerability-Analysis)	<img alt="forks" src="https://img.shields.io/github/forks/Onosetalease/CVE-2024-3400-Vulnerability-Analysis">	<img alt="stars" src="https://img.shields.io/github/stars/Onosetalease/CVE-2024-3400-Vulnerability-Analysis">
+- [FixMyFox/cve-2024-3400-quiz](https://github.com/FixMyFox/cve-2024-3400-quiz)	<img alt="forks" src="https://img.shields.io/github/forks/FixMyFox/cve-2024-3400-quiz">	<img alt="stars" src="https://img.shields.io/github/stars/FixMyFox/cve-2024-3400-quiz">
 
 ---
 ## CVE-2024-340 ()

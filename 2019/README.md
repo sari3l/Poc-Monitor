@@ -302,6 +302,11 @@
 - [Live-Hack-CVE/CVE-2019-8625](https://github.com/Live-Hack-CVE/CVE-2019-8625)	<img alt="forks" src="https://img.shields.io/github/forks/Live-Hack-CVE/CVE-2019-8625">	<img alt="stars" src="https://img.shields.io/github/stars/Live-Hack-CVE/CVE-2019-8625">
 
 ---
+## CVE-2019-8601 ()
+> 
+- [ziad626/My_Exploit_CVE-2019-8601](https://github.com/ziad626/My_Exploit_CVE-2019-8601)	<img alt="forks" src="https://img.shields.io/github/forks/ziad626/My_Exploit_CVE-2019-8601">	<img alt="stars" src="https://img.shields.io/github/stars/ziad626/My_Exploit_CVE-2019-8601">
+
+---
 ## CVE-2019-8550 (2019-12-18T18:15:00)
 > An issue existed in the pausing of FaceTime video. The issue was resolved with improved logic. This issue is fixed in iOS 12.2, macOS Mojave 10.14.4, watchOS 5.2. A user’s video may not be paused in a FaceTime call if they exit the FaceTime app while the call is ringing.
 - [Live-Hack-CVE/CVE-2019-8550](https://github.com/Live-Hack-CVE/CVE-2019-8550)	<img alt="forks" src="https://img.shields.io/github/forks/Live-Hack-CVE/CVE-2019-8550">	<img alt="stars" src="https://img.shields.io/github/stars/Live-Hack-CVE/CVE-2019-8550">
