@@ -8852,6 +8852,8 @@ We can see above that at [0] a stack-based buffer called `comment` is defined wi
 - [sviim/ClearML-CVE-2024-24590-RCE](https://github.com/sviim/ClearML-CVE-2024-24590-RCE)	<img alt="forks" src="https://img.shields.io/github/forks/sviim/ClearML-CVE-2024-24590-RCE">	<img alt="stars" src="https://img.shields.io/github/stars/sviim/ClearML-CVE-2024-24590-RCE">
 - [Bigb972003/cve-2024-24590](https://github.com/Bigb972003/cve-2024-24590)	<img alt="forks" src="https://img.shields.io/github/forks/Bigb972003/cve-2024-24590">	<img alt="stars" src="https://img.shields.io/github/stars/Bigb972003/cve-2024-24590">
 - [j3r1ch0123/CVE-2024-24590](https://github.com/j3r1ch0123/CVE-2024-24590)	<img alt="forks" src="https://img.shields.io/github/forks/j3r1ch0123/CVE-2024-24590">	<img alt="stars" src="https://img.shields.io/github/stars/j3r1ch0123/CVE-2024-24590">
+- [rippsec/CVE-2024-24590-ClearML-RCE-Exploit](https://github.com/rippsec/CVE-2024-24590-ClearML-RCE-Exploit)	<img alt="forks" src="https://img.shields.io/github/forks/rippsec/CVE-2024-24590-ClearML-RCE-Exploit">	<img alt="stars" src="https://img.shields.io/github/stars/rippsec/CVE-2024-24590-ClearML-RCE-Exploit">
+- [xffsec/CVE-2024-24590-ClearML-RCE-Exploit](https://github.com/xffsec/CVE-2024-24590-ClearML-RCE-Exploit)	<img alt="forks" src="https://img.shields.io/github/forks/xffsec/CVE-2024-24590-ClearML-RCE-Exploit">	<img alt="stars" src="https://img.shields.io/github/stars/xffsec/CVE-2024-24590-ClearML-RCE-Exploit">
 
 ---
 ## CVE-2024-24576 (2024-04-09T18:15:00)
