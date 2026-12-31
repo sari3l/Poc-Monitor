@@ -36669,7 +36669,7 @@ The ping process runs in a capability mode sandbox on all affected versions of 
 ---
 ## CVE-2022-0492 (2022-03-03T19:15:00)
 > A vulnerability was found in the Linux kernel’s cgroup_release_agent_write in the kernel/cgroup/cgroup-v1.c function. This flaw, under certain circumstances, allows the use of the cgroups v1 release_agent feature to escalate privileges and bypass the namespace isolation unexpectedly.
-- [yoeelingBin/CVE-2022-0492-Container-Escape](https://github.com/yoeelingBin/CVE-2022-0492-Container-Escape)	<img alt="forks" src="https://img.shields.io/github/forks/yoeelingBin/CVE-2022-0492-Container-Escape">	<img alt="stars" src="https://img.shields.io/github/stars/yoeelingBin/CVE-2022-0492-Container-Escape">
+- [KianaBin/CVE-2022-0492-Container-Escape](https://github.com/KianaBin/CVE-2022-0492-Container-Escape)	<img alt="forks" src="https://img.shields.io/github/forks/KianaBin/CVE-2022-0492-Container-Escape">	<img alt="stars" src="https://img.shields.io/github/stars/KianaBin/CVE-2022-0492-Container-Escape">
 - [Trinadh465/device_renesas_kernel_AOSP10_r33_CVE-2022-0492](https://github.com/Trinadh465/device_renesas_kernel_AOSP10_r33_CVE-2022-0492)	<img alt="forks" src="https://img.shields.io/github/forks/Trinadh465/device_renesas_kernel_AOSP10_r33_CVE-2022-0492">	<img alt="stars" src="https://img.shields.io/github/stars/Trinadh465/device_renesas_kernel_AOSP10_r33_CVE-2022-0492">
 - [SofianeHamlaoui/CVE-2022-0492-Checker](https://github.com/SofianeHamlaoui/CVE-2022-0492-Checker)	<img alt="forks" src="https://img.shields.io/github/forks/SofianeHamlaoui/CVE-2022-0492-Checker">	<img alt="stars" src="https://img.shields.io/github/stars/SofianeHamlaoui/CVE-2022-0492-Checker">
 - [chenaotian/CVE-2022-0492](https://github.com/chenaotian/CVE-2022-0492)	<img alt="forks" src="https://img.shields.io/github/forks/chenaotian/CVE-2022-0492">	<img alt="stars" src="https://img.shields.io/github/stars/chenaotian/CVE-2022-0492">
@@ -36679,6 +36679,8 @@ The ping process runs in a capability mode sandbox on all affected versions of 
 - [smallcat9612/CVE-2022-0492-Docker-Breakout-Checker-and-PoC](https://github.com/smallcat9612/CVE-2022-0492-Docker-Breakout-Checker-and-PoC)	<img alt="forks" src="https://img.shields.io/github/forks/smallcat9612/CVE-2022-0492-Docker-Breakout-Checker-and-PoC">	<img alt="stars" src="https://img.shields.io/github/stars/smallcat9612/CVE-2022-0492-Docker-Breakout-Checker-and-PoC">
 - [Perimora/cve_2022_0492](https://github.com/Perimora/cve_2022_0492)	<img alt="forks" src="https://img.shields.io/github/forks/Perimora/cve_2022_0492">	<img alt="stars" src="https://img.shields.io/github/stars/Perimora/cve_2022_0492">
 - [bb33bb/CVE-2022-0492](https://github.com/bb33bb/CVE-2022-0492)	<img alt="forks" src="https://img.shields.io/github/forks/bb33bb/CVE-2022-0492">	<img alt="stars" src="https://img.shields.io/github/stars/bb33bb/CVE-2022-0492">
+- [Frank-lab-hash/syssec-lab4-cve-2022-0492](https://github.com/Frank-lab-hash/syssec-lab4-cve-2022-0492)	<img alt="forks" src="https://img.shields.io/github/forks/Frank-lab-hash/syssec-lab4-cve-2022-0492">	<img alt="stars" src="https://img.shields.io/github/stars/Frank-lab-hash/syssec-lab4-cve-2022-0492">
+- [hgyc/CVE-stand](https://github.com/hgyc/CVE-stand)	<img alt="forks" src="https://img.shields.io/github/forks/hgyc/CVE-stand">	<img alt="stars" src="https://img.shields.io/github/stars/hgyc/CVE-stand">
 
 ---
 ## CVE-2022-0482 (2022-03-09T11:15:00)
