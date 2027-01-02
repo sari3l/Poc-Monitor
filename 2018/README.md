@@ -2173,6 +2173,7 @@
 > An information disclosure vulnerability occurs when LibreOffice 6.0.3 and Apache OpenOffice Writer 4.1.5 automatically process and initiate an SMB connection embedded in a malicious file, as demonstrated by xlink:href=file://192.168.0.2/test.jpg within an office:document-content element in a .odt XML document.
 - [octodi/CVE-2018-10583](https://github.com/octodi/CVE-2018-10583)	<img alt="forks" src="https://img.shields.io/github/forks/octodi/CVE-2018-10583">	<img alt="stars" src="https://img.shields.io/github/stars/octodi/CVE-2018-10583">
 - [MrTaherAmine/CVE-2018-10583](https://github.com/MrTaherAmine/CVE-2018-10583)	<img alt="forks" src="https://img.shields.io/github/forks/MrTaherAmine/CVE-2018-10583">	<img alt="stars" src="https://img.shields.io/github/stars/MrTaherAmine/CVE-2018-10583">
+- [usmankhan7327/CVE-2018-10583-python3](https://github.com/usmankhan7327/CVE-2018-10583-python3)	<img alt="forks" src="https://img.shields.io/github/forks/usmankhan7327/CVE-2018-10583-python3">	<img alt="stars" src="https://img.shields.io/github/stars/usmankhan7327/CVE-2018-10583-python3">
 
 ---
 ## CVE-2018-1058 ()
