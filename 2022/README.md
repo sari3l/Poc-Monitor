@@ -7454,6 +7454,8 @@ If this ACL bypass issue were to be successfully exploited, it potentially could
 - [gustanini/CVE-2022-42889-Text4Shell-POC](https://github.com/gustanini/CVE-2022-42889-Text4Shell-POC)	<img alt="forks" src="https://img.shields.io/github/forks/gustanini/CVE-2022-42889-Text4Shell-POC">	<img alt="stars" src="https://img.shields.io/github/stars/gustanini/CVE-2022-42889-Text4Shell-POC">
 - [adikelty/commons-text-cve-2022-42889](https://github.com/adikelty/commons-text-cve-2022-42889)	<img alt="forks" src="https://img.shields.io/github/forks/adikelty/commons-text-cve-2022-42889">	<img alt="stars" src="https://img.shields.io/github/stars/adikelty/commons-text-cve-2022-42889">
 - [suleymaz/cve-2022-42889-text4shell-lab](https://github.com/suleymaz/cve-2022-42889-text4shell-lab)	<img alt="forks" src="https://img.shields.io/github/forks/suleymaz/cve-2022-42889-text4shell-lab">	<img alt="stars" src="https://img.shields.io/github/stars/suleymaz/cve-2022-42889-text4shell-lab">
+- [khongminh1996/CVE-Security-Research](https://github.com/khongminh1996/CVE-Security-Research)	<img alt="forks" src="https://img.shields.io/github/forks/khongminh1996/CVE-Security-Research">	<img alt="stars" src="https://img.shields.io/github/stars/khongminh1996/CVE-Security-Research">
+- [Zhaoyi-Fan/text4shell-request-poc](https://github.com/Zhaoyi-Fan/text4shell-request-poc)	<img alt="forks" src="https://img.shields.io/github/forks/Zhaoyi-Fan/text4shell-request-poc">	<img alt="stars" src="https://img.shields.io/github/stars/Zhaoyi-Fan/text4shell-request-poc">
 
 ---
 ## CVE-2022-4287 (2022-12-21T17:15:00)
